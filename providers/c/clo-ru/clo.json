@@ -1,6 +1,114 @@
 {
   "versions": [
     {
+      "version": "2.9.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-clo_2.9.0_darwin_amd64.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_darwin_amd64.zip",
+          "shasum": "14ae2577552a89fe55ac1de1a856ea0fea5cc9fd63476f688a9daf4bfae0cee9"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-clo_2.9.0_darwin_arm64.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_darwin_arm64.zip",
+          "shasum": "70867d22c8c9ff4123ceb0666f77d8c84deb42295ab0332b7bafe7edd7e864e2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-clo_2.9.0_freebsd_386.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_freebsd_386.zip",
+          "shasum": "64aade42626b9633011a08af034bc1a0f20b2861fe62345e25fc30d352a2cbec"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-clo_2.9.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_freebsd_amd64.zip",
+          "shasum": "268c8c11ffaf703af733b497578ad28e1eb906e00b9799696fc3ba2095aa8b8b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-clo_2.9.0_freebsd_arm.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_freebsd_arm.zip",
+          "shasum": "6d4ec7816911495ce994fb453c49ded124cf2ec4fc2eebfc074e70bfbe064820"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-clo_2.9.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_freebsd_arm64.zip",
+          "shasum": "51a364137deda28f02ae11fd76bd693557f493e0bc29090fda028c08e84c48a1"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-clo_2.9.0_linux_386.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_linux_386.zip",
+          "shasum": "bbc5d8192d507749a86852a69ecbff13a58e7e613c01612a6339d5a10d68edaf"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-clo_2.9.0_linux_amd64.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_linux_amd64.zip",
+          "shasum": "33b70d1c9f655703362a550c7e44a8a0d1f6b9ec54c27a93fe05934f0b591786"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-clo_2.9.0_linux_arm.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_linux_arm.zip",
+          "shasum": "06540816225c9e9111a3acad8cd730a23931e6400180114f930614ea0ef53d08"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-clo_2.9.0_linux_arm64.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_linux_arm64.zip",
+          "shasum": "d0338e6f9dd379784fbba5dc67fa172ef73b07543dfc6d7252592caf0a34947c"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-clo_2.9.0_windows_386.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_windows_386.zip",
+          "shasum": "2d320add37d61fb17efb04b95de21cceb5f12c1ae6fbafe31691d07d056c9f07"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-clo_2.9.0_windows_amd64.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_windows_amd64.zip",
+          "shasum": "83c3bba70fd7bf544fd256fcf6661a81ff9643e3e71da54799c17fbfc4122d77"
+        },
+        {
+          "os": "windows",
+          "arch": "arm",
+          "filename": "terraform-provider-clo_2.9.0_windows_arm.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_windows_arm.zip",
+          "shasum": "286c4c863042ea099fff9db462855879b7fe5d13570a3126989c1e9369433585"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-clo_2.9.0_windows_arm64.zip",
+          "download_url": "https://github.com/clo-ru/terraform-provider-clo/releases/download/v2.9.0/terraform-provider-clo_2.9.0_windows_arm64.zip",
+          "shasum": "fc9b76f0ecb6cf3041794ca2643b43797dc6ae2a3010f109ae9d968d4ea3fe0d"
+        }
+      ]
+    },
+    {
       "version": "2.8.0",
       "protocols": [
         "6.0"
