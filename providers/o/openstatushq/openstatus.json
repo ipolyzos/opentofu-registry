@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.8.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-openstatus_0.8.0_darwin_amd64.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_darwin_amd64.zip",
+          "shasum": "d7b5b1a02a3e02a2ad8e0ae473735b434cd240246d22e2e0382d71ccca6ce943"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-openstatus_0.8.0_darwin_arm64.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_darwin_arm64.zip",
+          "shasum": "bdb59419e66b843264f97ac9554451d9ed93482b3773dbc7b9f672007792f631"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-openstatus_0.8.0_freebsd_386.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_freebsd_386.zip",
+          "shasum": "c9445ceada8a0576f970e23124b427dce29176e0460f3095b9b58c085587d7b5"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-openstatus_0.8.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_freebsd_amd64.zip",
+          "shasum": "82174379eedc3e3cb4d6a39d2c1a093b58b5460382a51295a474fd478d28f384"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-openstatus_0.8.0_freebsd_arm.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_freebsd_arm.zip",
+          "shasum": "faf4eb0b2b782564cf177b08b218328d21ca42a26b0488c4fb435df5f4f75af6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-openstatus_0.8.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_freebsd_arm64.zip",
+          "shasum": "17dd8ca30dfa62b36aba62d7c7eb1e5c969ff856fd132f7879375ca5f3aa42e7"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-openstatus_0.8.0_linux_386.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_linux_386.zip",
+          "shasum": "fd8dea63f915ea2915f1c5dbe9b81b99bac93369f72fee2e38742d4ef2352204"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-openstatus_0.8.0_linux_amd64.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_linux_amd64.zip",
+          "shasum": "37c838e85e85aa5a5bb149867a1c9d59409be5023ead9a10b19f92313892b2b3"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-openstatus_0.8.0_linux_arm.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_linux_arm.zip",
+          "shasum": "cafecee87b944f218781c2f1fe6579698c0131045d84e6e34dafec4e2ad2c6c7"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-openstatus_0.8.0_linux_arm64.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_linux_arm64.zip",
+          "shasum": "20a2536599850475c099d4f3be4aba8633005d23d7937d560edb47af6c526143"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-openstatus_0.8.0_windows_386.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_windows_386.zip",
+          "shasum": "db1266869d2c55551bd85e59ae8ddc147c67e0910f74c2f5582b6fd85a314fbc"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-openstatus_0.8.0_windows_amd64.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_windows_amd64.zip",
+          "shasum": "dda3dd44e42a5bf630b161cc67755ba123171407ac4d865e44fcb85a1aabb4c6"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-openstatus_0.8.0_windows_arm64.zip",
+          "download_url": "https://github.com/openstatushq/terraform-provider-openstatus/releases/download/v0.8.0/terraform-provider-openstatus_0.8.0_windows_arm64.zip",
+          "shasum": "0d81d37e47377de19318c12ca3337d2fb5a5a9f084d3be8bb0efa53b243c1c59"
+        }
+      ]
+    },
+    {
       "version": "0.7.0",
       "protocols": [
         "6.0"
