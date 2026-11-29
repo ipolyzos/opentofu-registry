@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.6.1",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-infinity-next_1.6.1_darwin_amd64.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_darwin_amd64.zip",
+          "shasum": "599c8acb0ef2381e7e0bb16317c0618a831c528831a9f749e1b8dd80a29c3cc8"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-infinity-next_1.6.1_darwin_arm64.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_darwin_arm64.zip",
+          "shasum": "f6d37c2c36dbfa681ecf78217eb45d9880c373522097bb34fb9c1d747152629f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-infinity-next_1.6.1_freebsd_386.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_freebsd_386.zip",
+          "shasum": "a4b743516b85d72928195757755e287477cea5cf1ecb602a038fb917840c19a2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-infinity-next_1.6.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_freebsd_amd64.zip",
+          "shasum": "e5d8e02dd91e78be5c1c44107fdb08563c0fc416fc6192b384b75acf13ca8246"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-infinity-next_1.6.1_freebsd_arm.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_freebsd_arm.zip",
+          "shasum": "cf6f6278db2423772be76a213f8b1c3effb7b37958b4df5a6c2c20c4ef6f9f75"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-infinity-next_1.6.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_freebsd_arm64.zip",
+          "shasum": "bc09fd32ca60d18cd806142a373aece1fec54c8c3a7ddd30fe8b4ae899994eaa"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-infinity-next_1.6.1_linux_386.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_linux_386.zip",
+          "shasum": "5ed98025c690ed5aacf63b65e89957fc4b19f4642eb6b393ff48661856e81439"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-infinity-next_1.6.1_linux_amd64.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_linux_amd64.zip",
+          "shasum": "40c8176fda250a0c002c136a6e09f1e9f4503fffe9a5ac724acaf799deeea968"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-infinity-next_1.6.1_linux_arm.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_linux_arm.zip",
+          "shasum": "d4d3af190268a8140cb6447d0798e593cecf78844341421893011709a1ae30b1"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-infinity-next_1.6.1_linux_arm64.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_linux_arm64.zip",
+          "shasum": "7f862d028819ddaffaec8cb407881641226fa2c04ef42211785baafa636ff566"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-infinity-next_1.6.1_windows_386.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_windows_386.zip",
+          "shasum": "036be2cd786d82cfb60029de782aebdb15b5b89383ba7832c93cff1daacc727b"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-infinity-next_1.6.1_windows_amd64.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_windows_amd64.zip",
+          "shasum": "a9d47407d99bfef46d77c54739aaeb77bfe80f56ba6578758aecd4601136af2f"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-infinity-next_1.6.1_windows_arm64.zip",
+          "download_url": "https://github.com/checkpointsw/terraform-provider-infinity-next/releases/download/v1.6.1/terraform-provider-infinity-next_1.6.1_windows_arm64.zip",
+          "shasum": "4c82b4b799776e8e87c5d8517b9dcd15fa031675ad1e77320c62d9e8668f8614"
+        }
+      ]
+    },
+    {
       "version": "1.6.0",
       "protocols": [
         "5.0"
