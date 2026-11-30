@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.6.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-opennebula_1.6.0_darwin_amd64.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_darwin_amd64.zip",
+          "shasum": "bf803fa29aa0843026bee43dab3b7975c59863066a9d5c2292b607153597f9b1"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-opennebula_1.6.0_darwin_arm64.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_darwin_arm64.zip",
+          "shasum": "db04e8cf33dd6f5a2624c79b6ae14bae19dc7a8a8099cfc48c7cec036001f453"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-opennebula_1.6.0_freebsd_386.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_freebsd_386.zip",
+          "shasum": "1728242450d2d307cc903ae575e5812121caa83bb797084d1db96e66cd315a15"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-opennebula_1.6.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_freebsd_amd64.zip",
+          "shasum": "23b79501e6caeeba9329e3a8484da2d154e410a0a1d56e8b4b1e712959a02940"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-opennebula_1.6.0_freebsd_arm.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_freebsd_arm.zip",
+          "shasum": "757775cf4f9f3d63738437f0b34c937fb1b02c105c0a7eb11042e42899966960"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-opennebula_1.6.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_freebsd_arm64.zip",
+          "shasum": "9dcd29a5cba7cdf127c44d25d5df17903ed439757c2c70f5a68caa782915f931"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-opennebula_1.6.0_linux_386.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_linux_386.zip",
+          "shasum": "1c491b384b901eca7de80306cfa9b60603a0e46525969d31bc34b3babaa4ba6c"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-opennebula_1.6.0_linux_amd64.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_linux_amd64.zip",
+          "shasum": "f6542fde7592fd1809c77076aa60b9fe24da0f4d719df88b2b41f0204205ed9a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-opennebula_1.6.0_linux_arm.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_linux_arm.zip",
+          "shasum": "6975e5116da8c5351630b3a1d8a99dcb5b7e8b3fdfa1108dca39fbcc564bcca5"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-opennebula_1.6.0_linux_arm64.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_linux_arm64.zip",
+          "shasum": "fc0f17d512ec6c7766ee8f80dd9bd4979c06054122fe63c121dd78bab3686e44"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-opennebula_1.6.0_windows_386.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_windows_386.zip",
+          "shasum": "55e60f0613d4815be9f782a7c774220314a2e7c613ead743ebb371c3e351672d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-opennebula_1.6.0_windows_amd64.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_windows_amd64.zip",
+          "shasum": "20bb2836c5041f2088bf396354726a7b87bef60abf3e8fcc8d5366541f30fea9"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-opennebula_1.6.0_windows_arm64.zip",
+          "download_url": "https://github.com/opennebula/terraform-provider-opennebula/releases/download/v1.6.0/terraform-provider-opennebula_1.6.0_windows_arm64.zip",
+          "shasum": "0ec2075e2641060b92ff8d41c4bed288f871683f3c35e393890094d8dcdacc22"
+        }
+      ]
+    },
+    {
       "version": "1.5.0",
       "protocols": [
         "5.0"
