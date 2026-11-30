@@ -1,6 +1,100 @@
 {
   "versions": [
     {
+      "version": "2.8.1",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-massdriver_2.8.1_darwin_amd64.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_darwin_amd64.zip",
+          "shasum": "d24344e27e9984b93917db78cc3123b7b416750bb60e23b28bdead9c6cc8b897"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-massdriver_2.8.1_darwin_arm64.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_darwin_arm64.zip",
+          "shasum": "6eb329c0e96ccef8601a6eb3289f4b061b31ee8a4f38ac99903aaf8b25874bdb"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-massdriver_2.8.1_freebsd_386.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_freebsd_386.zip",
+          "shasum": "c3bf98662acec8143a4edea14da488bc588ae92feb4e9e4931d17cf8b212bd7f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-massdriver_2.8.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_freebsd_amd64.zip",
+          "shasum": "3530c087f31bebd18b494bdfc55de3ddd7e97f95d3c3855b3898a28c80801496"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-massdriver_2.8.1_freebsd_arm.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_freebsd_arm.zip",
+          "shasum": "96a1c3839082bbf6cf0420b94a0a9ed76376744a9cb019320c12a7058347ad1a"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-massdriver_2.8.1_linux_386.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_linux_386.zip",
+          "shasum": "bd9921ca2665ca6e50429e1b3d2077b4a72db99d1e937d841e85776cd054ab5d"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-massdriver_2.8.1_linux_amd64.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_linux_amd64.zip",
+          "shasum": "af8aa01a38115be3afa4c55e0883391c332f7275c04186729ddc87d60efdd003"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-massdriver_2.8.1_linux_arm.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_linux_arm.zip",
+          "shasum": "a82fa41bd8198e0115af96f2470d562b30a7494da013d10f02e2bccbafacc259"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-massdriver_2.8.1_linux_arm64.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_linux_arm64.zip",
+          "shasum": "f62234584b1255fe99853026f3db98b7b22176e43d42c61fd84ae783850754e5"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-massdriver_2.8.1_windows_386.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_windows_386.zip",
+          "shasum": "1c379e0a71e05e6b77dfcb5e0249c24dfd83e725ff23c75363f8615eebe9b2b9"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-massdriver_2.8.1_windows_amd64.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_windows_amd64.zip",
+          "shasum": "fbddfb991aeb8a9ca3934e23b50a358291cadb1eb290dcb8686701dfcc591cfa"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-massdriver_2.8.1_windows_arm64.zip",
+          "download_url": "https://github.com/massdriver-cloud/terraform-provider-massdriver/releases/download/v2.8.1/terraform-provider-massdriver_2.8.1_windows_arm64.zip",
+          "shasum": "657a451fb8e2537104269a974ef5f2a35d82452a248119bf790644075b6a8018"
+        }
+      ]
+    },
+    {
       "version": "2.7.0",
       "protocols": [
         "5.0"
