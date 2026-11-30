@@ -1,6 +1,142 @@
 {
   "versions": [
     {
+      "version": "3.4.5",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-prefect_3.4.5_darwin_amd64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_darwin_amd64.zip",
+          "shasum": "7f9dd0691c79ee82d0a37404e35290e14839e58a92b2606ffd4a31788c7d8126"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-prefect_3.4.5_darwin_arm64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_darwin_arm64.zip",
+          "shasum": "3ef13af182c682f556980f85fa063a4f65fdea809c40cee33add5c32c00dc40d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-prefect_3.4.5_freebsd_386.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_freebsd_386.zip",
+          "shasum": "5c27fdd7b35a7a8965977117272e40e334df4b7e8dc08a2593aa10f5b0213d35"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-prefect_3.4.5_freebsd_amd64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_freebsd_amd64.zip",
+          "shasum": "35a99790caca5948625cfc50c865fc15b524d7b07695aad5db2f30e287b6364f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-prefect_3.4.5_freebsd_arm.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_freebsd_arm.zip",
+          "shasum": "00c6b974fba5c58ec74b47cb3d4391e2548f133ab263b76f87942067d86907e2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-prefect_3.4.5_freebsd_arm64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_freebsd_arm64.zip",
+          "shasum": "be7c71dabc8ad6b41f13aca44f4daca68e291e15efd0f69e2fd01b7aa57fced9"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-prefect_3.4.5_linux_386.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_linux_386.zip",
+          "shasum": "8c0749a05bffe3a3ef82a7f659fcb7cd5268672d2d2869f95b6c8d8477d00bd4"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-prefect_3.4.5_linux_amd64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_linux_amd64.zip",
+          "shasum": "d838c51dea9f88b06e729dd3701b78f32ad0fec6f34d2a1d0f171d365bae0846"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-prefect_3.4.5_linux_arm.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_linux_arm.zip",
+          "shasum": "158132a91efcbf21f767b92af463c181348b68bfce279bbb317915ed253eef69"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-prefect_3.4.5_linux_arm64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_linux_arm64.zip",
+          "shasum": "81ad8acb5144650199043ac0aa34eab925694e55fd1ed7635cf43f61a3b955f5"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-prefect_3.4.5_windows_386.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_windows_386.zip",
+          "shasum": "aebd5c7218cb70be3616a51b2f4b9c92b1ade78b786dc4af48bbf7096ee7bfc9"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-prefect_3.4.5_windows_amd64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_windows_amd64.zip",
+          "shasum": "a2e9d82c516e4f6b8808d8542a3ff907651a56eada69ba8e0c3205b238fb7b37"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-prefect_3.4.5_windows_arm64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_windows_arm64.zip",
+          "shasum": "e928241bb512223a522ec4978b3b24fea9b66a61422ee39f87acd1111a0a576d"
+        },
+        {
+          "os": "openbsd",
+          "arch": "386",
+          "filename": "terraform-provider-prefect_3.4.5_openbsd_386.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_openbsd_386.zip",
+          "shasum": "91fd2252b41d04d921fb51944309d15ca5539d209cf8b044f4af9227fff126f2"
+        },
+        {
+          "os": "openbsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-prefect_3.4.5_openbsd_amd64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_openbsd_amd64.zip",
+          "shasum": "c4a60c43fab3e3431cca76b333e68d6c921a91e3ede3180c2d7e44f609308b8a"
+        },
+        {
+          "os": "openbsd",
+          "arch": "arm",
+          "filename": "terraform-provider-prefect_3.4.5_openbsd_arm.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_openbsd_arm.zip",
+          "shasum": "d871b5b5cd98a743fd46677db8a44eb96cb0091cfeb52661a3e48de7b4aa6966"
+        },
+        {
+          "os": "openbsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-prefect_3.4.5_openbsd_arm64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_openbsd_arm64.zip",
+          "shasum": "06af0be31c5835c453b096ee943f5b7edb672cc58098c44234df5e6e67fea424"
+        },
+        {
+          "os": "solaris",
+          "arch": "amd64",
+          "filename": "terraform-provider-prefect_3.4.5_solaris_amd64.zip",
+          "download_url": "https://github.com/prefecthq/terraform-provider-prefect/releases/download/v3.4.5/terraform-provider-prefect_3.4.5_solaris_amd64.zip",
+          "shasum": "a2cd7366e314f73c9d66bc7c58b97391025beb7190532adac9dd9acd96aed285"
+        }
+      ]
+    },
+    {
       "version": "3.4.4",
       "protocols": [
         "6.0"
