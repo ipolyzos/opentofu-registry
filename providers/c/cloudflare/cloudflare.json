@@ -2996,6 +2996,107 @@
       ]
     },
     {
+      "version": "4.52.11",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-cloudflare_4.52.11_darwin_amd64.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_darwin_amd64.zip",
+          "shasum": "ee64a804ebfce6454c63a8a441e2b5b42b367305dfdc86cbe6281e61dbd399c4"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-cloudflare_4.52.11_darwin_arm64.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_darwin_arm64.zip",
+          "shasum": "9f6dec312bea1b1850f1ea26e13ba8339077e5cb6d7e9ac203e7aca899473741"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-cloudflare_4.52.11_freebsd_386.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_freebsd_386.zip",
+          "shasum": "9371b1138fc0233dcc18123a0c3b87fdfe8fcc4a62fd58cf823400d919a47e25"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-cloudflare_4.52.11_freebsd_amd64.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_freebsd_amd64.zip",
+          "shasum": "342db778c20e5debf65c39640e5f96e494342669f777fe4a57ac8c75ef1d4778"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-cloudflare_4.52.11_freebsd_arm.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_freebsd_arm.zip",
+          "shasum": "cb1c9bd51709ba870a13cc3493d0e9367d4dc7e5e864a4a61e19261433383298"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-cloudflare_4.52.11_freebsd_arm64.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_freebsd_arm64.zip",
+          "shasum": "471b8b7912b94787322cb69f69e444be3d77cb1648b0c777af5e4b212c247513"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-cloudflare_4.52.11_linux_386.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_linux_386.zip",
+          "shasum": "9582c41ae6d6639cdebe049a071a63caae1baddc2bd7edac9e0bd178b541b3c8"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-cloudflare_4.52.11_linux_amd64.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_linux_amd64.zip",
+          "shasum": "35d02647255ed841ae63ec0f53d8482fbdadec8af98ecb25c301db00b99ebb9c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-cloudflare_4.52.11_linux_arm.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_linux_arm.zip",
+          "shasum": "9cd1cf00411522356421e48a11b904b32703360e42f62585ca721fbb9bad03bc"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-cloudflare_4.52.11_linux_arm64.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_linux_arm64.zip",
+          "shasum": "0bfb6bf6f756af84f87890f7f53a1625de95e573cca6a66a459c1cb504c9da48"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-cloudflare_4.52.11_windows_386.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_windows_386.zip",
+          "shasum": "7b2406ecff397d0906d4045c9f7278bb784127a0392d3ba95437126358582f23"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-cloudflare_4.52.11_windows_amd64.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_windows_amd64.zip",
+          "shasum": "f92ce2ef17c0a6b49e88ea218ba1609725f3a6acd122187d9f63ea6f24a5e665"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-cloudflare_4.52.11_windows_arm64.zip",
+          "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v4.52.11/terraform-provider-cloudflare_4.52.11_windows_arm64.zip",
+          "shasum": "afa30be65dc2589da906d798701ab041cd0964c9884a96a6087775e09fe86457"
+        }
+      ]
+    },
+    {
       "version": "4.52.10",
       "protocols": [
         "6.0"
