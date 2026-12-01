@@ -1,6 +1,128 @@
 {
   "versions": [
     {
+      "version": "3.102.3",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-newrelic_3.102.3_darwin_amd64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_darwin_amd64.zip",
+          "shasum": "146517764f8e4a9cc9595d323af74934664ad38d4bf2d4a72ab8682e3eb50e80"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-newrelic_3.102.3_darwin_arm64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_darwin_arm64.zip",
+          "shasum": "c25947c3724c96d7aab4401e42126a82c6d834c93905f592f62bad8e0d5eae5c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-newrelic_3.102.3_freebsd_386.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_freebsd_386.zip",
+          "shasum": "ebff0fee3ac2c9cda433e9c83f2f4dea0fde1fdd6d36473841abecbc9fb5d9c8"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-newrelic_3.102.3_freebsd_amd64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_freebsd_amd64.zip",
+          "shasum": "4170b19f3e84756272958f7917d8b0d165b56754235e1d4ca8847e1f71cca37c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-newrelic_3.102.3_freebsd_arm.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_freebsd_arm.zip",
+          "shasum": "d5ce0a6bd0bd81e66747c0f4c79e6726a6a8db6b24b71a38f778a8c4eb639c8e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-newrelic_3.102.3_freebsd_arm64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_freebsd_arm64.zip",
+          "shasum": "5fc8f3b783083ac14adda4a66d267d8ee33ecdc8b97d3d3d1baf707c594a31de"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-newrelic_3.102.3_linux_386.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_linux_386.zip",
+          "shasum": "5358ec2e1995d5462e47a6afcfa0884eded5384c2714208a145e9ebaebd2deee"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-newrelic_3.102.3_linux_amd64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_linux_amd64.zip",
+          "shasum": "a47e537083b2332e6426c8f6e676aa4e0596b9ff0acf1703e26bf3daf426b549"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-newrelic_3.102.3_linux_arm.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_linux_arm.zip",
+          "shasum": "a014d0e922b4b40dc57febfea919e9fd31de8b49060289b2dce3f19cc67fe78a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-newrelic_3.102.3_linux_arm64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_linux_arm64.zip",
+          "shasum": "2d79c58641ee6f1fa923cb3d0daa20614806abe274e480eea4789333e5dd9fb5"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-newrelic_3.102.3_windows_386.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_windows_386.zip",
+          "shasum": "931a4aeeed12811b0bb47cfe19021dff149dcf5ab775db0a3955558c8370f050"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-newrelic_3.102.3_windows_amd64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_windows_amd64.zip",
+          "shasum": "2a602abed2b6603ea261e9735c47103d1dc050adf6c62b38a1493fb62dec1d84"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-newrelic_3.102.3_windows_arm64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_windows_arm64.zip",
+          "shasum": "fefea2d33dcd271fb5df4eae5878572ffee0d1495927f6bffddc8a60a55d8920"
+        },
+        {
+          "os": "openbsd",
+          "arch": "386",
+          "filename": "terraform-provider-newrelic_3.102.3_openbsd_386.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_openbsd_386.zip",
+          "shasum": "16ee698b84fe9eaa369b84e6678c9765bc50a6bf2e6f94c2082c8ecb78c602bd"
+        },
+        {
+          "os": "openbsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-newrelic_3.102.3_openbsd_amd64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_openbsd_amd64.zip",
+          "shasum": "5ad3d0aa26309569f3a8926695ca37ce0ef020401d72dd81f7a154ac10de840f"
+        },
+        {
+          "os": "solaris",
+          "arch": "amd64",
+          "filename": "terraform-provider-newrelic_3.102.3_solaris_amd64.zip",
+          "download_url": "https://github.com/newrelic/terraform-provider-newrelic/releases/download/v3.102.3/terraform-provider-newrelic_3.102.3_solaris_amd64.zip",
+          "shasum": "09b42897cb86508a4bcfba4bb25045c31be92e083033adbf13f8b5e605afe710"
+        }
+      ]
+    },
+    {
       "version": "3.102.2",
       "protocols": [
         "5.0"
