@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "1.0.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-shell_1.0.0_darwin_amd64.zip",
+          "download_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_darwin_amd64.zip",
+          "shasum": "1f3415b640b0d0804077661465ffac1969c9c96ae2cda00948faac83ec570049"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-shell_1.0.0_darwin_arm64.zip",
+          "download_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_darwin_arm64.zip",
+          "shasum": "ed13acd4ad45c8f478a00478a5eacd064a3e44e1e12b592e5661ae07cdbe12c1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-shell_1.0.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_freebsd_amd64.zip",
+          "shasum": "29d5b2f9070ba31b1f085a790fea1914b98fdf3830cabe06c00b3c66f4a868a6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-shell_1.0.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_freebsd_arm64.zip",
+          "shasum": "f1846af7b420e1a2641ec438f70143d6ca4c455d27597519229873b54abaae2b"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-shell_1.0.0_linux_amd64.zip",
+          "download_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_linux_amd64.zip",
+          "shasum": "4f2f5e6046280a98620a9e2673107c9f6198f0809a1ee731f39c463b9732c880"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-shell_1.0.0_linux_arm64.zip",
+          "download_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_linux_arm64.zip",
+          "shasum": "51be78c8a0022cf7c888a7d02c9620ffa71915924952ee01b2bbc583b1e456ac"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-shell_1.0.0_windows_amd64.zip",
+          "download_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_windows_amd64.zip",
+          "shasum": "90c954a7adbfe5392809ebfa936b55b56a813307c946b2198129379fdd779d6f"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-shell_1.0.0_windows_arm64.zip",
+          "download_url": "https://github.com/terr4m/terraform-provider-shell/releases/download/v1.0.0/terraform-provider-shell_1.0.0_windows_arm64.zip",
+          "shasum": "de955d151414a470f600f0700c897d9e9462cd8435b065ed8043925b684eb4ab"
+        }
+      ]
+    },
+    {
       "version": "0.10.0",
       "protocols": [
         "6.0"
