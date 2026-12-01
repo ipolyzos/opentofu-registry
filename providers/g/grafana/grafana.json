@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "4.56.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-grafana_4.56.0_darwin_amd64.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_darwin_amd64.zip",
+          "shasum": "88b87ebcc23d990407e268fc9ec16653cfea0934815867ab7c7945e03f7f9081"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-grafana_4.56.0_darwin_arm64.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_darwin_arm64.zip",
+          "shasum": "603b072796fb002d23e988ffc2c762be96864f385075553358062bab791a4181"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-grafana_4.56.0_freebsd_386.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_freebsd_386.zip",
+          "shasum": "ce8da099603c0f5dd68549a7f882636c4d6a30af42dc66e3bdc4c1415bbbe5b5"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-grafana_4.56.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_freebsd_amd64.zip",
+          "shasum": "413d4dfe7227198272b34cdfd253c417d155f63ee8b4a46991124d394162df67"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-grafana_4.56.0_freebsd_arm.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_freebsd_arm.zip",
+          "shasum": "dfb6ad5cef5ed0c33b8f6924a127ac161c220c581f7d57b1e2c3a5b6709bc3e6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-grafana_4.56.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_freebsd_arm64.zip",
+          "shasum": "96ec91296671b90b8c12714148b9ea8be64a92342ee1945bee422a8700a5f38b"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-grafana_4.56.0_linux_386.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_linux_386.zip",
+          "shasum": "ab3408aa937bafa8345b72e51eb25e198913fd95b8bf1a2389a5b1b9c28b4eec"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-grafana_4.56.0_linux_amd64.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_linux_amd64.zip",
+          "shasum": "cb68cf821e24f58123716c87a943d80e8e45fcc89f750f5bacd8d6c262ddd17f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-grafana_4.56.0_linux_arm.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_linux_arm.zip",
+          "shasum": "2befec4304d60d33235a0a0e006fae383694e2a15296719312152d2c3f61a5c6"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-grafana_4.56.0_linux_arm64.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_linux_arm64.zip",
+          "shasum": "aa4a5c13dd07e8c0efd61261419d8c094c65f5fb558b21544391f82c9fb7d121"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-grafana_4.56.0_windows_386.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_windows_386.zip",
+          "shasum": "519c6cc4ffd60906788e932b8af0da7edd445acf7ec6f54289868ba60c3144f4"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-grafana_4.56.0_windows_amd64.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_windows_amd64.zip",
+          "shasum": "38ba6ea6599aff076853dbe5d0fc933033d9bda4ba7de47b9bc04fefc14ea434"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-grafana_4.56.0_windows_arm64.zip",
+          "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v4.56.0/terraform-provider-grafana_4.56.0_windows_arm64.zip",
+          "shasum": "2036853389031885f72f8be9589b9a3e440606df43dc3f45f3274ce99138be9e"
+        }
+      ]
+    },
+    {
       "version": "4.55.0",
       "protocols": [
         "5.0"
