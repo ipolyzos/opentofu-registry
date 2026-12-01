@@ -1,6 +1,44 @@
 {
   "versions": [
     {
+      "version": "0.0.46",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/chainguard-dev/terraform-provider-helm/releases/download/v0.0.46/terraform-provider-helm_0.0.46_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/chainguard-dev/terraform-provider-helm/releases/download/v0.0.46/terraform-provider-helm_0.0.46_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-helm_0.0.46_darwin_amd64.zip",
+          "download_url": "https://github.com/chainguard-dev/terraform-provider-helm/releases/download/v0.0.46/terraform-provider-helm_0.0.46_darwin_amd64.zip",
+          "shasum": "84f67f44ab7a43086b36a4962a3d6786fb9bf7e6f31576f6c018820e3bb8f8ed"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-helm_0.0.46_darwin_arm64.zip",
+          "download_url": "https://github.com/chainguard-dev/terraform-provider-helm/releases/download/v0.0.46/terraform-provider-helm_0.0.46_darwin_arm64.zip",
+          "shasum": "75afd4641049c0ea845e2546fc5602bc450d2f91b40a5193442c60ae5b88c2f2"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-helm_0.0.46_linux_amd64.zip",
+          "download_url": "https://github.com/chainguard-dev/terraform-provider-helm/releases/download/v0.0.46/terraform-provider-helm_0.0.46_linux_amd64.zip",
+          "shasum": "1bcf1eaecd5a8bd306aab62ccf02711a8ea573d6979e6b4d63f3fe3f69d1bf32"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-helm_0.0.46_linux_arm64.zip",
+          "download_url": "https://github.com/chainguard-dev/terraform-provider-helm/releases/download/v0.0.46/terraform-provider-helm_0.0.46_linux_arm64.zip",
+          "shasum": "b7127aed99bc5f5c33f502b9f803aa2898f8ad72ddd7a98aca189fc92c5f17e6"
+        }
+      ]
+    },
+    {
       "version": "0.0.45",
       "protocols": [
         "6.0"
