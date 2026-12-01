@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.5.1",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-openstack_3.5.1_darwin_amd64.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_darwin_amd64.zip",
+          "shasum": "1baf74ba366976da035c439012669d3223a4590258fc309c31a5f899a188c1e7"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-openstack_3.5.1_darwin_arm64.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_darwin_arm64.zip",
+          "shasum": "445b04223f6683dacfee4b31459e8c46a0910d6fd188b2f6fe14406540219c3e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-openstack_3.5.1_freebsd_386.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_freebsd_386.zip",
+          "shasum": "90cd14d53abb23f297506adc4ada1b646a53f525865f8025837db239fb5a4aaa"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-openstack_3.5.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_freebsd_amd64.zip",
+          "shasum": "270188aa2ea2e5c61a961b66490fbb1bd2d83e0b03069f7fa87f72696492cc65"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-openstack_3.5.1_freebsd_arm.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_freebsd_arm.zip",
+          "shasum": "f7f658786a37483854f21b53bee12051b15e70540a9fec712d19faa0e812fdbb"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-openstack_3.5.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_freebsd_arm64.zip",
+          "shasum": "3e1399e1def0555138a95867e81d270018d16fed261a818bef80d3e6d6f9d0f5"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-openstack_3.5.1_linux_386.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_linux_386.zip",
+          "shasum": "10da9a21fdd159a683143003a19b6fdc548e5a03e32cc0467e973768bd3c3c20"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-openstack_3.5.1_linux_amd64.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_linux_amd64.zip",
+          "shasum": "e31fae8fcdef7df26dd64a079f2436f67c53bf879b8ad53f324ec8251879267b"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-openstack_3.5.1_linux_arm.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_linux_arm.zip",
+          "shasum": "4c281624735b0434e7b89801fcbf22d528a9d9210b5270e6044c34b5a5525f64"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-openstack_3.5.1_linux_arm64.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_linux_arm64.zip",
+          "shasum": "1931596502eeae95dfb8eb6c63c6d288889b752ef9ee5c5e7bdc9d5d2dc3bf64"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-openstack_3.5.1_windows_386.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_windows_386.zip",
+          "shasum": "289d8c326d8e9f6780c0cd3bf79e2717104bbdffe60824e890a0b9fcb38a6c19"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-openstack_3.5.1_windows_amd64.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_windows_amd64.zip",
+          "shasum": "9594639eab8438e3fd48b8bf30e66ff025e8d211af66f932b364d43d8a9648f2"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-openstack_3.5.1_windows_arm64.zip",
+          "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.5.1/terraform-provider-openstack_3.5.1_windows_arm64.zip",
+          "shasum": "a5f51c2ad2670369cc688912a4cf15adc72d81773e9f5218c59a179e59af6433"
+        }
+      ]
+    },
+    {
       "version": "3.4.0",
       "protocols": [
         "5.0"
