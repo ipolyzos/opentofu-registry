@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.8.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-sendgrid_3.8.1_darwin_amd64.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_darwin_amd64.zip",
+          "shasum": "dd7a4d06cd8f032b44fd291d7fcad4a6f727073bc90bb21e7f71e70f6898f3f5"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-sendgrid_3.8.1_darwin_arm64.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_darwin_arm64.zip",
+          "shasum": "92d4410181afc8d7d34b62d68ecb9b285c52a8229b35e8affcef3ea4aca28bd3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-sendgrid_3.8.1_freebsd_386.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_freebsd_386.zip",
+          "shasum": "43a5ed4a419c327192b60b4ad6409a64f1ace694d1438edbadaa1dee81d0ca1b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-sendgrid_3.8.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_freebsd_amd64.zip",
+          "shasum": "9b842c580a9281b861438a6da413d4ff4126ca1e51d30d8cbd70bf387dbe7291"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-sendgrid_3.8.1_freebsd_arm.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_freebsd_arm.zip",
+          "shasum": "3342c6b93dcd65c3784052c269f791c82d7ebae257a4d2b127c9f2ecfd5582fa"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-sendgrid_3.8.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_freebsd_arm64.zip",
+          "shasum": "5a50e0c64f8b603a591cd1f283b1bb4eff940e3f73d1d4045ea428c4397a1cd0"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-sendgrid_3.8.1_linux_386.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_linux_386.zip",
+          "shasum": "de764d73626ddbca9bfdb1c2568c4a28f9bdb5d917b2a9d731ad66aeabaaf193"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-sendgrid_3.8.1_linux_amd64.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_linux_amd64.zip",
+          "shasum": "2837b76b5b60a6c8c4ea544d58d213ece71881e765360809155f0e5b823e7323"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-sendgrid_3.8.1_linux_arm.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_linux_arm.zip",
+          "shasum": "5534c578b99d5042b5ee2d1d7d1b80a10565f1336ea4143e5778e1eef01f226f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-sendgrid_3.8.1_linux_arm64.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_linux_arm64.zip",
+          "shasum": "3c62931d41d373a51dce95b879e3e54173ab862dc5a7e679a89ff9687765978a"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-sendgrid_3.8.1_windows_386.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_windows_386.zip",
+          "shasum": "9e72a860950f9e8af229f521a7ab4eaa682309a84ac56498a31c640722c89697"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-sendgrid_3.8.1_windows_amd64.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_windows_amd64.zip",
+          "shasum": "374ad201341afb64945f245e7611d03e939e54d521e5a94f0f6a4e6b82a253c0"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-sendgrid_3.8.1_windows_arm64.zip",
+          "download_url": "https://github.com/kenzo0107/terraform-provider-sendgrid/releases/download/v3.8.1/terraform-provider-sendgrid_3.8.1_windows_arm64.zip",
+          "shasum": "1f024078b0192b3d4c9beaa9fd32145f561f202896d5e93166c6b2fa68765aee"
+        }
+      ]
+    },
+    {
       "version": "3.8.0",
       "protocols": [
         "6.0"
