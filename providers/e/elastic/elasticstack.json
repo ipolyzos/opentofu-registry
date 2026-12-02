@@ -6038,6 +6038,107 @@
       ]
     },
     {
+      "version": "0.0.0-20261202-33e042f",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_darwin_amd64.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_darwin_amd64.zip",
+          "shasum": "3e48aad0c57ba0bce138db4273cbe8346d9962829f60c1489c27b52d06a11fa2"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_darwin_arm64.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_darwin_arm64.zip",
+          "shasum": "cb58b14130f123a1d020b7f0339291939485c5c27e923a091fe205e603ba6f48"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_freebsd_386.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_freebsd_386.zip",
+          "shasum": "b2330aa36695943c401e915ce02086e55dab41986b434ac7227c77476cf1f5ad"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_freebsd_amd64.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_freebsd_amd64.zip",
+          "shasum": "234953b6f88e983c6aeaf2aded4bc484ee4545e42a57b27ee63239682a313acf"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_freebsd_arm.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_freebsd_arm.zip",
+          "shasum": "bf1efd5b9d2dc29624ce34722fbf9b638fa00cc5d0b3c9b941d8593c41151c80"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_freebsd_arm64.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_freebsd_arm64.zip",
+          "shasum": "ec1701cae0452cce756d296e2baaeb2b6048c774573facc9f5b7171ab2670f0b"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_linux_386.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_linux_386.zip",
+          "shasum": "0a2ad0d7e63db7259c2c7267090d71f3939e5a2618ecd7a45dc82d38a7575309"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_linux_amd64.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_linux_amd64.zip",
+          "shasum": "b3cbc0122d3dc98c90b6df67193beef92b161b957e22980921070f3ca8151837"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_linux_arm.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_linux_arm.zip",
+          "shasum": "f18b90303f26260a7778e4aecc91fc817305b93c403cb78f9a1ab42eb4ef6dd2"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_linux_arm64.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_linux_arm64.zip",
+          "shasum": "343e301931fd857677c74dafab8e7661825619c153dbf659f4a0f74261cdbe25"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_windows_386.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_windows_386.zip",
+          "shasum": "7a1775aaa19ffcd952549007ec8ef1e5bfb80c31251f782f705bd9cb313ddaaa"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_windows_amd64.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_windows_amd64.zip",
+          "shasum": "93fd692119c874a00b5399005216a1ea9d6c4ef0700d01520ee35ba6805c4902"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-elasticstack_0.0.0-20261202-33e042f_windows_arm64.zip",
+          "download_url": "https://github.com/elastic/terraform-provider-elasticstack/releases/download/v0.0.0-20261202-33e042f/terraform-provider-elasticstack_0.0.0-20261202-33e042f_windows_arm64.zip",
+          "shasum": "44ea3ffafae56e678ae152ab3b32d33e2fc667ae136c8146c3cf1c2721227814"
+        }
+      ]
+    },
+    {
       "version": "0.0.0-20261201-aff0506",
       "protocols": [
         "5.0"
