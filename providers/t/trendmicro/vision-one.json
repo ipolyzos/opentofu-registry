@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.0.99",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-vision-one_1.0.99_darwin_amd64.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_darwin_amd64.zip",
+          "shasum": "914ec1d0849a62462ce00c26689d8644b844e84188fccbc68f62c17101335324"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-vision-one_1.0.99_darwin_arm64.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_darwin_arm64.zip",
+          "shasum": "493744b3c89896544db86054f4f4d499d7d4d1beee9cf06b82cd89f2a6d86e49"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-vision-one_1.0.99_freebsd_386.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_freebsd_386.zip",
+          "shasum": "5b0ae4226bdecf28344a37c57a00ba309aa1798a3f590258f80a4f719754707b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-vision-one_1.0.99_freebsd_amd64.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_freebsd_amd64.zip",
+          "shasum": "59012c5a3641ce70b482e35b05b1c7b08d0693a90ea49dd2fb748be929d4e2a6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-vision-one_1.0.99_freebsd_arm.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_freebsd_arm.zip",
+          "shasum": "23bd1f6bab5ce94b7a794ec839dc83cd00f1cd5fb749fdc5cd53e68bd460e98b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-vision-one_1.0.99_freebsd_arm64.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_freebsd_arm64.zip",
+          "shasum": "fe15e3d92d5e0ef69037986d081823152bd2ce55221c57c19ef2302cf951fbfe"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-vision-one_1.0.99_linux_386.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_linux_386.zip",
+          "shasum": "9a13773e60f2ed6045f31a9a2d30ebb46c8bdf0824bf6f14d80c015c1b43c496"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-vision-one_1.0.99_linux_amd64.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_linux_amd64.zip",
+          "shasum": "a41b9e22366785a96a6d266ed881f2c82fac68ee7cd071592023fd39cb9862a8"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-vision-one_1.0.99_linux_arm.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_linux_arm.zip",
+          "shasum": "d661372274a3eb4b386c0d788c4882635c566d5769bb4ae620df852db21bd511"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-vision-one_1.0.99_linux_arm64.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_linux_arm64.zip",
+          "shasum": "c3c3a966e1c8395f4ae6f919d9862b51b390695d354680b552bb6c1316b701d3"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-vision-one_1.0.99_windows_386.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_windows_386.zip",
+          "shasum": "0ec9c0a493ea016c4e958b510344dbf9fbce6ef4b51e4a592b8decbfb08a43c6"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-vision-one_1.0.99_windows_amd64.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_windows_amd64.zip",
+          "shasum": "1032eacc90ae498918a3271d541fae72d0e2a8f585a9af31f39a271cb4bc54db"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-vision-one_1.0.99_windows_arm64.zip",
+          "download_url": "https://github.com/trendmicro/terraform-provider-vision-one/releases/download/v1.0.99/terraform-provider-vision-one_1.0.99_windows_arm64.zip",
+          "shasum": "01f5a3b820e15dea7ef7c361df2aedfb781d047db205574bf2e8f35377acdb31"
+        }
+      ]
+    },
+    {
       "version": "1.0.98",
       "protocols": [
         "6.0"
