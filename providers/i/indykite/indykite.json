@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.52.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-indykite_0.52.0_darwin_amd64.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_darwin_amd64.zip",
+          "shasum": "c2b59227775afb320d30ed896c31e5f80b8fd6e532c984e6c38ee8ea41a3adf6"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-indykite_0.52.0_darwin_arm64.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_darwin_arm64.zip",
+          "shasum": "9ab1e63ebf805ecb71cc3d42809ba854951a30f6a60b650ccfd55c36442d9dd2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-indykite_0.52.0_freebsd_386.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_freebsd_386.zip",
+          "shasum": "36cd49514bae4107e06f00ad4c498d95891e7c4fb229693b2206d1f26ef2854a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-indykite_0.52.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_freebsd_amd64.zip",
+          "shasum": "f8dad4d2565423bdc818046a47b3fabf71390ceb8c990099b33df22e5552519f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-indykite_0.52.0_freebsd_arm.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_freebsd_arm.zip",
+          "shasum": "5e778cdecb4288c5ea3dd080ac1e90ac187dbcd20e8a2e6ad79f2803259ff774"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-indykite_0.52.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_freebsd_arm64.zip",
+          "shasum": "b849bcc102ba2994f8198833f4a7ae194726db2d977eaf8da50f84ee6e3a6560"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-indykite_0.52.0_linux_386.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_linux_386.zip",
+          "shasum": "007f69fece42ec093320927fd7f6d210fd3355e5a7da4004fbbc1ed51238303c"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-indykite_0.52.0_linux_amd64.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_linux_amd64.zip",
+          "shasum": "6ad859079257d5351b20d38855b04723c317b5b2f3840fd3d6d6a7442f9c030e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-indykite_0.52.0_linux_arm.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_linux_arm.zip",
+          "shasum": "e91bc16e42155a6190d754c8d8be32a4a8b0600060e52dc0fb2b942b33967f5f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-indykite_0.52.0_linux_arm64.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_linux_arm64.zip",
+          "shasum": "42ce915fbfb71f16ce1d815ea9d2f59dc344e85deee1e71866cde936571cdba0"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-indykite_0.52.0_windows_386.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_windows_386.zip",
+          "shasum": "93b6f52ff06ab35910cae19fc768ba2b136ab80b163098325cc5ef6130093138"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-indykite_0.52.0_windows_amd64.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_windows_amd64.zip",
+          "shasum": "6f5c59a464127d563705827a6b699e10832572e02c690bb47d09e6d9d8dd7a5b"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-indykite_0.52.0_windows_arm64.zip",
+          "download_url": "https://github.com/indykite/terraform-provider-indykite/releases/download/v0.52.0/terraform-provider-indykite_0.52.0_windows_arm64.zip",
+          "shasum": "526d3eef5584e87ff2392eed147e6bcbf30ea50279062e5ee5829d62ab844caa"
+        }
+      ]
+    },
+    {
       "version": "0.51.1",
       "protocols": [
         "5.0"
