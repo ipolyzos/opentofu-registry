@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "6.7.44",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-ionoscloud_6.7.44_darwin_amd64.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_darwin_amd64.zip",
+          "shasum": "779afedd61bdc302ec18aefc7086f5bff703002fc4195c6caa8b3a35afc39916"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-ionoscloud_6.7.44_darwin_arm64.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_darwin_arm64.zip",
+          "shasum": "d0e3913b51b5345605b57da727ee5525d445dc6f7df881ab2e2d19ca9d63667f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-ionoscloud_6.7.44_freebsd_386.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_freebsd_386.zip",
+          "shasum": "ea1188ba16b3c70a072f3124eb8d843bddc5adb3c0665e8085b3ee78d3ab9ee4"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-ionoscloud_6.7.44_freebsd_amd64.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_freebsd_amd64.zip",
+          "shasum": "16bf03cba3a02e647de15aefd262edccca7b26c3e2b2824cd5efe0cc712fa736"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-ionoscloud_6.7.44_freebsd_arm.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_freebsd_arm.zip",
+          "shasum": "91a33f1cef5d43a16927386ba7d28fd5b46e60efa1044d5a17451bd6b24295ae"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-ionoscloud_6.7.44_freebsd_arm64.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_freebsd_arm64.zip",
+          "shasum": "4c4f76bdde860faa58e086d5781b21312486604700c685859eb940271fca6684"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-ionoscloud_6.7.44_linux_386.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_linux_386.zip",
+          "shasum": "30bb958e5f5e75229e1f65c987f58baf4eb61a13f1f68889805b5cca31ad58d0"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-ionoscloud_6.7.44_linux_amd64.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_linux_amd64.zip",
+          "shasum": "f89b8be17b4e05d5b0c1e1d7ee57464ac1d9c33f24014c857dfb5cc99769ea92"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-ionoscloud_6.7.44_linux_arm.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_linux_arm.zip",
+          "shasum": "ee4cff5569c3e134072962fe13b3f4ca28d7e93dc4adc7edb4ea032f341b35b8"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-ionoscloud_6.7.44_linux_arm64.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_linux_arm64.zip",
+          "shasum": "473d3a95f277a65b2ea5440ed7dbb63ca440e7a858abcc3b0c5ce3eb7e8e283b"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-ionoscloud_6.7.44_windows_386.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_windows_386.zip",
+          "shasum": "c8a6fd08e3488daef9bc2efdbf25f40df7b1db13dffbe45518fce1b8da78461d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-ionoscloud_6.7.44_windows_amd64.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_windows_amd64.zip",
+          "shasum": "3e144c07b6fcde16691b2436fdb18f86e682303872d512b3a342b2a085eb891d"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-ionoscloud_6.7.44_windows_arm64.zip",
+          "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_windows_arm64.zip",
+          "shasum": "8c82f6ee4961e9ffabf8879da96b32f886a910f3fc77b95ff0b60d91e33d5afa"
+        }
+      ]
+    },
+    {
       "version": "6.7.43",
       "protocols": [
         "5.0"
