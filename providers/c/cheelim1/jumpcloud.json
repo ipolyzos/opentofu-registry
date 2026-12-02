@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.3.26",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-jumpcloud_0.3.26_darwin_amd64.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_darwin_amd64.zip",
+          "shasum": "f276da05d0131a00271a6930b5e42b03fcdf2ffaa67adb4081645ea027f34158"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-jumpcloud_0.3.26_darwin_arm64.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_darwin_arm64.zip",
+          "shasum": "e9360d6437d71a9286e9a7b92074626f79d2bf86ce7d22bdd4623465fb9058b1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-jumpcloud_0.3.26_freebsd_386.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_freebsd_386.zip",
+          "shasum": "ef7de4a949f855a798db7b870fd89080b3360d230854bed66b8fc55836b2a529"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-jumpcloud_0.3.26_freebsd_amd64.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_freebsd_amd64.zip",
+          "shasum": "b3be10b07a640aef4f77a900541eace749eff75c983a27f0925b3d1529ab0e72"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-jumpcloud_0.3.26_freebsd_arm.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_freebsd_arm.zip",
+          "shasum": "29cbe3aa30a90930277d1bc9edca1b67ac5c6c498714e6c91e565b433bcdc763"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-jumpcloud_0.3.26_freebsd_arm64.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_freebsd_arm64.zip",
+          "shasum": "e6a3e15169d534e6c69855d5e57b1efb0f12320969b29cab28399cb97473e71f"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-jumpcloud_0.3.26_linux_386.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_linux_386.zip",
+          "shasum": "8537868d7a67b58674cd1eaa928fafe949fc4f970c4cf83d58486dd5508d0cd4"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-jumpcloud_0.3.26_linux_amd64.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_linux_amd64.zip",
+          "shasum": "fa9879b1c4ff076191aff4fcff7a3578c0885a69f3c4a09e5374f2ef995d4d94"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-jumpcloud_0.3.26_linux_arm.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_linux_arm.zip",
+          "shasum": "c737b72ff2288fa2b1f38407221348064a33a30b12e9604d5560ccc4a595fa92"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-jumpcloud_0.3.26_linux_arm64.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_linux_arm64.zip",
+          "shasum": "cf7352a025fad8d9f6168530102323cf6d0696f05be6704c571b2263988db2a6"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-jumpcloud_0.3.26_windows_386.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_windows_386.zip",
+          "shasum": "eb54970cff70f77e0d71b4571ce99375e5d658fd83c26db048d244920494e168"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-jumpcloud_0.3.26_windows_amd64.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_windows_amd64.zip",
+          "shasum": "3010ecee7286bc87fa6b6b75d80965703807fd2f72817595b4a52a37046eee73"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-jumpcloud_0.3.26_windows_arm64.zip",
+          "download_url": "https://github.com/cheelim1/terraform-provider-jumpcloud/releases/download/v0.3.26/terraform-provider-jumpcloud_0.3.26_windows_arm64.zip",
+          "shasum": "b9ac797b20fe98075e311f7f266e87b20bb27c525bcf27dc49c40041adfd1df6"
+        }
+      ]
+    },
+    {
       "version": "0.3.25",
       "protocols": [
         "5.0"
