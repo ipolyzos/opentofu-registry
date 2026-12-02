@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "5.29.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-vercel_5.29.1_darwin_amd64.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_darwin_amd64.zip",
+          "shasum": "d1327ea4477bf453b5b2442641c1f870aa0742a9c0cbd39070a6fd126c6d3acf"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-vercel_5.29.1_darwin_arm64.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_darwin_arm64.zip",
+          "shasum": "6b901a86dedf64c0eb51e5d3db144ab9b6eee9618b7d286fb184be7d35f54c15"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-vercel_5.29.1_freebsd_386.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_freebsd_386.zip",
+          "shasum": "a3c34ae6aba1c55f18960d2756926cad8cfdb6b616539211046ea67ddf7a32eb"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-vercel_5.29.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_freebsd_amd64.zip",
+          "shasum": "99deb058fa4364a75e1df5501d4556188a7f653b9ca32e729de0a08795ab7da9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-vercel_5.29.1_freebsd_arm.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_freebsd_arm.zip",
+          "shasum": "4eb292e3b4407f931d1191f62c9ca3527c26ac639f16ebd9b8072ec87b0451dd"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-vercel_5.29.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_freebsd_arm64.zip",
+          "shasum": "c3f79f7ca23c396e43d5336f80f5c253c9bc20e860f2df530c123963582bf817"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-vercel_5.29.1_linux_386.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_linux_386.zip",
+          "shasum": "4b42d62c63219116d2fd72136321bc84de20b0b5043d7e205bd97fef20090d6a"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-vercel_5.29.1_linux_amd64.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_linux_amd64.zip",
+          "shasum": "994a076baa2f1c7025d430a4835df92d5b3b1e9d1740b65974356c6ec1175a65"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-vercel_5.29.1_linux_arm.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_linux_arm.zip",
+          "shasum": "f243887a69a1588e6c12b16dc8bdad5e42cca948bef116aad7c1eba72396b49d"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-vercel_5.29.1_linux_arm64.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_linux_arm64.zip",
+          "shasum": "e865d2c0083d593632295e289ff1728fcf62142591e72de3aad1e64c16d51ead"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-vercel_5.29.1_windows_386.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_windows_386.zip",
+          "shasum": "4b3a2bd9c5d3c7bdbbf67dc0dc52a199c63572bdf16423188ce67e9eca54cc5d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-vercel_5.29.1_windows_amd64.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_windows_amd64.zip",
+          "shasum": "52b2ecd9c57b9520c655c9f487da7ebbc7a3bfd812f67491bd0ff58d46ddc42b"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-vercel_5.29.1_windows_arm64.zip",
+          "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.29.1/terraform-provider-vercel_5.29.1_windows_arm64.zip",
+          "shasum": "ca998c2fedce5f2e43605c57e243489ac48c5afa3787dbccd0424c9fa8d3f3fb"
+        }
+      ]
+    },
+    {
       "version": "5.29.0",
       "protocols": [
         "6.0"
