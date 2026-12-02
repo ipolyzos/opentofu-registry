@@ -1,6 +1,100 @@
 {
   "versions": [
     {
+      "version": "1.4.3",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-civo_1.4.3_darwin_amd64.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_darwin_amd64.zip",
+          "shasum": "25ac08e497c18b52b9e95a90788b3dd2ab643902def6fac578007fb8c20e10e3"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-civo_1.4.3_darwin_arm64.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_darwin_arm64.zip",
+          "shasum": "c3cecc944fd5fa402bb8238c4183f7cf7249fece13ba14d411f81f8a595f96e5"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-civo_1.4.3_freebsd_386.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_freebsd_386.zip",
+          "shasum": "152087ab9c4d76691e3cba9f70d13fa60dfdb9043a5052c3281719a80cf8d1bb"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-civo_1.4.3_freebsd_amd64.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_freebsd_amd64.zip",
+          "shasum": "469c6087c41a0b18cb13770e81ed4f606a8e9339e14d096f38ca77c2272da699"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-civo_1.4.3_freebsd_arm.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_freebsd_arm.zip",
+          "shasum": "e8ef398f3ed84c5d8eba231d73a4693ab6d8a1c273230b0f7bdb8c6208251d47"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-civo_1.4.3_freebsd_arm64.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_freebsd_arm64.zip",
+          "shasum": "05bb4f7f76ba7c6411758b594c83cb9aa1fdc1c31c942fe077d73f0b195c140b"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-civo_1.4.3_linux_386.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_linux_386.zip",
+          "shasum": "48dea238ad1f4cd4019391d2213571bc3fb4923515733aa8bfd063401ca1fdfa"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-civo_1.4.3_linux_amd64.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_linux_amd64.zip",
+          "shasum": "18069c07f2c4234ea9abfff081d51689216c8a9fbfc09a480678538c44c1d24b"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-civo_1.4.3_linux_arm.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_linux_arm.zip",
+          "shasum": "b225b00d99a9b886ec28413fc824ca203c1510bc6d2423770eaa5c072e14580a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-civo_1.4.3_linux_arm64.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_linux_arm64.zip",
+          "shasum": "9b471789a8c7343ce84cee107c69f7e5946874aaa7984328fe94b72c45f19405"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-civo_1.4.3_windows_386.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_windows_386.zip",
+          "shasum": "6933d00971543bd61569fd546914ddfc3c06bcd1f9b45313688a8b71edf791bc"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-civo_1.4.3_windows_amd64.zip",
+          "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.4.3/terraform-provider-civo_1.4.3_windows_amd64.zip",
+          "shasum": "0032bdd27dbe2c6d3b8502174a43d8009201522b4d68cb5957f3d97dc02bb073"
+        }
+      ]
+    },
+    {
       "version": "1.4.1",
       "protocols": [
         "5.0"
