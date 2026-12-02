@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.1.87",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-zentral_0.1.87_darwin_amd64.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_darwin_amd64.zip",
+          "shasum": "cfedbd7b7d4610e0fe2adadae27869534d30aaef163c8a3dd70f9ada4a384cf7"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-zentral_0.1.87_darwin_arm64.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_darwin_arm64.zip",
+          "shasum": "cb767f3f9aafb17f4e473a0b38ebc4dc9a20e0530ca28a996fde298ab5fe8ee9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-zentral_0.1.87_freebsd_386.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_freebsd_386.zip",
+          "shasum": "442d5fe404340f2053365abc89aaf67f276aeb75fe019372f084c67eabcbda70"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-zentral_0.1.87_freebsd_amd64.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_freebsd_amd64.zip",
+          "shasum": "8c4abc9272fec30fa62c056fc1aaffab145d3f0b8ff308d740101ac3160f208b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-zentral_0.1.87_freebsd_arm.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_freebsd_arm.zip",
+          "shasum": "3224e4edc6eb7872d43a33a20ab159bedabc0b9e020d1d26eca369e71a573fed"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-zentral_0.1.87_freebsd_arm64.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_freebsd_arm64.zip",
+          "shasum": "1d8560a48210c54bd96854e6a1a5136cf2d73ccb2f82582bcf2d78a88982d7df"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-zentral_0.1.87_linux_386.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_linux_386.zip",
+          "shasum": "12d682b792a55fd8a67d72bb2fcf7b443f3afb8a59b7655e6599e3b9ba1a45ee"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-zentral_0.1.87_linux_amd64.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_linux_amd64.zip",
+          "shasum": "4ac857dbab6325a8686dec12d27a994f1d501d895abe7da506c973553b917922"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-zentral_0.1.87_linux_arm.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_linux_arm.zip",
+          "shasum": "a9e926a168b6218542cfade3b38c4784647cc4ad017aef013f25ac8ddd1e5ae4"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-zentral_0.1.87_linux_arm64.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_linux_arm64.zip",
+          "shasum": "beadc7ee9f5e9331f8d327db4f7a4f53be44a622f08eb5dc767d9a3d63e9627e"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-zentral_0.1.87_windows_386.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_windows_386.zip",
+          "shasum": "4b56e59e61a4cf4382b350c12d63e4adf5a2a551be39a6fbcef38578a44cd17e"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-zentral_0.1.87_windows_amd64.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_windows_amd64.zip",
+          "shasum": "6e8ff0afca5a01f3efe717dd0544d8d4a01983917d6d367ce06abb0cf2a9f784"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-zentral_0.1.87_windows_arm64.zip",
+          "download_url": "https://github.com/zentralopensource/terraform-provider-zentral/releases/download/v0.1.87/terraform-provider-zentral_0.1.87_windows_arm64.zip",
+          "shasum": "a9263bc39f851797099a57c9cee262f8c2c73bc19ead37df30cb407154f1f1cb"
+        }
+      ]
+    },
+    {
       "version": "0.1.86",
       "protocols": [
         "6.0"
