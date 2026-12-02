@@ -1,6 +1,142 @@
 {
   "versions": [
     {
+      "version": "3.2.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-mso_3.2.0_darwin_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_darwin_amd64.zip",
+          "shasum": "2c84e97f3c06f10991e58eda56edc1f35d793f82ba61cd86b123b45ee49c69bf"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-mso_3.2.0_darwin_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_darwin_arm64.zip",
+          "shasum": "d89804523d4ed61c46e0a32aeba3924b7adadca19d828ddf3f7668dc651e4dbf"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-mso_3.2.0_freebsd_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_freebsd_386.zip",
+          "shasum": "46a77f0702253720294d8d10f3f1d5c92482046754b6092d7370f620b4db1a00"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-mso_3.2.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_freebsd_amd64.zip",
+          "shasum": "db6e1fba12e1bbe7894c98dd83429122f24832186b8a0d94c9bfebbe74a14c24"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-mso_3.2.0_freebsd_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_freebsd_arm.zip",
+          "shasum": "aa84235d0e193dbfaaf491ac1a71b7422438f930557c457b9fee60482559976b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-mso_3.2.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_freebsd_arm64.zip",
+          "shasum": "b8f012b435b514b3b5232f22c7f95cec1c3846a8550a0b2b269ab8a9adce2423"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-mso_3.2.0_linux_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_linux_386.zip",
+          "shasum": "d568051c1d7b1fcc96d20687374560b069f2cfdecfe591f8cfb3fb51e903d1d2"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-mso_3.2.0_linux_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_linux_amd64.zip",
+          "shasum": "aa697135a65b1af10361aa85b1010846d568b3c6b163948c223c28338a5d240c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-mso_3.2.0_linux_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_linux_arm.zip",
+          "shasum": "676dec0be203176e765cf6322cf3d323a2fe164ee827187452788b58224082bd"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-mso_3.2.0_linux_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_linux_arm64.zip",
+          "shasum": "ec5ee41364ff6c906e00e746d0f285b2a3e75d4b5c8aaae28d849e56a2260df6"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-mso_3.2.0_windows_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_windows_386.zip",
+          "shasum": "db109fef5d6fb4f1a143ebb40a605bc115c09f67c4b1ac698adc8f9779c9be0d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-mso_3.2.0_windows_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_windows_amd64.zip",
+          "shasum": "94f2934adae4140e54855580b3d208668733bc579397594038e170e8fa6d5ef3"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-mso_3.2.0_windows_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_windows_arm64.zip",
+          "shasum": "0cbd065fc6299117ddd1eb4d52f22ad59321c3aeba72a67afee5aea15995f438"
+        },
+        {
+          "os": "openbsd",
+          "arch": "386",
+          "filename": "terraform-provider-mso_3.2.0_openbsd_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_openbsd_386.zip",
+          "shasum": "dec617c99a4ac3587ac1b32b10276f99c194ef0bb1d7d9e6d0f91eea22b172a0"
+        },
+        {
+          "os": "openbsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-mso_3.2.0_openbsd_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_openbsd_amd64.zip",
+          "shasum": "4de97a18b0e5644913613f47ee6f1782cd03eded7cd47875a70ada00188cae65"
+        },
+        {
+          "os": "openbsd",
+          "arch": "arm",
+          "filename": "terraform-provider-mso_3.2.0_openbsd_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_openbsd_arm.zip",
+          "shasum": "bbac6b0a1203d7dc08d64c614d0213dd1efdafbfcd60c1e24c0549be683e5308"
+        },
+        {
+          "os": "openbsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-mso_3.2.0_openbsd_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_openbsd_arm64.zip",
+          "shasum": "33c74cba7e858c7bd577a57caa5d1f50345d9dc2cbb3caa44bec6eca86762cdd"
+        },
+        {
+          "os": "solaris",
+          "arch": "amd64",
+          "filename": "terraform-provider-mso_3.2.0_solaris_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-mso/releases/download/v3.2.0/terraform-provider-mso_3.2.0_solaris_amd64.zip",
+          "shasum": "d54733b0c6b2592536abe24c6ab0e1842158b2bd2db4af89e530c7d17309f2ea"
+        }
+      ]
+    },
+    {
       "version": "3.1.0",
       "protocols": [
         "5.0"
