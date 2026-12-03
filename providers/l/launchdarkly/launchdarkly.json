@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.4.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-launchdarkly_3.4.0_darwin_amd64.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_darwin_amd64.zip",
+          "shasum": "54f84b8a9fda7bf9e5a08c3cfbd66e760fcaebc712a59c12a5e8468f1a17a14b"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-launchdarkly_3.4.0_darwin_arm64.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_darwin_arm64.zip",
+          "shasum": "d896f0dcdccdb6dd034b4bf60ce61c089b8fc62945cf3c7b3825bb149b86c06d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-launchdarkly_3.4.0_freebsd_386.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_freebsd_386.zip",
+          "shasum": "336de14514ab515d426894f4bf65ee129aacc73997efbf5382e7f3c71b448539"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-launchdarkly_3.4.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_freebsd_amd64.zip",
+          "shasum": "e6371c0b365ffcb959499766c196fe44a19e8a4cb6696dbf75531af14863d929"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-launchdarkly_3.4.0_freebsd_arm.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_freebsd_arm.zip",
+          "shasum": "d5b2d8c1ff23741b4de210e8db14ab44a5d7bb5ae6af76241656ba5ad9d1483b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-launchdarkly_3.4.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_freebsd_arm64.zip",
+          "shasum": "c518c1ae6b51a86791081384d8ff70860e900306bf523e6b82051682ba4913ac"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-launchdarkly_3.4.0_linux_386.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_linux_386.zip",
+          "shasum": "ce6955220bc74c963a5329e1f2a3ce2e2c1682c0516f8b8f08670c8c1ddde819"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-launchdarkly_3.4.0_linux_amd64.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_linux_amd64.zip",
+          "shasum": "a27e9fcabb137ebfb311795e842f82497de8fe15b77c0376596173cc6ec4d730"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-launchdarkly_3.4.0_linux_arm.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_linux_arm.zip",
+          "shasum": "16749e8097d29713440f97e2aba042a4cfbad9f2d99c94485a9fb4623f57b960"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-launchdarkly_3.4.0_linux_arm64.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_linux_arm64.zip",
+          "shasum": "2deebd6cb7633d7aedb681725d60c2cedaa2cfcdd11783c869de4d541178146c"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-launchdarkly_3.4.0_windows_386.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_windows_386.zip",
+          "shasum": "6067729ad5565dd3d4847b530a0e6a7bb0a5f67f74036bc656759e2d5c761389"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-launchdarkly_3.4.0_windows_amd64.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_windows_amd64.zip",
+          "shasum": "f7b864670156ce51f1c6ea4526a523ed716029c3c508caefd939b85162f130bb"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-launchdarkly_3.4.0_windows_arm64.zip",
+          "download_url": "https://github.com/launchdarkly/terraform-provider-launchdarkly/releases/download/v3.4.0/terraform-provider-launchdarkly_3.4.0_windows_arm64.zip",
+          "shasum": "f3dccc8c8e264ffe0c1c2b2de4f9731a1eacf2c750bac0e661124c2906300939"
+        }
+      ]
+    },
+    {
       "version": "3.3.0",
       "protocols": [
         "6.0"
