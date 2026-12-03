@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.0.45",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-adx_0.0.45_darwin_amd64.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_darwin_amd64.zip",
+          "shasum": "14492bcb037d771ef17de752942477c9b2a7e1e18d7ea8a7b8b58e99249399d1"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-adx_0.0.45_darwin_arm64.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_darwin_arm64.zip",
+          "shasum": "fd5e94b8f0849a77d0ecb701f96f17adc472b05ae0d6351f8a4b824fa616700a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-adx_0.0.45_freebsd_386.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_freebsd_386.zip",
+          "shasum": "42f901d48084d3eb1a95129114ff110f284f68989a2210f2a7f88f0a811ed65d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-adx_0.0.45_freebsd_amd64.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_freebsd_amd64.zip",
+          "shasum": "0ce9e6105aa193f7e7b09d2659351dc6943988b3ac2f040139e693c57c7c045f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-adx_0.0.45_freebsd_arm.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_freebsd_arm.zip",
+          "shasum": "83acb29512161a30f6f2ff509dce04df66cb3f47d38f34533713431ca0cc6928"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-adx_0.0.45_freebsd_arm64.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_freebsd_arm64.zip",
+          "shasum": "67db3f8c8639f419cf80761cd5e639522d13998791cc6e4e213d963a58806f6f"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-adx_0.0.45_linux_386.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_linux_386.zip",
+          "shasum": "dded949ba1cbf4c1141a3314b59ebf9c6b67b820d97d5f9d53fc7dd2f4aa1d14"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-adx_0.0.45_linux_amd64.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_linux_amd64.zip",
+          "shasum": "8e292c0557d138242dff4860acc0f5fdf448efdf9547cabd3e240dbae67a95ff"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-adx_0.0.45_linux_arm.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_linux_arm.zip",
+          "shasum": "d42387eef3453f7c4e85e6bb12a4f6eac2ac1618af22c54b81d07080d9323cf8"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-adx_0.0.45_linux_arm64.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_linux_arm64.zip",
+          "shasum": "e24284fdf6473cd9c30993c2a464ad8e534e02df8bc291805a4e1f66900bae14"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-adx_0.0.45_windows_386.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_windows_386.zip",
+          "shasum": "696739db83d4c6a71bde4ca6d0ef60990b591c986187cd5671345d8b561f40e7"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-adx_0.0.45_windows_amd64.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_windows_amd64.zip",
+          "shasum": "510e1ad832d7b628795088ee93a76f6984c437fac7e0f63b17c8be8b6e39766c"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-adx_0.0.45_windows_arm64.zip",
+          "download_url": "https://github.com/favoretti/terraform-provider-adx/releases/download/v0.0.45/terraform-provider-adx_0.0.45_windows_arm64.zip",
+          "shasum": "d5e98b1ac664a0b36c0f1b81fe2ccf13672fed7b85caacc537b1ef8755ef84c4"
+        }
+      ]
+    },
+    {
       "version": "0.0.44",
       "protocols": [
         "5.0"
