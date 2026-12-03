@@ -1,6 +1,121 @@
 {
   "versions": [
     {
+      "version": "6.75.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-aws_6.75.0_darwin_amd64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_darwin_amd64.zip",
+          "shasum": "8319e3e2f671236030500f83f9ccf288fc952872358fcb44f6560cd33188f4ab"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-aws_6.75.0_darwin_arm64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_darwin_arm64.zip",
+          "shasum": "21bd3f57c7c1ea9f05cd610aae5f3a67efd56e9199f89d47eb48ca1135f96a78"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-aws_6.75.0_freebsd_386.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_freebsd_386.zip",
+          "shasum": "08a4f5e3b31c2b3392dfee21a9e873f29338f3d4adaaad24c143ef5eabd043aa"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-aws_6.75.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_freebsd_amd64.zip",
+          "shasum": "5fcdaa8716c06380b2982ae399b800a21e06c6185bfd0bfa8661fa9cd8f2c593"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-aws_6.75.0_freebsd_arm.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_freebsd_arm.zip",
+          "shasum": "3258be95bc45fe56836177b03cf1fd13203359b7bc79bed7a5961615f3a952b1"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-aws_6.75.0_linux_386.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_linux_386.zip",
+          "shasum": "77e14dd7936437edbc5126bf19928996587fead9b45c568059ce2fdf2cac6d04"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-aws_6.75.0_linux_amd64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_linux_amd64.zip",
+          "shasum": "165a8e11567121976a305d34aad552e5ee0a1f971b74f005e0afd0492b0062be"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-aws_6.75.0_linux_arm.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_linux_arm.zip",
+          "shasum": "80f0662cb1a99a7f8b79eb63b94923032d6e50306fb920c26ee48d2d9db41828"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-aws_6.75.0_linux_arm64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_linux_arm64.zip",
+          "shasum": "3bbc7c2777b9cd86aa56a8c5c7fe6c2eb5db3fcfdca3b4b4325e369ba59e0062"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-aws_6.75.0_windows_386.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_windows_386.zip",
+          "shasum": "3a686fe63140cff35c30b157736335bb3672269d084194a3f60728e60c56dc72"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-aws_6.75.0_windows_amd64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_windows_amd64.zip",
+          "shasum": "3887cb7564478f9170f6ee726d62ae805d43284d96616e66803a05e753edf8ba"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-aws_6.75.0_windows_arm64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_windows_arm64.zip",
+          "shasum": "e6791aaec01fca69d9ce1231cbc8e491e9c0bbc24b7afc855bb0074870e60443"
+        },
+        {
+          "os": "openbsd",
+          "arch": "386",
+          "filename": "terraform-provider-aws_6.75.0_openbsd_386.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_openbsd_386.zip",
+          "shasum": "4ffb5507a030c0ffdcbab930451264580abbc4272e975c53124c230588fda7e1"
+        },
+        {
+          "os": "openbsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-aws_6.75.0_openbsd_amd64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_openbsd_amd64.zip",
+          "shasum": "ab2693b7039981e7feea0e8a91075f6da4eb0d0e4e2b3e54908bbd8cd14bf231"
+        },
+        {
+          "os": "solaris",
+          "arch": "amd64",
+          "filename": "terraform-provider-aws_6.75.0_solaris_amd64.zip",
+          "download_url": "https://github.com/opentofu/terraform-provider-aws/releases/download/v6.75.0/terraform-provider-aws_6.75.0_solaris_amd64.zip",
+          "shasum": "9dde67115092ae6e1430cdeb183ba90de839ce654a642e3d7f15bd5d6e5c4a04"
+        }
+      ]
+    },
+    {
       "version": "6.74.0",
       "protocols": [
         "5.0"
