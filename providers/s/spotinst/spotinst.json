@@ -1,6 +1,100 @@
 {
   "versions": [
     {
+      "version": "1.244.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-spotinst_1.244.0_darwin_amd64.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_darwin_amd64.zip",
+          "shasum": "b716d18d3bd313b7df314e957118b4667074b8e9e0e994f1cfa3b98e942eb5a7"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-spotinst_1.244.0_darwin_arm64.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_darwin_arm64.zip",
+          "shasum": "ab9c1eb482f04ee34948c0d0133b904353282df1b8c0e89c19390c96c299a74c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-spotinst_1.244.0_freebsd_386.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_freebsd_386.zip",
+          "shasum": "6aea620c1b72f4369994067c2ecca8af4dc1db835b752b13769d48f1b69a0afa"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-spotinst_1.244.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_freebsd_amd64.zip",
+          "shasum": "a379a7bcc6cf42d42ee5ad670c68d00c8a2518566037f59c5fae0de6d8309fdf"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-spotinst_1.244.0_freebsd_arm.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_freebsd_arm.zip",
+          "shasum": "55ebd5d51205185d9aed294b61605c786a7c88c4b724f1383043ae6fb647cdc9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-spotinst_1.244.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_freebsd_arm64.zip",
+          "shasum": "64120b4e385e70e9c022588a6de5291ac2ddf36d873bd8a8eba1f86b4a489fbc"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-spotinst_1.244.0_linux_386.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_linux_386.zip",
+          "shasum": "e448c1e6d501641ae1317306d8e87c72f57eaba733d7be82406b3c69ce597ddd"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-spotinst_1.244.0_linux_amd64.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_linux_amd64.zip",
+          "shasum": "0d7e814ce454faddf21e6712729c5c62767d248e2decefb914f11d491f1ebbfa"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-spotinst_1.244.0_linux_arm.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_linux_arm.zip",
+          "shasum": "72a10c978ee4586b122420bd910610179d8bde65f5051784abe57f7b8ecbd623"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-spotinst_1.244.0_linux_arm64.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_linux_arm64.zip",
+          "shasum": "77bf9fb5352e0a7d3e87d80a45f1662eb1ce03545cc84c1f373c701003c734a6"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-spotinst_1.244.0_windows_386.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_windows_386.zip",
+          "shasum": "dc7a6a3e5ad690b25496f30ee0039424e38a3a2d83d1f9b756773207fe03168d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-spotinst_1.244.0_windows_amd64.zip",
+          "download_url": "https://github.com/spotinst/terraform-provider-spotinst/releases/download/v1.244.0/terraform-provider-spotinst_1.244.0_windows_amd64.zip",
+          "shasum": "f71954d091a75228656ee3dac32bf211a439400889ca215465fb18b8e22330d4"
+        }
+      ]
+    },
+    {
       "version": "1.243.0",
       "protocols": [
         "5.0"
