@@ -1,6 +1,100 @@
 {
   "versions": [
     {
+      "version": "3.6.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-acme_3.6.0_darwin_amd64.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_darwin_amd64.zip",
+          "shasum": "22aef99c47b369f9b40d7f18c2c5cc6dee69e17c4a39aadedbc5fa917df6d92d"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-acme_3.6.0_darwin_arm64.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_darwin_arm64.zip",
+          "shasum": "99b8e60838dc4fccc8d0a9a03e3e2112fad882db2edf1fb1ded07e69144cc331"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-acme_3.6.0_freebsd_386.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_freebsd_386.zip",
+          "shasum": "fff7ce99a177ab6033973df8fd6863cee8ddd17327d5f6d4002173c6b71b1b55"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-acme_3.6.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_freebsd_amd64.zip",
+          "shasum": "ba69cbb70df5042e00fe3d7ac8cdccec65716cf51cf75510a4cc4c86bf11464f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-acme_3.6.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_freebsd_arm64.zip",
+          "shasum": "46415d0d4ed56a7f01aae4935bc8c72943d38b6870f6d005aa07d34db1ef5ed3"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-acme_3.6.0_linux_386.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_linux_386.zip",
+          "shasum": "bd0778a9b02bbee107048573781408abf7f2f081273ec3d2e63c52004e5887ba"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-acme_3.6.0_linux_amd64.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_linux_amd64.zip",
+          "shasum": "0fecb3b788f7eac382b128cb72b8db692132936aeb0625927a96bd1ea0a5901e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-acme_3.6.0_linux_arm.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_linux_arm.zip",
+          "shasum": "343fd8dfff60c1b70178818798dc87cc5623f0d920d26e8efd939d0acf192936"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-acme_3.6.0_linux_arm64.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_linux_arm64.zip",
+          "shasum": "160d7f59164446470a65a1dd6b61423766c4d362d7ccc48bf01d607355e701b1"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-acme_3.6.0_windows_386.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_windows_386.zip",
+          "shasum": "302f3ba2441201e5c8b148aa19aa6a70bdfe8f9eea36463b87ba01720da1b631"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-acme_3.6.0_windows_amd64.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_windows_amd64.zip",
+          "shasum": "96a6fbf92d6ff46df3f5bf8b17ba9e21a4d5a1e5223f1cd01fd4f649fe280e77"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-acme_3.6.0_windows_arm64.zip",
+          "download_url": "https://github.com/vancluever/terraform-provider-acme/releases/download/v3.6.0/terraform-provider-acme_3.6.0_windows_arm64.zip",
+          "shasum": "122efd6888263053ac1e726efb1a212e4791b54272cc2e8730efaeb007cff92d"
+        }
+      ]
+    },
+    {
       "version": "3.5.0",
       "protocols": [
         "5.0"
