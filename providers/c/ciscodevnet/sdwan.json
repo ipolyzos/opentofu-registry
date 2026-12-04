@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.12.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-sdwan_0.12.1_darwin_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_darwin_amd64.zip",
+          "shasum": "cd557b2364b6e4513c8418888117816cc645087007160d996208a1104454f878"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-sdwan_0.12.1_darwin_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_darwin_arm64.zip",
+          "shasum": "626ac236ca309e62fa9ec61a16cb8c5dd4548915c46ea7c8ebcfc01bffdfd26b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-sdwan_0.12.1_freebsd_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_freebsd_386.zip",
+          "shasum": "42a0a50edee2c289e7dff07f43ebf98d555d3428e3482c911ec23988f3916e0f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-sdwan_0.12.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_freebsd_amd64.zip",
+          "shasum": "e7e2f1160d2aa1ac0d121e3361e183a9dbdcbef2b105bec1754a15c6ef870e26"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-sdwan_0.12.1_freebsd_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_freebsd_arm.zip",
+          "shasum": "8e269de9f73fba45af5605845f173617065f115041c05f19201df721484dbb76"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-sdwan_0.12.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_freebsd_arm64.zip",
+          "shasum": "f5f5978ed9a4d69163ce5f60053791b1b377188162df5f2401b683db6cab569e"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-sdwan_0.12.1_linux_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_linux_386.zip",
+          "shasum": "3cc44347322d605760da446c941f56c39b575add930106984ef6c2cf542d06d6"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-sdwan_0.12.1_linux_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_linux_amd64.zip",
+          "shasum": "ee48261a47e896c55a0f7f9214425f14b380799f07f1f0ce052c3ee0ddb970f4"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-sdwan_0.12.1_linux_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_linux_arm.zip",
+          "shasum": "025105f706f88675cb498b15d10f1d706dc62e7717501f0dfacd8021005e5d78"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-sdwan_0.12.1_linux_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_linux_arm64.zip",
+          "shasum": "17fb56985b387dcf515f468310556cdaacc9ad0e9bd1fd6677250580d202a876"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-sdwan_0.12.1_windows_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_windows_386.zip",
+          "shasum": "6e136d329c62842f0fae7a06ab20555a8be90bee27720083e1fc5ddc1f21b0e8"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-sdwan_0.12.1_windows_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_windows_amd64.zip",
+          "shasum": "e774f75d255d3d78787c186a644f48e93949d7e82e2735b4568ad7ac63ba6af5"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-sdwan_0.12.1_windows_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-sdwan/releases/download/v0.12.1/terraform-provider-sdwan_0.12.1_windows_arm64.zip",
+          "shasum": "b1955df3bdc76b2200fb97203fb323e3a7494e90a811b313b1b66c16750775a3"
+        }
+      ]
+    },
+    {
       "version": "0.12.0",
       "protocols": [
         "6.0"
