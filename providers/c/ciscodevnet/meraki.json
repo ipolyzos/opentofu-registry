@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.17.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-meraki_1.17.0_darwin_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_darwin_amd64.zip",
+          "shasum": "7dcc3c2756991cfbf4a039fd5e65bd325e496158274c1ba04070e7140cf057b0"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-meraki_1.17.0_darwin_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_darwin_arm64.zip",
+          "shasum": "749a58ee335cc9067438f8cc8a8f071c329718ca611fe55250627b2485d2d028"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-meraki_1.17.0_freebsd_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_freebsd_386.zip",
+          "shasum": "378addc909d2797cef220f34a4e6eb4752ce3a3bc5e233f060896282d7a8bc9f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-meraki_1.17.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_freebsd_amd64.zip",
+          "shasum": "689d1544c0811b0580412b6bc76d6770a7ac8386428ffaf8f74507c2de0c092a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-meraki_1.17.0_freebsd_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_freebsd_arm.zip",
+          "shasum": "ecef01cc172920b7870f687231f09ef3c3abe33b684efa53869c83ac27a1df86"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-meraki_1.17.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_freebsd_arm64.zip",
+          "shasum": "6ce1b1f9aee1cf00e9616b5544385c19c27537e10e8b0be5d04f11220727e982"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-meraki_1.17.0_linux_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_linux_386.zip",
+          "shasum": "9138b2c90fa9a45d90a493c8c0d0feed9d74f3989b4aa130919ca2d5687728db"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-meraki_1.17.0_linux_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_linux_amd64.zip",
+          "shasum": "caa4e8767e0bbebf378cf7a4e681b9409e3723d295ff871565ac6ce24e621b41"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-meraki_1.17.0_linux_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_linux_arm.zip",
+          "shasum": "f5cec7b419ab18c595a07e91f08d1c0a5febabc87de0c1e74115d7326a54cdaa"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-meraki_1.17.0_linux_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_linux_arm64.zip",
+          "shasum": "8c39e8b1ed9b9291b1d8ad7549ab8f8d2f9b3a1bc59b565859c95369213b5b56"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-meraki_1.17.0_windows_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_windows_386.zip",
+          "shasum": "6307a9096f92aa119bdfaf778df056738d1413db8811745c856896a00bfe5d6a"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-meraki_1.17.0_windows_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_windows_amd64.zip",
+          "shasum": "379ce9fefd96797e0fcd799edcba67bac6e76b3ea0b3cff0c5510720beb28a4e"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-meraki_1.17.0_windows_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-meraki/releases/download/v1.17.0/terraform-provider-meraki_1.17.0_windows_arm64.zip",
+          "shasum": "990e9e67fbd3c5aa1b066b59e01e3e9a0f324f9d26c1a8c5ceb5a4d6483242bc"
+        }
+      ]
+    },
+    {
       "version": "1.16.0",
       "protocols": [
         "6.0"
