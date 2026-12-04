@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.30.8",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-spectrocloud_0.30.8_darwin_amd64.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_darwin_amd64.zip",
+          "shasum": "5c53e11971a48092b262bbf608f8f30d94b1162d858c490e5ff866585e5689b3"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-spectrocloud_0.30.8_darwin_arm64.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_darwin_arm64.zip",
+          "shasum": "6e40a60a0dc2fa1fe4332fbe9284c4a96ad0e896436485312fbcdcbcb3065844"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-spectrocloud_0.30.8_freebsd_386.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_freebsd_386.zip",
+          "shasum": "3154b8aa9f657567bc8c3fa3fa3b87039118b0e4aff144e209834b76101f3ee1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-spectrocloud_0.30.8_freebsd_amd64.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_freebsd_amd64.zip",
+          "shasum": "15f5f41febfffe6c11fe896b4b458825c38a596def7c1bc5e0157a1f195d2891"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-spectrocloud_0.30.8_freebsd_arm.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_freebsd_arm.zip",
+          "shasum": "3f146e817d44f9ec7eac5ba0a7d731154fab4bfc5d8c64a7b947fd859f7c92d1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-spectrocloud_0.30.8_freebsd_arm64.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_freebsd_arm64.zip",
+          "shasum": "21cb94369c2ec5cafeade93ca51c9a417fc3e39319e70839af3f4d6775fcb8ce"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-spectrocloud_0.30.8_linux_386.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_linux_386.zip",
+          "shasum": "c21399111b3831cba1159fdbe2ce5f293e54b2b332355f6478274abaa58c5df8"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-spectrocloud_0.30.8_linux_amd64.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_linux_amd64.zip",
+          "shasum": "46ffe634b7dd2651b20a575baaf8a70fa0ceff63b00ae6d426df55cdac62b86e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-spectrocloud_0.30.8_linux_arm.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_linux_arm.zip",
+          "shasum": "baf7af068c06a4dac7eef85bd10e74f4a315c07dbf9905fefebe7faf9a2b37f4"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-spectrocloud_0.30.8_linux_arm64.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_linux_arm64.zip",
+          "shasum": "ec0ffd0509cf2a446233b4aca2e6990dc0a308056185422dd176149c1a49ff19"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-spectrocloud_0.30.8_windows_386.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_windows_386.zip",
+          "shasum": "e55bec27bdfce1f7d2e219229c0a8bd83091f25ff651f0fa93da0ca36100f50d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-spectrocloud_0.30.8_windows_amd64.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_windows_amd64.zip",
+          "shasum": "6daae69de0c7f114043a4b37920a778313b68af56a52e37f75da9c946e9a9c9a"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-spectrocloud_0.30.8_windows_arm64.zip",
+          "download_url": "https://github.com/spectrocloud/terraform-provider-spectrocloud/releases/download/v0.30.8/terraform-provider-spectrocloud_0.30.8_windows_arm64.zip",
+          "shasum": "c9f4fe8317e63ad6b4e6714c3d77b0151e610e60dca27875b18ab6ad1f5da028"
+        }
+      ]
+    },
+    {
       "version": "0.30.7",
       "protocols": [
         "5.0"
