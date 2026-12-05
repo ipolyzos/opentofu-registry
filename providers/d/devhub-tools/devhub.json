@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.2.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-devhub_3.2.0_darwin_amd64.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_darwin_amd64.zip",
+          "shasum": "320863ca37f89377ea3685afccb51e63202ddeefd2e85570ecfe21a2b06c57e0"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-devhub_3.2.0_darwin_arm64.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_darwin_arm64.zip",
+          "shasum": "652caa034f7417afcc20896ef34e791557273695a21ef3ffec3e9485cf4920e2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-devhub_3.2.0_freebsd_386.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_freebsd_386.zip",
+          "shasum": "b96963aebff636860062806339988e556375c99e52960efd1a1920b35fc43a18"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-devhub_3.2.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_freebsd_amd64.zip",
+          "shasum": "a96c859aa0b66d709a82b28a06df2f649d0bb6d1b4a7f6f4e2f28d41f448bddb"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-devhub_3.2.0_freebsd_arm.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_freebsd_arm.zip",
+          "shasum": "5a551c8c8e2c3a5bca337bf919e6818cfd7a773b19bd6f80f6c7c0c89e2a7c1b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-devhub_3.2.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_freebsd_arm64.zip",
+          "shasum": "634acf3720ce3d4f659d2342943f45b6ad2984e193cf6e6534265e7ba9c7cdb7"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-devhub_3.2.0_linux_386.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_linux_386.zip",
+          "shasum": "cdd1feb1a740d9892d836a8b847c37cac12c7afb7d152a673675a6f2504a35ca"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-devhub_3.2.0_linux_amd64.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_linux_amd64.zip",
+          "shasum": "49def7aa28120fc59226a312bbd7ec534b17bf7e43180033bb3e599846e99151"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-devhub_3.2.0_linux_arm.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_linux_arm.zip",
+          "shasum": "78c106587fe5fb9b67021213efe1f42887b473ca7aeec5b98f381f103ee911a6"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-devhub_3.2.0_linux_arm64.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_linux_arm64.zip",
+          "shasum": "70ab5d7dc9506f0e1df5972a5bceb10b4ddc76c69f67d71f1b62d1ffd1ab1071"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-devhub_3.2.0_windows_386.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_windows_386.zip",
+          "shasum": "75fa72fa1db7f58956aa69056a32ea43417f91cc716c8afa4262e6a3f37ebdc7"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-devhub_3.2.0_windows_amd64.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_windows_amd64.zip",
+          "shasum": "d6928ef46b06900cffcbf83dc5afb35ef4be5bb9526f3ddae1f55da0c0eff6e9"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-devhub_3.2.0_windows_arm64.zip",
+          "download_url": "https://github.com/devhub-tools/terraform-provider-devhub/releases/download/v3.2.0/terraform-provider-devhub_3.2.0_windows_arm64.zip",
+          "shasum": "af170c840c6b03df6758bb584341a4e33f87baccd2b2e2faeef5f9eb73b6b8c7"
+        }
+      ]
+    },
+    {
       "version": "3.1.2",
       "protocols": [
         "6.0"
