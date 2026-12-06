@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "2.8.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-utils_2.8.0_darwin_amd64.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_darwin_amd64.zip",
+          "shasum": "136a6c1eccd29c86fda9ffeff2348f4333972d4ab37c88210b0ab09fb60250b1"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-utils_2.8.0_darwin_arm64.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_darwin_arm64.zip",
+          "shasum": "e704834f124b2169a04988989122a20f69583f1cdbdfcf237bfc38f93578d67e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-utils_2.8.0_freebsd_386.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_freebsd_386.zip",
+          "shasum": "0a694e9569e8d596ff35c52054642043619ee22b4e63ee5f6e23c09c5525efd5"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-utils_2.8.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_freebsd_amd64.zip",
+          "shasum": "1101c1abbc2b320959ccf5201600f71908b2b6641edb7423c88b4f700102175e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-utils_2.8.0_freebsd_arm.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_freebsd_arm.zip",
+          "shasum": "863cf04e29d8f0645e1452582c7f3508e9ed66096bdd859c8fe0b5ffb20f5a83"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-utils_2.8.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_freebsd_arm64.zip",
+          "shasum": "a0ae33f2baf2cfc90230a5d6ac92a134bceb16b479a8453a6adef7757f408266"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-utils_2.8.0_linux_386.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_linux_386.zip",
+          "shasum": "de173378a625c62043d308e2c9c140b85527d59c3737680c69fd928299dab6d1"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-utils_2.8.0_linux_amd64.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_linux_amd64.zip",
+          "shasum": "961d49ba92a1d6dd49b9be840bc2327a9857ed48b46a21d285f7a6f1452cfcf4"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-utils_2.8.0_linux_arm.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_linux_arm.zip",
+          "shasum": "52115031fe249e1103d35da1c06f265f9ee9f060c96fbd9708ba0ae68e9515e0"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-utils_2.8.0_linux_arm64.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_linux_arm64.zip",
+          "shasum": "4d85e22abd30494631bf48ccba78a1e77df028ee35e8916002e869f8e39f9d11"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-utils_2.8.0_windows_386.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_windows_386.zip",
+          "shasum": "06133285cb5ac350471d3018086a4edd842f990ae7f74420302226fd61e87c5b"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-utils_2.8.0_windows_amd64.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_windows_amd64.zip",
+          "shasum": "645321ea9c57f0bc9e95582254c07511013227e543163a986175a4d8e73350f7"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-utils_2.8.0_windows_arm64.zip",
+          "download_url": "https://github.com/netascode/terraform-provider-utils/releases/download/v2.8.0/terraform-provider-utils_2.8.0_windows_arm64.zip",
+          "shasum": "14bf7f53ba6a5b6bff640ff54ae3d2f047dc50c8e170909bec4f943fc8b7d20e"
+        }
+      ]
+    },
+    {
       "version": "2.7.0",
       "protocols": [
         "6.0"
