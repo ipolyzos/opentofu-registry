@@ -1,6 +1,58 @@
 {
   "versions": [
     {
+      "version": "1.0.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/inuits/terraform-provider-cortex/releases/download/v1.0.0/terraform-provider-cortex_1.0.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/inuits/terraform-provider-cortex/releases/download/v1.0.0/terraform-provider-cortex_1.0.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-cortex_1.0.0_darwin_amd64.zip",
+          "download_url": "https://github.com/inuits/terraform-provider-cortex/releases/download/v1.0.0/terraform-provider-cortex_1.0.0_darwin_amd64.zip",
+          "shasum": "47ce997d4a14743afb1d228630f16121f2f7883195f062cda69d252ada356646"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-cortex_1.0.0_darwin_arm64.zip",
+          "download_url": "https://github.com/inuits/terraform-provider-cortex/releases/download/v1.0.0/terraform-provider-cortex_1.0.0_darwin_arm64.zip",
+          "shasum": "9fde98ba6e18b66164d393b064c4087d09d6d953cff13af05ae8f738f7ac5a30"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-cortex_1.0.0_linux_amd64.zip",
+          "download_url": "https://github.com/inuits/terraform-provider-cortex/releases/download/v1.0.0/terraform-provider-cortex_1.0.0_linux_amd64.zip",
+          "shasum": "aee8ff31cf94cc3f70aa770a3345e4c6c0d493d8962fa04429e8726472538b5c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-cortex_1.0.0_linux_arm64.zip",
+          "download_url": "https://github.com/inuits/terraform-provider-cortex/releases/download/v1.0.0/terraform-provider-cortex_1.0.0_linux_arm64.zip",
+          "shasum": "6065cd307e777d11c3656d03cd775306ccfef0b3d96856851d7469160d713752"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-cortex_1.0.0_windows_amd64.zip",
+          "download_url": "https://github.com/inuits/terraform-provider-cortex/releases/download/v1.0.0/terraform-provider-cortex_1.0.0_windows_amd64.zip",
+          "shasum": "089637d4e8e6bb93dc22bce507bbbbcd4fa308a5e704a57c64f37b0a3b7fdac4"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-cortex_1.0.0_windows_arm64.zip",
+          "download_url": "https://github.com/inuits/terraform-provider-cortex/releases/download/v1.0.0/terraform-provider-cortex_1.0.0_windows_arm64.zip",
+          "shasum": "687d5acae29ed57a9a7fc2bf2277944d7b268b21af28113b2952be46cbfbba21"
+        }
+      ]
+    },
+    {
       "version": "0.0.3",
       "protocols": [
         "5.0"
