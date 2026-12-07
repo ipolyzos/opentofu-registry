@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "4.68.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-aiven_4.68.0_darwin_amd64.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_darwin_amd64.zip",
+          "shasum": "c90ffd4e603df63fd598c2c8de48b8fd60c86d51258c32801b9f0e3258da7875"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-aiven_4.68.0_darwin_arm64.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_darwin_arm64.zip",
+          "shasum": "1a06e8a528ca10b8cd23f53576cd3086e3460ed7dbdb77288ef38a29927042fc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-aiven_4.68.0_freebsd_386.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_freebsd_386.zip",
+          "shasum": "e904afbb378eb9e7b459da1f71aa9889311106bfb8b82c793227e3debe45bcac"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-aiven_4.68.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_freebsd_amd64.zip",
+          "shasum": "23c707005c97aac920e7b1533042f544725fc6758051fab0ccdac8b2281f37bc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-aiven_4.68.0_freebsd_arm.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_freebsd_arm.zip",
+          "shasum": "f5a17ab9d7d9104eca1b1a36d5962be277976761c8188c96af690449fc1a08ce"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-aiven_4.68.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_freebsd_arm64.zip",
+          "shasum": "0e847420d1fd7cb95f66e11c02df38ede19746c84180b15b493a2782b2278eed"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-aiven_4.68.0_linux_386.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_linux_386.zip",
+          "shasum": "d5e392553b6d48b732919ffcd465912c18343b4cad5bf49b6fe632eba64cd682"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-aiven_4.68.0_linux_amd64.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_linux_amd64.zip",
+          "shasum": "8f2dc6c285dccdaf5e73aecd9c1455d199ee1be48d73acc2bcc655223897d0fd"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-aiven_4.68.0_linux_arm.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_linux_arm.zip",
+          "shasum": "66d5a00c636aa3142e4f1fb1b66d56c7175950d1384af069b891e4b091d3a6cf"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-aiven_4.68.0_linux_arm64.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_linux_arm64.zip",
+          "shasum": "40df16a5bd3c675ce73ef94ad9868c1f13928878606ad386abcedb3d6a1e0839"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-aiven_4.68.0_windows_386.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_windows_386.zip",
+          "shasum": "b14401d4931e9ab39017ab96bf19918400f9036ca74c313a6c63aba4f45bd893"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-aiven_4.68.0_windows_amd64.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_windows_amd64.zip",
+          "shasum": "bd25c806d399bbc15ce52089c86e72793f05fc2503785bd8a80402e0728a5df9"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-aiven_4.68.0_windows_arm64.zip",
+          "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.0/terraform-provider-aiven_4.68.0_windows_arm64.zip",
+          "shasum": "bb3f0f7409fffe9dfed3bd05b27434de5abd841d55c608b277d6148544e2956b"
+        }
+      ]
+    },
+    {
       "version": "4.67.0",
       "protocols": [
         "5.0"
