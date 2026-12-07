@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.24.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-temporal_0.24.0_darwin_amd64.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_darwin_amd64.zip",
+          "shasum": "66ca8a65463661bcc4f98aa5de01f86cabb1dcde9fdb3257983c21e392c212e0"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-temporal_0.24.0_darwin_arm64.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_darwin_arm64.zip",
+          "shasum": "a1249d3e7d1f3d16d9daceb4b22e5617c2b0645949540adf652ec9795e26375c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-temporal_0.24.0_freebsd_386.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_freebsd_386.zip",
+          "shasum": "07e3070793b2762a1102759fc91d6592bb38e6ec7a09c548c5e1273ef2953bbc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-temporal_0.24.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_freebsd_amd64.zip",
+          "shasum": "775e5cfefc966bb645175e8d457a088d2adcf1eb0ee10f541d5633dc6c0741ae"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-temporal_0.24.0_freebsd_arm.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_freebsd_arm.zip",
+          "shasum": "2bb3dfa54367cace83ee1ec44cd4a7461a2e1b7051bf83ddde5c078e43ad69b9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-temporal_0.24.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_freebsd_arm64.zip",
+          "shasum": "fa9dbbcb28869219ddb1e910fb1c96ae86211cc63a757c2d7f31b2dd50eac5a7"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-temporal_0.24.0_linux_386.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_linux_386.zip",
+          "shasum": "c27ec03d1e0e4bd2dd99fca5ece671be367875e46d51b9cdc6d09e412fd4f712"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-temporal_0.24.0_linux_amd64.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_linux_amd64.zip",
+          "shasum": "4eb1ba9c484164646a0c54415c2800a96e6a7e27acf4b717221dfaf1702f758b"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-temporal_0.24.0_linux_arm.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_linux_arm.zip",
+          "shasum": "4b4b78063ea81e9e161b1fb56272450d17db61374a89bc3902abcdba4325b464"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-temporal_0.24.0_linux_arm64.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_linux_arm64.zip",
+          "shasum": "806fe0ae04adeb7579361880afcb7415f0bf4525d9d3e0d6c8f8df2b95672794"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-temporal_0.24.0_windows_386.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_windows_386.zip",
+          "shasum": "33f126c20e29594c7db0bbe15eea0b5a4bac99d8f4caf277a1960c6bff28ab78"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-temporal_0.24.0_windows_amd64.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_windows_amd64.zip",
+          "shasum": "329789d9d3735eedc65bae4505be737259a57e5d891bf03cf409588618ec4b86"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-temporal_0.24.0_windows_arm64.zip",
+          "download_url": "https://github.com/platacard/terraform-provider-temporal/releases/download/v0.24.0/terraform-provider-temporal_0.24.0_windows_arm64.zip",
+          "shasum": "cc59582176d6501728b8ce3f0a03be4c1644b33e5a65bb3e1ebb467328c2f7bb"
+        }
+      ]
+    },
+    {
       "version": "0.23.0",
       "protocols": [
         "6.0"
