@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "2026.11.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-authentik_2026.11.0_darwin_amd64.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_darwin_amd64.zip",
+          "shasum": "7bd5cb2fc5baba7a7b0b9ba222bd50b5484fa9a477297d9cd41c710860d0f3c5"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-authentik_2026.11.0_darwin_arm64.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_darwin_arm64.zip",
+          "shasum": "cbfac4f08bcf37ed33f0da79582d0ab3bdaf7d6d17c1aa74607163b553b90aca"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-authentik_2026.11.0_freebsd_386.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_freebsd_386.zip",
+          "shasum": "579461f034b4e5f77c898554b1d9b0d21019df2ec7e25ba41aa4de514cd6a297"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-authentik_2026.11.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_freebsd_amd64.zip",
+          "shasum": "86d4ed608882d8a143678d69453f0e3f0547efaa095d3787b20307f6d422c4ab"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-authentik_2026.11.0_freebsd_arm.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_freebsd_arm.zip",
+          "shasum": "57babe6480dfbcd018a7a450bf6bbb9a9d3c6780b9b5a2c1e74fb765b79f5108"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-authentik_2026.11.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_freebsd_arm64.zip",
+          "shasum": "2fdf5ccb85974ee13daf56951fd9ea496079af7c027239cb29d64603028a508b"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-authentik_2026.11.0_linux_386.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_linux_386.zip",
+          "shasum": "9473c503eca1f774f360042bf5ecdebb35bddd5fdf7318619ab914bcb8786a61"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-authentik_2026.11.0_linux_amd64.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_linux_amd64.zip",
+          "shasum": "380ea9e24a5a5eb2ba7c775406fc15a962158470cefe1d20433ff57d2922e621"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-authentik_2026.11.0_linux_arm.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_linux_arm.zip",
+          "shasum": "54b4106f254c45c670c195c3b2d5b44d45a562b8a5f82e2dfd9f83b5a651da43"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-authentik_2026.11.0_linux_arm64.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_linux_arm64.zip",
+          "shasum": "93df8178634da6e8d9927a12fad4c03d819f5869c199ede596ed69e5b417cf03"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-authentik_2026.11.0_windows_386.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_windows_386.zip",
+          "shasum": "57465adcb4f958b869479b0ec8600b9f8d363f720cb5674541ba838f8035ee8f"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-authentik_2026.11.0_windows_amd64.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_windows_amd64.zip",
+          "shasum": "18ec6c60a92d87fb30a32e3b42fb6d8d2457b16ace7c7b137e54ec1281757ba2"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-authentik_2026.11.0_windows_arm64.zip",
+          "download_url": "https://github.com/beryju/terraform-provider-authentik/releases/download/v2026.11.0/terraform-provider-authentik_2026.11.0_windows_arm64.zip",
+          "shasum": "39a45ba9f471264e3005ec18c9704546395d28fa5307147051edf8e1b3976a52"
+        }
+      ]
+    },
+    {
       "version": "2026.8.2",
       "protocols": [
         "5.0"
