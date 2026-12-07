@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.13.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-ixcloud_1.13.0_darwin_amd64.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_darwin_amd64.zip",
+          "shasum": "8469535524c835705e38e075a3f1816029baa70b677dcf84003811418226f857"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-ixcloud_1.13.0_darwin_arm64.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_darwin_arm64.zip",
+          "shasum": "7676191be1e7cf899b44af8c97a094dddbd3f03b9b8e5905ad3bb71f1d845486"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-ixcloud_1.13.0_freebsd_386.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_freebsd_386.zip",
+          "shasum": "99c970ca8eb3eac77177e5af774b787c3bb11521f7177dc5df1eae866e0900f0"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-ixcloud_1.13.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_freebsd_amd64.zip",
+          "shasum": "1d65b32b75bb447046aaebd964e3a182ff56f5334b5b10989c12433ecfc22e13"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-ixcloud_1.13.0_freebsd_arm.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_freebsd_arm.zip",
+          "shasum": "0c6982faab69800b5c949e0a31d255c53fe9dba73b8449a923174a55c02e7ce9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-ixcloud_1.13.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_freebsd_arm64.zip",
+          "shasum": "94f070c1bdffc00dfb14fcd98691978c0407dc44848f9c44fcd3c54e47d5a033"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-ixcloud_1.13.0_linux_386.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_linux_386.zip",
+          "shasum": "bb7fb23132cb58e7d50dc4265fda4b86126e4f1bf49af1376dd82bab087990b6"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-ixcloud_1.13.0_linux_amd64.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_linux_amd64.zip",
+          "shasum": "cd03b13eff7d3db88e286cea83f2a7d702f85b806cb2518798b66b469f35ed2f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-ixcloud_1.13.0_linux_arm.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_linux_arm.zip",
+          "shasum": "db31f4065e288ee7de7e10810a29828011720d86412d22c8b2944009f7e5af31"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-ixcloud_1.13.0_linux_arm64.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_linux_arm64.zip",
+          "shasum": "4b5d502f30c9ff366efe473bc73fbc7abb675e350c462f20040e85b265831bcf"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-ixcloud_1.13.0_windows_386.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_windows_386.zip",
+          "shasum": "e0f5b06af9c5b48264a059c142e8cdb49d9c0aaa3ee5beebda91b6853ab4add4"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-ixcloud_1.13.0_windows_amd64.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_windows_amd64.zip",
+          "shasum": "45238456133e9a9dbb35fc69b8db264ba2043ffbe51ae4647bdc06f9b5c03e15"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-ixcloud_1.13.0_windows_arm64.zip",
+          "download_url": "https://github.com/inventxag/terraform-provider-ixcloud/releases/download/v1.13.0/terraform-provider-ixcloud_1.13.0_windows_arm64.zip",
+          "shasum": "2eceacd97f19b88852cc6d939fe6e9984c7c93acce10f0a6104bb03e802533e0"
+        }
+      ]
+    },
+    {
       "version": "1.12.1",
       "protocols": [
         "6.0"
