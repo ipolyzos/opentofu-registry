@@ -1,6 +1,44 @@
 {
   "versions": [
     {
+      "version": "0.5.22",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/chainguard-dev/terraform-provider-cosign/releases/download/v0.5.22/terraform-provider-cosign_0.5.22_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/chainguard-dev/terraform-provider-cosign/releases/download/v0.5.22/terraform-provider-cosign_0.5.22_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-cosign_0.5.22_darwin_amd64.zip",
+          "download_url": "https://github.com/chainguard-dev/terraform-provider-cosign/releases/download/v0.5.22/terraform-provider-cosign_0.5.22_darwin_amd64.zip",
+          "shasum": "f30485c41a6a5f316b858b6e01a4d96cb6cc23c896879ad90059f21c84f93bd7"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-cosign_0.5.22_darwin_arm64.zip",
+          "download_url": "https://github.com/chainguard-dev/terraform-provider-cosign/releases/download/v0.5.22/terraform-provider-cosign_0.5.22_darwin_arm64.zip",
+          "shasum": "49e0aebd71161d06585f29eeddfe4ad2b6e0f2a39d54b4734a394d644fa93251"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-cosign_0.5.22_linux_amd64.zip",
+          "download_url": "https://github.com/chainguard-dev/terraform-provider-cosign/releases/download/v0.5.22/terraform-provider-cosign_0.5.22_linux_amd64.zip",
+          "shasum": "037887b7fe6ec4b3052ee2bdfc55011de6fd53ed646441a1e74229378896348c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-cosign_0.5.22_linux_arm64.zip",
+          "download_url": "https://github.com/chainguard-dev/terraform-provider-cosign/releases/download/v0.5.22/terraform-provider-cosign_0.5.22_linux_arm64.zip",
+          "shasum": "d89ebd1b17e7225444cbe587907b18a11ab6e64a3a69ae1843155eeba9816c62"
+        }
+      ]
+    },
+    {
       "version": "0.5.21",
       "protocols": [
         "6.0"
