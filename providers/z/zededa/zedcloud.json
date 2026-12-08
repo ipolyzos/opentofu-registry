@@ -1,6 +1,114 @@
 {
   "versions": [
     {
+      "version": "2.9.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-zedcloud_2.9.0_darwin_amd64.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_darwin_amd64.zip",
+          "shasum": "09e20f9c64422247077251ce683c74da8c5d780037175e6edc12ebf161081f01"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-zedcloud_2.9.0_darwin_arm64.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_darwin_arm64.zip",
+          "shasum": "56fd1d59a12d3008df29a3174b38dc77be89faaa940b006ddc8044faf5f923d1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-zedcloud_2.9.0_freebsd_386.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_freebsd_386.zip",
+          "shasum": "c99512f4850ce2026fdd8b442ac955010accc47085f51d42396861d6fe3aea6d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-zedcloud_2.9.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_freebsd_amd64.zip",
+          "shasum": "17421f4b3f10525a5e859b2261827460b5e1e7235b347f89c322c6aeb1fc5435"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-zedcloud_2.9.0_freebsd_arm.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_freebsd_arm.zip",
+          "shasum": "30aa705743c93142d9edfeda0dd41aeb2701d95af27ee53b39464a4cd98bb1af"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-zedcloud_2.9.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_freebsd_arm64.zip",
+          "shasum": "d3559fb07c3be5c7a7603674d5abacee771623592c37ab4925eb907b0be99ae8"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-zedcloud_2.9.0_linux_386.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_linux_386.zip",
+          "shasum": "c6bfc9a223bfee3ac4e35e500c6b33b84328dbff23b06ba813a228cd916c4296"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-zedcloud_2.9.0_linux_amd64.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_linux_amd64.zip",
+          "shasum": "86349ece9bc63521e8a3402d0e11e568c853d44e3289ab783c7a43834273121a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-zedcloud_2.9.0_linux_arm.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_linux_arm.zip",
+          "shasum": "fd1fed24ef92171e09d3cf4592e60af9f4747a1da6789fb84f6d26b4e9a14800"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-zedcloud_2.9.0_linux_arm64.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_linux_arm64.zip",
+          "shasum": "32c6f80a7f77ae8032cf61111ab7b05ef61e2db20741b0a972d7338cba2813c7"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-zedcloud_2.9.0_windows_386.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_windows_386.zip",
+          "shasum": "f094d2e1e93d0851b3c5313ae0b5fd4b57bee5f60e920d8991bbd7bb26ab4c85"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-zedcloud_2.9.0_windows_amd64.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_windows_amd64.zip",
+          "shasum": "bf42070280c5991f435f1310dbeea72d36da0bbc31fb47c76787e1786f7a93da"
+        },
+        {
+          "os": "windows",
+          "arch": "arm",
+          "filename": "terraform-provider-zedcloud_2.9.0_windows_arm.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_windows_arm.zip",
+          "shasum": "9ec9e97eb22c95d41aaddcccdb0f04b00da001d2b0b016826d7ab41851a6ab39"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-zedcloud_2.9.0_windows_arm64.zip",
+          "download_url": "https://github.com/zededa/terraform-provider-zedcloud/releases/download/v2.9.0/terraform-provider-zedcloud_2.9.0_windows_arm64.zip",
+          "shasum": "a28ca341152fa3696cfe5d7f570ff3f2bd68f890d3e2efad0693a9d26db0b6e1"
+        }
+      ]
+    },
+    {
       "version": "2.9.0-rc4",
       "protocols": [
         "5.0"
