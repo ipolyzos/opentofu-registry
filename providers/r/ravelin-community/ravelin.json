@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.6.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-ravelin_1.6.0_darwin_amd64.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_darwin_amd64.zip",
+          "shasum": "316b4f98adf5b0b4bcf439f5a78de1d050040af61d93eca1d64c3f0e433371d0"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-ravelin_1.6.0_darwin_arm64.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_darwin_arm64.zip",
+          "shasum": "af4cae20d562fad78af505ebf3ded8f460e46524570eace8a4284eb161f1e062"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-ravelin_1.6.0_freebsd_386.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_freebsd_386.zip",
+          "shasum": "3f622184fba9d7d52bc7fa075783acc618af07cb02f638935e9f394bf05637cf"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-ravelin_1.6.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_freebsd_amd64.zip",
+          "shasum": "30f1a1679f1d58c81c4b5ff182bed29f81c9cfd705210723eef71aea3be84f98"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-ravelin_1.6.0_freebsd_arm.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_freebsd_arm.zip",
+          "shasum": "4e5b41a19d2a634c0b9c5bb3991a89d8142620b4bad07373e59bb6c4ea7ef3ff"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-ravelin_1.6.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_freebsd_arm64.zip",
+          "shasum": "5f6486ba744b9f3f6b39efa8f1657e0475dc3d22a53866eb2850f2b48669f97a"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-ravelin_1.6.0_linux_386.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_linux_386.zip",
+          "shasum": "6b8871ceab28ec29ab49e9a014214c95bf30e3e1bc0a266a3ee18816ccb1fb89"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-ravelin_1.6.0_linux_amd64.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_linux_amd64.zip",
+          "shasum": "004f2484f0de3d9b2fb46d25fd487af5cd8d323c17f65f13df9fe2a16b2a4f9c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-ravelin_1.6.0_linux_arm.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_linux_arm.zip",
+          "shasum": "a143cdae3b8424ab35f471f6387d58bfab715cd9034f40bbbf64a2e36d845a7a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-ravelin_1.6.0_linux_arm64.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_linux_arm64.zip",
+          "shasum": "2e6f5eae78119e9d935f041cc100e8db8388308d864f0a9fff4915e22ae8e628"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-ravelin_1.6.0_windows_386.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_windows_386.zip",
+          "shasum": "9f6c3a5f673ac9bf2b8673f9b1986632201ac47fc99a80dd3fc1bf7f3934bc00"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-ravelin_1.6.0_windows_amd64.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_windows_amd64.zip",
+          "shasum": "a890218b4e7fd7ede8fbef4548e7fe991955c78baa9a91002d8a6f812c6d46a5"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-ravelin_1.6.0_windows_arm64.zip",
+          "download_url": "https://github.com/ravelin-community/terraform-provider-ravelin/releases/download/v1.6.0/terraform-provider-ravelin_1.6.0_windows_arm64.zip",
+          "shasum": "c65eb1a2303840be39fe45c09ee28078c0e0b9ab2b560bbfb709841d613a0ce3"
+        }
+      ]
+    },
+    {
       "version": "1.5.4",
       "protocols": [
         "6.0"
