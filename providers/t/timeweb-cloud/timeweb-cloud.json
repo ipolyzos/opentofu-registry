@@ -1,6 +1,58 @@
 {
   "versions": [
     {
+      "version": "1.8.6",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/timeweb-cloud/terraform-provider-timeweb-cloud/releases/download/v1.8.6/terraform-provider-timeweb-cloud_1.8.6_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/timeweb-cloud/terraform-provider-timeweb-cloud/releases/download/v1.8.6/terraform-provider-timeweb-cloud_1.8.6_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-timeweb-cloud_1.8.6_darwin_amd64.zip",
+          "download_url": "https://github.com/timeweb-cloud/terraform-provider-timeweb-cloud/releases/download/v1.8.6/terraform-provider-timeweb-cloud_1.8.6_darwin_amd64.zip",
+          "shasum": "8e6c67ab9e8ca73f7a23938d5966c33013d277a272555075f5c108b208935998"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-timeweb-cloud_1.8.6_darwin_arm64.zip",
+          "download_url": "https://github.com/timeweb-cloud/terraform-provider-timeweb-cloud/releases/download/v1.8.6/terraform-provider-timeweb-cloud_1.8.6_darwin_arm64.zip",
+          "shasum": "702b3e78090d3f386b3d8031d22ac4b46bfa6a38b1d540b61aebb278fb3efb2a"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-timeweb-cloud_1.8.6_linux_amd64.zip",
+          "download_url": "https://github.com/timeweb-cloud/terraform-provider-timeweb-cloud/releases/download/v1.8.6/terraform-provider-timeweb-cloud_1.8.6_linux_amd64.zip",
+          "shasum": "4e561f935cafcab3cb3bb6ea183a685ae85324b1bf08673a18df4f9da35f7759"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-timeweb-cloud_1.8.6_linux_arm64.zip",
+          "download_url": "https://github.com/timeweb-cloud/terraform-provider-timeweb-cloud/releases/download/v1.8.6/terraform-provider-timeweb-cloud_1.8.6_linux_arm64.zip",
+          "shasum": "30961c2bfab777ad239c13727ad412f4159bd4b82893f471408b3edbdc0e2ccd"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-timeweb-cloud_1.8.6_windows_amd64.zip",
+          "download_url": "https://github.com/timeweb-cloud/terraform-provider-timeweb-cloud/releases/download/v1.8.6/terraform-provider-timeweb-cloud_1.8.6_windows_amd64.zip",
+          "shasum": "7462a747449587ad8d798911db06ef67bbe0de32a2fa84f1bb898cd48fa560b3"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-timeweb-cloud_1.8.6_windows_arm64.zip",
+          "download_url": "https://github.com/timeweb-cloud/terraform-provider-timeweb-cloud/releases/download/v1.8.6/terraform-provider-timeweb-cloud_1.8.6_windows_arm64.zip",
+          "shasum": "095ec353bbd710206782063e12cdadd7c5521762992b5a298730d8cf1735c940"
+        }
+      ]
+    },
+    {
       "version": "1.8.5",
       "protocols": [
         "5.0"
