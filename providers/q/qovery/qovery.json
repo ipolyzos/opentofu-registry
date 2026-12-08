@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.15.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-qovery_1.15.0_darwin_amd64.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_darwin_amd64.zip",
+          "shasum": "a1615c255401d5f6ad7d7401019c82a106668184c5ffb69454033f02daa7e304"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-qovery_1.15.0_darwin_arm64.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_darwin_arm64.zip",
+          "shasum": "abcdf21acd7f26482a5976b12c537bb860e92eb53e4452d7ab2e84b7f6b9e5d1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-qovery_1.15.0_freebsd_386.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_freebsd_386.zip",
+          "shasum": "6fa0bcacbf850a1d895efbe77035cf34f8c192e5696a1f9745210edebfaef6c5"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-qovery_1.15.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_freebsd_amd64.zip",
+          "shasum": "878e468853f77292009d2512501950e0d4ce1258d58309b82cd4dfc16c5dc1a8"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-qovery_1.15.0_freebsd_arm.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_freebsd_arm.zip",
+          "shasum": "d101ca70a519a29f641668bf3780626356718f336b7f9442269a80fc69e83463"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-qovery_1.15.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_freebsd_arm64.zip",
+          "shasum": "b8fb159cd9f9c3fa75ca61521a118af8374a8899f22dcb116dfb4ad361f38b93"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-qovery_1.15.0_linux_386.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_linux_386.zip",
+          "shasum": "cd4058efa0eb290ed10f424a13eba9687b377b6ac6b36ae98b480c54a8453e62"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-qovery_1.15.0_linux_amd64.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_linux_amd64.zip",
+          "shasum": "90970471332d9e003e9007dc62a1e90bc4f236754fa31cc3a13afc7cad3026e0"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-qovery_1.15.0_linux_arm.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_linux_arm.zip",
+          "shasum": "52698e5c84da236abcba4e992d4727a7dca1ba8e0f1b86952e7bd00c14273e8a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-qovery_1.15.0_linux_arm64.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_linux_arm64.zip",
+          "shasum": "011a148a01d4859c3d6e3da649298a259b170282b422de8ac7f78dad6d4be8de"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-qovery_1.15.0_windows_386.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_windows_386.zip",
+          "shasum": "d9f1851642c8ccdad06f210e184c8260406d60f43aeef38a159bcf5bbb1b59b5"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-qovery_1.15.0_windows_amd64.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_windows_amd64.zip",
+          "shasum": "853de0c065785f04b98472dc7cd0dcc5145a63dd36860bcef26bdb0645a21ad9"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-qovery_1.15.0_windows_arm64.zip",
+          "download_url": "https://github.com/qovery/terraform-provider-qovery/releases/download/v1.15.0/terraform-provider-qovery_1.15.0_windows_arm64.zip",
+          "shasum": "2fff848cb56fde7d0c9995e572eb97c064b3a7c2a2f654794711a15b7d209336"
+        }
+      ]
+    },
+    {
       "version": "1.14.0",
       "protocols": [
         "6.0"
