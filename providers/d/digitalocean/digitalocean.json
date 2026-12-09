@@ -1,6 +1,128 @@
 {
   "versions": [
     {
+      "version": "2.111.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-digitalocean_2.111.0_darwin_amd64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_darwin_amd64.zip",
+          "shasum": "527249e16399f67ee098033c79c4492aee5c14e8ce8471ec67cac90b4e847481"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-digitalocean_2.111.0_darwin_arm64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_darwin_arm64.zip",
+          "shasum": "a1337dc72db2bfd0df3ba185d2b4c4980d123addcc62ac9122c5711fab484f15"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-digitalocean_2.111.0_freebsd_386.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_freebsd_386.zip",
+          "shasum": "8a743c6b546290bec837eef95497d01c303a871f91fe2fa42816b09e7731b244"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-digitalocean_2.111.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_freebsd_amd64.zip",
+          "shasum": "c8026a889f28c31f5ba0c25bead69cf1ecf7f3efe27c0072ef7252c3257e0d9c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-digitalocean_2.111.0_freebsd_arm.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_freebsd_arm.zip",
+          "shasum": "9dea328a8414daee434db685b99fb5b8c619d1966226a7f490e69d842077a6f3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-digitalocean_2.111.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_freebsd_arm64.zip",
+          "shasum": "01a166e4120abe05c9e44cd2dc32d4046a72192220a3676b1952341f97d9cdbe"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-digitalocean_2.111.0_linux_386.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_linux_386.zip",
+          "shasum": "bf57b906548445fca28723071041b98cb2adf3fee7baf210f85a20b6b0724a7d"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-digitalocean_2.111.0_linux_amd64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_linux_amd64.zip",
+          "shasum": "231a7f6e4284aab4d44227237b15f669d8900f013633063d80945adf3d5a5197"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-digitalocean_2.111.0_linux_arm.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_linux_arm.zip",
+          "shasum": "1bf14db38fafba18b20988d3e35f7ace6086c31f1d403cbbe49e9c356926903e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-digitalocean_2.111.0_linux_arm64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_linux_arm64.zip",
+          "shasum": "0b7b523bdb1fce4c5a8dba59359b15e36f1084922beccfdcfb32071540f30051"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-digitalocean_2.111.0_windows_386.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_windows_386.zip",
+          "shasum": "30104cb5bee85b0f33eeda0689c3f4ba91d42c724287d89471c31cb7ee0b8a10"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-digitalocean_2.111.0_windows_amd64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_windows_amd64.zip",
+          "shasum": "dad47970896140bfdf9cc74bbab243749450018fd30bcdc156dbe072cbb55377"
+        },
+        {
+          "os": "windows",
+          "arch": "arm",
+          "filename": "terraform-provider-digitalocean_2.111.0_windows_arm.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_windows_arm.zip",
+          "shasum": "798661f047dc6e9fe7fb2e72dab3b06897e61165fc026e713521015a6b348495"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-digitalocean_2.111.0_windows_arm64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_windows_arm64.zip",
+          "shasum": "b4c12e6b77412a6df219da6f23defc60882a4dc9e1e16ffaa5b72321b4fca988"
+        },
+        {
+          "os": "openbsd",
+          "arch": "386",
+          "filename": "terraform-provider-digitalocean_2.111.0_openbsd_386.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_openbsd_386.zip",
+          "shasum": "0d00f15f45671689a9f6125d06868beeea4f37762c403d8f3f4a1e6124379b02"
+        },
+        {
+          "os": "openbsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-digitalocean_2.111.0_openbsd_amd64.zip",
+          "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.111.0/terraform-provider-digitalocean_2.111.0_openbsd_amd64.zip",
+          "shasum": "32fbbc943f07ff40fc10dec07689b81c0a895a44e47292f3aaa4ef38bef5b13d"
+        }
+      ]
+    },
+    {
       "version": "2.110.0",
       "protocols": [
         "5.0"
