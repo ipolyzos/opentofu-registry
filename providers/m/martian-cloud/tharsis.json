@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.19.0-alpha.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_darwin_amd64.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_darwin_amd64.zip",
+          "shasum": "69a488708cc7f0cda3737d0afc6f2db2b91390493f124e138dc76ea4596542e1"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_darwin_arm64.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_darwin_arm64.zip",
+          "shasum": "078d30bb854ba2064ab50648f5e54034dbc44414a7eaa14c38d9a0c98f3e9ee6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_freebsd_386.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_freebsd_386.zip",
+          "shasum": "3562af0080ee3bc4cab79c2cfdd73d1262d7f616d3c6f748112df5d0e08a9ba0"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_freebsd_amd64.zip",
+          "shasum": "186214f56458fa2d8342109d00bd57a9bd94e53f845f72b7d67bc6d0fd24e9ef"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_freebsd_arm.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_freebsd_arm.zip",
+          "shasum": "4348bbf75c9c342a2c7b5876d412b09058b5134648dfd01c57fa7ba10a713358"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_freebsd_arm64.zip",
+          "shasum": "b541bd9b55acc10e58c164a905cb8bb2f7eea3b19b9b04f957a0044dd72e5c43"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_linux_386.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_linux_386.zip",
+          "shasum": "e0fe47855702db298eaaac54972d8fc6912532826cc40a0e3122b03df36a108e"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_linux_amd64.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_linux_amd64.zip",
+          "shasum": "80de96a9dbd4db546b00fda3f90f1b05119f3cc1fab9ed161be9117adeb41515"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_linux_arm.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_linux_arm.zip",
+          "shasum": "1477116159ac8187f4fa3dd3b341de21fe709a0a589972a54e7c464a89fc32b7"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_linux_arm64.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_linux_arm64.zip",
+          "shasum": "6a85a84e110692bb9c9f547c7fcae47608e50cebfb0de1fdd3b60dd233008b44"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_windows_386.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_windows_386.zip",
+          "shasum": "82e3adc2650d8cb667de209ba8feb2b306bda9124cc4b07093f7993b980c15a6"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_windows_amd64.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_windows_amd64.zip",
+          "shasum": "9f21baee46460c613c1b9f4a87351c1e0ddf62ab9e03d2f72373e1af5d55a70f"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-tharsis_0.19.0-alpha.1_windows_arm64.zip",
+          "download_url": "https://github.com/martian-cloud/terraform-provider-tharsis/releases/download/v0.19.0-alpha.1/terraform-provider-tharsis_0.19.0-alpha.1_windows_arm64.zip",
+          "shasum": "6f780e15acc9a66ecb62dcc2b0b704b69cd8d8b4c726ebbc9992e6f63175c88a"
+        }
+      ]
+    },
+    {
       "version": "0.18.0",
       "protocols": [
         "6.0"
