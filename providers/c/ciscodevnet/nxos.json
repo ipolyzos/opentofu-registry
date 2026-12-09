@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.23.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-nxos_0.23.1_darwin_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_darwin_amd64.zip",
+          "shasum": "1f78dca8ceb7735a7526a018f538c148b40a6a7ef794bf0958e2d61e93e1cfc6"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-nxos_0.23.1_darwin_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_darwin_arm64.zip",
+          "shasum": "aeef993ab9eff8e0f3634d4513c9007b29bfde4454f3a0a221f2283e89ae9ff6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-nxos_0.23.1_freebsd_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_freebsd_386.zip",
+          "shasum": "427f1cdf8d2b2b367065d226d01ffca5219ca61fc07b061a2f6151f75d18c37f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-nxos_0.23.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_freebsd_amd64.zip",
+          "shasum": "084dc1ada1675aed68a944bd8882158c0eb4b8ebe1ee07a79b0b79349c3a4479"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-nxos_0.23.1_freebsd_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_freebsd_arm.zip",
+          "shasum": "6ff11f1a062f649b1003f82c47104308ddc488bbeb15770025d69e902e602c3d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-nxos_0.23.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_freebsd_arm64.zip",
+          "shasum": "cfc383d2ef667d8e3e13f4da118c810566aafa8db03b1b69709b37b168c337c3"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-nxos_0.23.1_linux_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_linux_386.zip",
+          "shasum": "bf0bc13d70249b5371d64d9e46d2fd8eb2cec1a96215ce7f4b3bbb606c02290a"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-nxos_0.23.1_linux_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_linux_amd64.zip",
+          "shasum": "ed798976a5f0ae1fd3545f7584a32a667840938afed235361d37b0bdc51bd95a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-nxos_0.23.1_linux_arm.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_linux_arm.zip",
+          "shasum": "9ebf124720e809fead282d9d656b497b2ad308916fb76e14e3cf3b1e745e754b"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-nxos_0.23.1_linux_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_linux_arm64.zip",
+          "shasum": "daea384a1ca87fa80b948ddf939255af220fa933e3a576e6755ea8d188441b45"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-nxos_0.23.1_windows_386.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_windows_386.zip",
+          "shasum": "abd3460d10407f578c5d271ed97715ed6241fea9f022f4b075aa6e8262b67ebb"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-nxos_0.23.1_windows_amd64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_windows_amd64.zip",
+          "shasum": "f0f5cac84fde215e59c08b48298fe6b5cc2eb60583c7edeb3b84981b767855e3"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-nxos_0.23.1_windows_arm64.zip",
+          "download_url": "https://github.com/ciscodevnet/terraform-provider-nxos/releases/download/v0.23.1/terraform-provider-nxos_0.23.1_windows_arm64.zip",
+          "shasum": "bd988e4db4b04b18b3307256f90da343b345b6e82676041d6135922b0deefe85"
+        }
+      ]
+    },
+    {
       "version": "0.23.0",
       "protocols": [
         "6.0"
