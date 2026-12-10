@@ -1,6 +1,81 @@
 {
   "versions": [
     {
+      "version": "16.0.0-rc.3",
+      "protocols": [
+        "4.0",
+        "5.0",
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_darwin_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_darwin_amd64.zip",
+          "shasum": "88d4ad187c033498f198c4ec6c1b5dbae5d980a74cbcaa5b6d26a6a7b0dc0e8c"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_darwin_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_darwin_arm64.zip",
+          "shasum": "768a8e88c9ffc494540998a7bcf01de85bc6b18beb70a1b609d599ebb57eb24e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_freebsd_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_freebsd_amd64.zip",
+          "shasum": "be8ac56fd65155199d4f1e4fd5777c3acba7d879083502d104d82628813727cc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_freebsd_arm.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_freebsd_arm.zip",
+          "shasum": "f3fc9b4e23d3cc10d281704cb85dd60445eb3095c804dab4994a37b1e2a1d564"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_freebsd_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_freebsd_arm64.zip",
+          "shasum": "ca601cc6cc8268efd4d2f8009d1fb58131c4ee4af5ab190aac6d61d056b7cb1f"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_linux_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_linux_amd64.zip",
+          "shasum": "1017456d9d51994ef9e83c0b9d150c0977398fa8e988aa65f39284aebecbdf92"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_linux_arm.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_linux_arm.zip",
+          "shasum": "9796d9759307df1c5a587bc8a16c5f5342f22a284b6566c594be73f4d2fe151e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_linux_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_linux_arm64.zip",
+          "shasum": "a01223657e82652d1a31b4f9c3fad1eab221af757f9fe34e117b2d74b9925b5f"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_16.0.0-rc.3_windows_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v16.0.0-rc.3/terraform-provider-rancher2_16.0.0-rc.3_windows_amd64.zip",
+          "shasum": "6ecb19a666082db0d86a29d25980305bd383f62f9eea66993859830c26add922"
+        }
+      ]
+    },
+    {
       "version": "16.0.0-rc.2",
       "protocols": [
         "4.0",
@@ -1797,6 +1872,81 @@
           "filename": "terraform-provider-rancher2_15.0.0-rc.0_windows_amd64.zip",
           "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.0.0-rc.0/terraform-provider-rancher2_15.0.0-rc.0_windows_amd64.zip",
           "shasum": "84c3095668aa8d608ace645e87fcb346d74e95d7620a6bc047288d2b6fb4cfe2"
+        }
+      ]
+    },
+    {
+      "version": "14.8.0-rc.1",
+      "protocols": [
+        "4.0",
+        "5.0",
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_darwin_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_darwin_amd64.zip",
+          "shasum": "45fee40ad768ea6984ee11d4312c1e4312d4d0b0b1052403f45301a095ca1275"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_darwin_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_darwin_arm64.zip",
+          "shasum": "665fa11761456350b07425da1838cab801b29c71d3af513964b134348e8cadc7"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_freebsd_amd64.zip",
+          "shasum": "3b9c8e4baa7997efe3d7f0fa80cea323625bf9205c7b4c01d2c93eb10c271c53"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_freebsd_arm.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_freebsd_arm.zip",
+          "shasum": "c36dff1688b17a33192e14e39cf5c780c7caae7606bada0caf6d4a2f264fb6d9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_freebsd_arm64.zip",
+          "shasum": "ec52dccec3f98acbade666b31a474e76c36af6ab29c8added8ef6992dac7b64f"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_linux_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_linux_amd64.zip",
+          "shasum": "bc53921c23208d10a89af1f1f97cdf876cf14d8ee9d7a66584f497538a86aa34"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_linux_arm.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_linux_arm.zip",
+          "shasum": "92fdd6662fea80b0048f6327d2aa145b234715f433ad0f40edc5de5c05be3472"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_linux_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_linux_arm64.zip",
+          "shasum": "0fd47e78b18444f1b9d0e879daecf2716907d52763d6038e4893b6afca864e37"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_14.8.0-rc.1_windows_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v14.8.0-rc.1/terraform-provider-rancher2_14.8.0-rc.1_windows_amd64.zip",
+          "shasum": "060f6c8d8f28ad69a828205c4f1cd04d55b46fae572920342039641bc9fb7f5e"
         }
       ]
     },
