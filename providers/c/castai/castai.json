@@ -1,6 +1,100 @@
 {
   "versions": [
     {
+      "version": "9.29.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-castai_9.29.0_darwin_amd64.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_darwin_amd64.zip",
+          "shasum": "c0c208f0e626f1041ff16a216bf22564a198c6346d4f6dc1d6054082e68e1bf4"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-castai_9.29.0_darwin_arm64.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_darwin_arm64.zip",
+          "shasum": "3899d1457637fb788a9013f938e7a0a0d4c3eee3aa83ed458d22fef355e174e3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-castai_9.29.0_freebsd_386.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_freebsd_386.zip",
+          "shasum": "abf233a9950cfb55ba70770e6af85b9d1fe5760fc14ce1e2f5ff3e8480bdc1f3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-castai_9.29.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_freebsd_amd64.zip",
+          "shasum": "287b7d618017b8d6af59e8c63e263c2d33736594fe72aeedffe73fa5956b34ee"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-castai_9.29.0_freebsd_arm.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_freebsd_arm.zip",
+          "shasum": "52f8f83e7d71efa685c803096f61ce3a41cfe215665c979c21e7f0bef9386f59"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-castai_9.29.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_freebsd_arm64.zip",
+          "shasum": "e9986d106f1a0a8e63ca96b54c6f26b397f5b8d38ebc3c2dda509793d12aa09d"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-castai_9.29.0_linux_386.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_linux_386.zip",
+          "shasum": "918f1bd11f5381bf929b60e638baf59b794107e904659a9ea4b447078ed14a8a"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-castai_9.29.0_linux_amd64.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_linux_amd64.zip",
+          "shasum": "f55e2e029a95233d861329f9cfd09451693de9cfa07f217c438ca7f01f0ee280"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-castai_9.29.0_linux_arm.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_linux_arm.zip",
+          "shasum": "095d639ed7f16c90b23e878d5dbd9ae88b22cea8addcf89dde70fc367413fae0"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-castai_9.29.0_linux_arm64.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_linux_arm64.zip",
+          "shasum": "56c8d79e3a3968a6ca446bf07c45f005b24b4ab59ec209126e6a9bfafadf50b9"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-castai_9.29.0_windows_386.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_windows_386.zip",
+          "shasum": "ab3e006053fb7099a2d7f7e856bcb60a0ac24ebffaf36c0be5bfeda6c67d3f3e"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-castai_9.29.0_windows_amd64.zip",
+          "download_url": "https://github.com/castai/terraform-provider-castai/releases/download/v9.29.0/terraform-provider-castai_9.29.0_windows_amd64.zip",
+          "shasum": "6449a3543f3c672ed011eb8f3dfcc9c0c566d21171c3a485e9c574b4fa35642e"
+        }
+      ]
+    },
+    {
       "version": "9.28.0",
       "protocols": [
         "5.0"
