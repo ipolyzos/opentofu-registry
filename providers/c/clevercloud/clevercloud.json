@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.2.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-clevercloud_3.2.0_darwin_amd64.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_darwin_amd64.zip",
+          "shasum": "5b1e07125340332fa827381cc2e2b46c12c491ccd87f1abcc92294f478c24791"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-clevercloud_3.2.0_darwin_arm64.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_darwin_arm64.zip",
+          "shasum": "8c9f302c80e53e9285710755b569d6caa07f9e8d61c70d6320d630d32ae57907"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-clevercloud_3.2.0_freebsd_386.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_freebsd_386.zip",
+          "shasum": "953614da1c660c2a9f7f7846ca3519ff949c2a7d7c3f17b34791129922129424"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-clevercloud_3.2.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_freebsd_amd64.zip",
+          "shasum": "feabfd7df577039b1cf079c9fadcd716d6cb7f3759250a4597706a3dd49bc7cd"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-clevercloud_3.2.0_freebsd_arm.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_freebsd_arm.zip",
+          "shasum": "65c48b1183f9a0ace1711f707eeb00d1fbccae8231fff272fb08e75bb7272a8e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-clevercloud_3.2.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_freebsd_arm64.zip",
+          "shasum": "ca9b4b03b583acd2266e82998af31a9e636a6a6da99934cae584ad72869acbc2"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-clevercloud_3.2.0_linux_386.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_linux_386.zip",
+          "shasum": "276bf55d21a53a127ec7674af2471fa3467474a43dafd4d9709716bac181ff19"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-clevercloud_3.2.0_linux_amd64.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_linux_amd64.zip",
+          "shasum": "acbae6c4eae782aecb01448adbafb2e5a96232222eb88651bddcfa057b3fa92c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-clevercloud_3.2.0_linux_arm.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_linux_arm.zip",
+          "shasum": "2d386ff315c069470f8358448e6352cea4b61cd92dba3d7d487cd3413d913071"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-clevercloud_3.2.0_linux_arm64.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_linux_arm64.zip",
+          "shasum": "8ec91c6e567751fdfe61f98be01a07186608cfb3e256aa9625f49525114aaf61"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-clevercloud_3.2.0_windows_386.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_windows_386.zip",
+          "shasum": "20f3f97900cbd6535d39720fa8285d168b59570352aa1a1775ebf76810e1d918"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-clevercloud_3.2.0_windows_amd64.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_windows_amd64.zip",
+          "shasum": "270f343de7fad04386a873baec88fcd3476dc752932a99b73cb826591c2f4fcc"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-clevercloud_3.2.0_windows_arm64.zip",
+          "download_url": "https://github.com/clevercloud/terraform-provider-clevercloud/releases/download/v3.2.0/terraform-provider-clevercloud_3.2.0_windows_arm64.zip",
+          "shasum": "436dfdc540ecb5fe7cccad5a51105df4e61591ffd10995bf024c119b4fe1f1b1"
+        }
+      ]
+    },
+    {
       "version": "3.1.0",
       "protocols": [
         "5.0"
