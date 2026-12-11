@@ -1,6 +1,93 @@
 {
   "versions": [
     {
+      "version": "2.6.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-alicloud_2.6.0_darwin_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_darwin_amd64.zip",
+          "shasum": "db6477b887615dc9ad5315f808b3fd36619be253ac2f34e568dbc5b9a29441ac"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-alicloud_2.6.0_darwin_arm64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_darwin_arm64.zip",
+          "shasum": "88b9d8c732196f23b2d263c2e077823c0350d1aa2bbfa67678faf88095438644"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-alicloud_2.6.0_freebsd_386.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_freebsd_386.zip",
+          "shasum": "b1d7da793c1e01d56bd9a72abc030e413b1dd5a20a06bab37ba365c36f3afed2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-alicloud_2.6.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_freebsd_amd64.zip",
+          "shasum": "bc2a99f6b41ec4cafb9a7fced2cc501e0831d578400446d9e8cc9e029e65f11d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-alicloud_2.6.0_freebsd_arm.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_freebsd_arm.zip",
+          "shasum": "a29b61695fc6ba6b2bb23e7cfbbdb9409a04f1730b04c9ab513f7d9512b7db44"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-alicloud_2.6.0_linux_386.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_linux_386.zip",
+          "shasum": "33935bfe0e4f4bebee9bff9230eb45a6e8fb7ee9eafc7180ff0277a40891e48e"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-alicloud_2.6.0_linux_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_linux_amd64.zip",
+          "shasum": "4389141b317b5b713b05c8f735793c5763c8f05f5e569d0b1732f01f37686940"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-alicloud_2.6.0_linux_arm.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_linux_arm.zip",
+          "shasum": "24778535e9e5a5e17012a292b003620850b5924d82c4e99671fcb0f21bbef8a8"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-alicloud_2.6.0_linux_arm64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_linux_arm64.zip",
+          "shasum": "a1ba015366a5928066e8b0e461aa8f3674755b3dbddd0fda14101d27a1551ae8"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-alicloud_2.6.0_windows_386.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_windows_386.zip",
+          "shasum": "dcfd65d253cd75d16434b610134a2587995f984b0e140ec84a5e5c22c71ccd79"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-alicloud_2.6.0_windows_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.6.0/terraform-provider-alicloud_2.6.0_windows_amd64.zip",
+          "shasum": "247bc8bd0ff4b787183eebdafff441225422d0b365a509c3d675a11f6d62307d"
+        }
+      ]
+    },
+    {
       "version": "2.5.0",
       "protocols": [
         "5.0"
