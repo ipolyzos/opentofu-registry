@@ -1,6 +1,51 @@
 {
   "versions": [
     {
+      "version": "0.14.5",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/volterraedge/terraform-provider-volterra/releases/download/v0.14.5/terraform-provider-volterra_0.14.5_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/volterraedge/terraform-provider-volterra/releases/download/v0.14.5/terraform-provider-volterra_0.14.5_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-volterra_0.14.5_darwin_amd64.zip",
+          "download_url": "https://github.com/volterraedge/terraform-provider-volterra/releases/download/v0.14.5/terraform-provider-volterra_0.14.5_darwin_amd64.zip",
+          "shasum": "5d134ee2aa43b91267d05a3fdc1f3d07ca9bd312eb6c6921781690ac0bf54361"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-volterra_0.14.5_darwin_arm64.zip",
+          "download_url": "https://github.com/volterraedge/terraform-provider-volterra/releases/download/v0.14.5/terraform-provider-volterra_0.14.5_darwin_arm64.zip",
+          "shasum": "2358b129bcb423630f1724921b3e9d5901fff326a29f3d98bbb943648f6f873b"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-volterra_0.14.5_linux_amd64.zip",
+          "download_url": "https://github.com/volterraedge/terraform-provider-volterra/releases/download/v0.14.5/terraform-provider-volterra_0.14.5_linux_amd64.zip",
+          "shasum": "916e1d7dcc14e65d110bdac9a51b2000271516dc0b7832d847d8bdeb11dd9d2e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-volterra_0.14.5_linux_arm64.zip",
+          "download_url": "https://github.com/volterraedge/terraform-provider-volterra/releases/download/v0.14.5/terraform-provider-volterra_0.14.5_linux_arm64.zip",
+          "shasum": "427671dfd1e7dcb85173af867f9da343ea0f56573f517e09c831dec86547c9d6"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-volterra_0.14.5_windows_amd64.zip",
+          "download_url": "https://github.com/volterraedge/terraform-provider-volterra/releases/download/v0.14.5/terraform-provider-volterra_0.14.5_windows_amd64.zip",
+          "shasum": "168e2693d13738c961a525d0e429bf642b28b62b87991c31c5c09ebb5ca8f096"
+        }
+      ]
+    },
+    {
       "version": "0.14.4",
       "protocols": [
         "5.0"
