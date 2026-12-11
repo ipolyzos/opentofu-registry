@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.0.3",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-files_1.0.3_darwin_amd64.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_darwin_amd64.zip",
+          "shasum": "fa01a1fbc65c30337947263d52b4154a82ebb85121e909f64123f4b816b03c4e"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-files_1.0.3_darwin_arm64.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_darwin_arm64.zip",
+          "shasum": "5e5811aa9de8f5e6d9ebee362d8032fe4a78d626103a7f7bb09ce1cf2496668c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-files_1.0.3_freebsd_386.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_freebsd_386.zip",
+          "shasum": "d399b8e03122526f27c75df27942cca7fa7cd535904c3bb023949fbe586c2830"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-files_1.0.3_freebsd_amd64.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_freebsd_amd64.zip",
+          "shasum": "4d67777680d72ee6d71e70119d6ed566377bd162c8e91041251befc96a47df11"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-files_1.0.3_freebsd_arm.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_freebsd_arm.zip",
+          "shasum": "554a8c708f2f9bc7c402d142388a9383d39e18f6db514a7817bfbcb3e6e21158"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-files_1.0.3_freebsd_arm64.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_freebsd_arm64.zip",
+          "shasum": "dcb92271199f6652f8c4973ec98b9d7c9dfaf1d88ad6727f3e258fd49249ea17"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-files_1.0.3_linux_386.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_linux_386.zip",
+          "shasum": "c61607b62457669c2223a29670682439265cb92aaa0b7df08c4f05edffbae59a"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-files_1.0.3_linux_amd64.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_linux_amd64.zip",
+          "shasum": "3dd4dfd27978995de14099bd2147b38c3f3851977b1074a38a0fd3f70fe5663f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-files_1.0.3_linux_arm.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_linux_arm.zip",
+          "shasum": "9404543348c553af9d8b7d4577afbca6fab884973cb71610dd521ae109645d05"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-files_1.0.3_linux_arm64.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_linux_arm64.zip",
+          "shasum": "934853e54d6c6510e89c4b1a960e08f0c400f04ec355d6a86c131544de5f0a65"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-files_1.0.3_windows_386.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_windows_386.zip",
+          "shasum": "831ee24737772086a64214c2cfe92bf9e1c8f0bb3fdc9dcf8509036f9cd2a96a"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-files_1.0.3_windows_amd64.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_windows_amd64.zip",
+          "shasum": "238dfbfd97dd20795843305abd092425fd096061b7f6ddd5fc8ebb5c8513d41c"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-files_1.0.3_windows_arm64.zip",
+          "download_url": "https://github.com/files-com/terraform-provider-files/releases/download/v1.0.3/terraform-provider-files_1.0.3_windows_arm64.zip",
+          "shasum": "9890093cd33fe98705114a8ee9b4cba35623c8fcb7f7c9aa0687b2004850c3f5"
+        }
+      ]
+    },
+    {
       "version": "1.0.2",
       "protocols": [
         "6.0"
