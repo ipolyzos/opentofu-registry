@@ -109,6 +109,114 @@
       ]
     },
     {
+      "version": "3.18.37",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_darwin_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_darwin_amd64.zip",
+          "shasum": "b02ce76cabacd493e6c548bb2eb9fb2892d2f0c9a5acc72c8dbcff1f92f9c73b"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_darwin_arm64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_darwin_arm64.zip",
+          "shasum": "a535cab05c82576b119d783a9bc35a7c65cd3a4e275d19ffec17bd9dcdf70422"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_freebsd_386.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_freebsd_386.zip",
+          "shasum": "426ed16e3d81f01beaf998cbb822607ca2721ae60f57aceaeb0e1562d02904b7"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_freebsd_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_freebsd_amd64.zip",
+          "shasum": "bae8edd4b6aba1347ddc3f3b41b7380f1ae94c9f7ceff34471c5506ac39f95bf"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_freebsd_arm.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_freebsd_arm.zip",
+          "shasum": "7a15c69091cbaa8b5d20687b16c1900c5b0d480d2dbcb3ae9f79616f465c96eb"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_linux_386.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_linux_386.zip",
+          "shasum": "c8444d7af342b22b2d74957041681d1131860686414e6c62bf3f13d8bbe93ef1"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_linux_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_linux_amd64.zip",
+          "shasum": "be54cf214f297a2dd5b5ebd81fb271d551969e93e7605df765790212262d40fe"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_linux_arm.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_linux_arm.zip",
+          "shasum": "92f983402f91ea6bbc6ec6a8c34a35cbaf4a31c18e70384d935c9e95145978c8"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_linux_arm64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_linux_arm64.zip",
+          "shasum": "feac7ebd5f10822b21329861a3adef2b6fa5c228eaf595de36874a148323d75d"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_windows_386.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_windows_386.zip",
+          "shasum": "35d5f46301f753d97844359eb53da862c31e2caccc8db25c47c1546c7e4e47f2"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_windows_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_windows_amd64.zip",
+          "shasum": "e7a64fdc81c9b2448ce27406bf7e33a53ad9966a55a16606e0dcd23af7d9de21"
+        },
+        {
+          "os": "openbsd",
+          "arch": "386",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_openbsd_386.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_openbsd_386.zip",
+          "shasum": "7e52250086a3536bf01d148f3c00bea69e0225d4297c61e5c2f241fd9ce6a370"
+        },
+        {
+          "os": "openbsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_openbsd_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_openbsd_amd64.zip",
+          "shasum": "209b6cc2506cefa3b2c222610f43e56b453137bbfef88410304f343ff60aba31"
+        },
+        {
+          "os": "solaris",
+          "arch": "amd64",
+          "filename": "terraform-provider-alibabacloudstack_3.18.37_solaris_amd64.zip",
+          "download_url": "https://github.com/aliyun/terraform-provider-alibabacloudstack/releases/download/v3.18.37/terraform-provider-alibabacloudstack_3.18.37_solaris_amd64.zip",
+          "shasum": "e73da06152d2d941d2cf38508cbe7da6be15e764f48c9266ac749d8bd4d30458"
+        }
+      ]
+    },
+    {
       "version": "3.18.36",
       "protocols": [
         "5.0"
