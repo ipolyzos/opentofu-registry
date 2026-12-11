@@ -1,6 +1,142 @@
 {
   "versions": [
     {
+      "version": "18.7.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-oneuptime_18.7.0_darwin_amd64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_darwin_amd64.zip",
+          "shasum": "7c5ae75ea073ea9d63931445d6ffbbe199276d094d17802f5e3a863dee424ed3"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-oneuptime_18.7.0_darwin_arm64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_darwin_arm64.zip",
+          "shasum": "43b63b7d3ca48cb4e6e5963a12a2a19d56235862e9ac776a2d3db58726e3e863"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-oneuptime_18.7.0_freebsd_386.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_freebsd_386.zip",
+          "shasum": "ffe6de82f07e79b202bee0af9bca8a1fe3bcc6299c73c6d4df03ddb19fbf2469"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-oneuptime_18.7.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_freebsd_amd64.zip",
+          "shasum": "509dcd7e2a221660297815d5cd9a0ed7ae9141e3f4b3efcbeba9c6411dee2346"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-oneuptime_18.7.0_freebsd_arm.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_freebsd_arm.zip",
+          "shasum": "f2c08e5c4283f6d1f82d886f7e7c10985743a53d894360fa23817a2def9ce640"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-oneuptime_18.7.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_freebsd_arm64.zip",
+          "shasum": "718751a1c93df28c8bddc29a1195bb67a4cef09919ec679b670226f5a2548b0e"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-oneuptime_18.7.0_linux_386.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_linux_386.zip",
+          "shasum": "f0c84fc053a20aeec25ae486ea09f2ad87c8cc5426eaafeccf5d3837d16220d7"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-oneuptime_18.7.0_linux_amd64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_linux_amd64.zip",
+          "shasum": "f8f9f8f9413fe4968b7ef93573529186ba5dc1c0dc92b1e082e13212469627ff"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-oneuptime_18.7.0_linux_arm.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_linux_arm.zip",
+          "shasum": "ff55e7cd1677fee6873ee5737d172968212d491b978863a0413e7da8a200c9a1"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-oneuptime_18.7.0_linux_arm64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_linux_arm64.zip",
+          "shasum": "73a4924170c9e294c10d01c96fb86a11de7bd0e2a88eb8092cad018d24064a35"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-oneuptime_18.7.0_windows_386.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_windows_386.zip",
+          "shasum": "0934b726bd0e5b29bc92605dcb8e2cbc2e9a25ad67cdc0a82fb1c6051b7b83ff"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-oneuptime_18.7.0_windows_amd64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_windows_amd64.zip",
+          "shasum": "839fb79d0f899aabd5f1de347263f3071eda2c4cf59dd630f16a93821e92f520"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-oneuptime_18.7.0_windows_arm64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_windows_arm64.zip",
+          "shasum": "399e658b019b69f20706a7a03176af0ff132448dc980cf751d401589bf8d53e3"
+        },
+        {
+          "os": "openbsd",
+          "arch": "386",
+          "filename": "terraform-provider-oneuptime_18.7.0_openbsd_386.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_openbsd_386.zip",
+          "shasum": "be4a57cc3c0e62b17ae675762851f357d036b14b5b37c16bdacf69699a091b69"
+        },
+        {
+          "os": "openbsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-oneuptime_18.7.0_openbsd_amd64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_openbsd_amd64.zip",
+          "shasum": "01186ac48a47bebc7365f785788e284928242d0c4037600ee7310fc8d05b7c8e"
+        },
+        {
+          "os": "openbsd",
+          "arch": "arm",
+          "filename": "terraform-provider-oneuptime_18.7.0_openbsd_arm.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_openbsd_arm.zip",
+          "shasum": "644ca96440576152a8239c50d9b39c853c1e8588e4013c70592787bb641bb442"
+        },
+        {
+          "os": "openbsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-oneuptime_18.7.0_openbsd_arm64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_openbsd_arm64.zip",
+          "shasum": "c903966aa1940af695efbbe244a6d505d354ce397a1cd60b2b63e2868744c067"
+        },
+        {
+          "os": "solaris",
+          "arch": "amd64",
+          "filename": "terraform-provider-oneuptime_18.7.0_solaris_amd64.zip",
+          "download_url": "https://github.com/oneuptime/terraform-provider-oneuptime/releases/download/v18.7.0/terraform-provider-oneuptime_18.7.0_solaris_amd64.zip",
+          "shasum": "1cc5ea94ccace06666f3097f7d55e4f9726453abe1a8a51a27405347509d71c4"
+        }
+      ]
+    },
+    {
       "version": "18.6.0",
       "protocols": [
         "6.0"
