@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.4.9",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-vantage_0.4.9_darwin_amd64.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_darwin_amd64.zip",
+          "shasum": "6bdf17f94db02b8894724dba6f34e1d4ad6a6ed6f9e7c10a80797a6d724e3e9e"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-vantage_0.4.9_darwin_arm64.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_darwin_arm64.zip",
+          "shasum": "fa27be358af377f57a50e7b68056f767bee0b27fa07e53068929144175ce3037"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-vantage_0.4.9_freebsd_386.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_freebsd_386.zip",
+          "shasum": "571d639998c173361e63ef5f00998a1b37595a224c388c0b4714173323ed917d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-vantage_0.4.9_freebsd_amd64.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_freebsd_amd64.zip",
+          "shasum": "6edc66590e7eeee86f7fe79528011b12a5e00b3c1a5ba4e2b172e338fd6b2546"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-vantage_0.4.9_freebsd_arm.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_freebsd_arm.zip",
+          "shasum": "645b192f73ffe819bfdeffeb4e162bf2a3f94dbafe433b2a5b983cf37cea452b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-vantage_0.4.9_freebsd_arm64.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_freebsd_arm64.zip",
+          "shasum": "bfa4703fbedb3460f7d8041abf6840ca3d02d9c07525dc7657d5971f449bbc99"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-vantage_0.4.9_linux_386.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_linux_386.zip",
+          "shasum": "50eb60e233e205da534389729c2868fdd6d675f117de7434241c771ddaecd462"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-vantage_0.4.9_linux_amd64.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_linux_amd64.zip",
+          "shasum": "a6f2fd2506450e6772e940600acac87810eddc9f4f6c00ee9dd9982287ecbe63"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-vantage_0.4.9_linux_arm.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_linux_arm.zip",
+          "shasum": "368430fc34895e9189f1bbaa749b5a26935ba30bf2e5020be1faa57eb2dfc0f2"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-vantage_0.4.9_linux_arm64.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_linux_arm64.zip",
+          "shasum": "e45e4b5f221f8c0107ff4f241aba633d52a7486b987b3a5f90f481178e35fcb5"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-vantage_0.4.9_windows_386.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_windows_386.zip",
+          "shasum": "8a1744d5b86bef1ce5858d639fa55d8ae7c093ef813447557c184c48eb5c0ddf"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-vantage_0.4.9_windows_amd64.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_windows_amd64.zip",
+          "shasum": "7e69bd1a63a8d84df7be00cba1e0460d2b40ff0a96b07ab92418ad50245fe364"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-vantage_0.4.9_windows_arm64.zip",
+          "download_url": "https://github.com/vantage-sh/terraform-provider-vantage/releases/download/v0.4.9/terraform-provider-vantage_0.4.9_windows_arm64.zip",
+          "shasum": "9fac39b3a2ac3f8d48c4b3abd387c0505ddb601b5db4025e516092bf2104c719"
+        }
+      ]
+    },
+    {
       "version": "0.4.8",
       "protocols": [
         "6.0"
