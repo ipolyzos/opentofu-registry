@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.8.4",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-powerscale_1.8.4_darwin_amd64.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_darwin_amd64.zip",
+          "shasum": "90250962ce43e24a70d704bc2ec1270b4f4f150675e4f150395989a100afe40f"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-powerscale_1.8.4_darwin_arm64.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_darwin_arm64.zip",
+          "shasum": "1c852fb8bb93c4c2f6fe9162fc7d55a85e720f587703ef354b995a12ef291e8f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-powerscale_1.8.4_freebsd_386.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_freebsd_386.zip",
+          "shasum": "aa3694b8aa1ca91f97e4ae836c1704da14c165f00c92149311b458a926fc35d0"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-powerscale_1.8.4_freebsd_amd64.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_freebsd_amd64.zip",
+          "shasum": "69963e254c18594e99266b45a4b46d845b851dc29ecf212f1ff9c33dd87605b8"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-powerscale_1.8.4_freebsd_arm.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_freebsd_arm.zip",
+          "shasum": "6852b4a557ad387c21a222cbc997a34719ef4a34a58dbad859d8e8763fb097f8"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-powerscale_1.8.4_freebsd_arm64.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_freebsd_arm64.zip",
+          "shasum": "12ac9df1c8ce3ad4ed6907316e672c5df523e3d7b39d7db1d71fec92649155ad"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-powerscale_1.8.4_linux_386.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_linux_386.zip",
+          "shasum": "515e60e5e7f5e3a25e27a9d5153691822ef3591861857ce3442f3c25012ff310"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-powerscale_1.8.4_linux_amd64.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_linux_amd64.zip",
+          "shasum": "30aeb9318233b5f67d6d7cebc085d59025dab316218081477bbb42095b41db45"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-powerscale_1.8.4_linux_arm.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_linux_arm.zip",
+          "shasum": "5fda4be50c00e3eae408ead35166fbb0f5da73aa23ae4bc9d703d3808a985131"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-powerscale_1.8.4_linux_arm64.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_linux_arm64.zip",
+          "shasum": "2682e37814e50c47f48ccc29abeec6f6983c72fc5fd2832faeeddfc6503d18cc"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-powerscale_1.8.4_windows_386.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_windows_386.zip",
+          "shasum": "ef6b9c9e9405b388807d022dd576fd44d414977b1a70869cfbaaee462108c475"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-powerscale_1.8.4_windows_amd64.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_windows_amd64.zip",
+          "shasum": "cb392868501b558dd3bee641c56c7ecb0221a73adf3c3d23579e56a9840dce35"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-powerscale_1.8.4_windows_arm64.zip",
+          "download_url": "https://github.com/dell/terraform-provider-powerscale/releases/download/v1.8.4/terraform-provider-powerscale_1.8.4_windows_arm64.zip",
+          "shasum": "33caf3b4962e5f8ab06bd2660213e124e330bc78e26ff8c2d2d84ab784268da4"
+        }
+      ]
+    },
+    {
       "version": "1.8.3",
       "protocols": [
         "6.0"
