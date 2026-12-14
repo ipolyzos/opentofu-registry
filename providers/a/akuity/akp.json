@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.20.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-akp_0.20.0_darwin_amd64.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_darwin_amd64.zip",
+          "shasum": "945ec7c4622c005f2309d570f17367bf2fd71c02f1aff42fa69b7c1bea8cd36d"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-akp_0.20.0_darwin_arm64.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_darwin_arm64.zip",
+          "shasum": "6f75e6dee226149b034cf519cfa419702827240d7d1f1c8320c379fd4f093192"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-akp_0.20.0_freebsd_386.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_freebsd_386.zip",
+          "shasum": "b806213c37f89c052807456bdf8b35ae9b0155ee4cb4b92bcaf25e43e11e761f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-akp_0.20.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_freebsd_amd64.zip",
+          "shasum": "c6c32e0d7d2a0cccf43e19159d98a01d290d0c7ea49ee0489bfcd605ab7ec99a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-akp_0.20.0_freebsd_arm.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_freebsd_arm.zip",
+          "shasum": "0afde7a15e162f08b24d220f236f387d43d589a034ed53261fc4ccf14f153889"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-akp_0.20.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_freebsd_arm64.zip",
+          "shasum": "efb235244b5f83103dc0736fcb471101b4238e4f50467dca0361d6f5238e270b"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-akp_0.20.0_linux_386.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_linux_386.zip",
+          "shasum": "767a80dd40b49be52480a1a256e95009c153d77b53f6bfff045f381c2f881bb0"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-akp_0.20.0_linux_amd64.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_linux_amd64.zip",
+          "shasum": "0c3051aeb231a377e304d844d690a9960595dc28de2a89e4a5d3d11791ef3d78"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-akp_0.20.0_linux_arm.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_linux_arm.zip",
+          "shasum": "8e73bf9013ae50b127cb0c5c0a237e023e14ad388d0f7697356c0ec55504b594"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-akp_0.20.0_linux_arm64.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_linux_arm64.zip",
+          "shasum": "62b657ff5baa15a10746f692c2c94f1cc2fc170d70fe4e62a44899a975f327ef"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-akp_0.20.0_windows_386.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_windows_386.zip",
+          "shasum": "0e1a64e217ad6b918663f50904e2ccc0d02d93ae8f552ebac7f5cd895526bc6d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-akp_0.20.0_windows_amd64.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_windows_amd64.zip",
+          "shasum": "1332c759a627d9a12a23dcaf03a51c000af93120fe2420dd81851018e6b4b900"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-akp_0.20.0_windows_arm64.zip",
+          "download_url": "https://github.com/akuity/terraform-provider-akp/releases/download/v0.20.0/terraform-provider-akp_0.20.0_windows_arm64.zip",
+          "shasum": "eb4db7d18060ac36738c0c7a87d1b85f98b2ee7ebe58839e8394304d46c24e16"
+        }
+      ]
+    },
+    {
       "version": "0.19.1",
       "protocols": [
         "6.0"
