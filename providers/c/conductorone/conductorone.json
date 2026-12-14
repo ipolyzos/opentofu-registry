@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.8.5",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-conductorone_1.8.5_darwin_amd64.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_darwin_amd64.zip",
+          "shasum": "3a735a76e337ce54d276a3a81f1ddcd7bcd6ef7f4d64dd86139e68c5e59b31b4"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-conductorone_1.8.5_darwin_arm64.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_darwin_arm64.zip",
+          "shasum": "e6168de117762148b55cd7380eaefd32e6bbc1afca738419eaffea4a314b521e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-conductorone_1.8.5_freebsd_386.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_freebsd_386.zip",
+          "shasum": "92f5b40a191a199aec81f212685bede29d62ec3d2b98c3c891ce756e9a49d4a3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-conductorone_1.8.5_freebsd_amd64.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_freebsd_amd64.zip",
+          "shasum": "059e06aa62e7ceec4d7c28d03a78fa8cad77599f939580a44013e4c36da73b3d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-conductorone_1.8.5_freebsd_arm.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_freebsd_arm.zip",
+          "shasum": "5067489574c1014530e7a3390f3099777809f08c7a6437fa5d8a3d82ba525ba4"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-conductorone_1.8.5_freebsd_arm64.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_freebsd_arm64.zip",
+          "shasum": "d8e9c78c6499cecfdde62683068333b07b5a5925500339c4b39bf2cb4d437a46"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-conductorone_1.8.5_linux_386.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_linux_386.zip",
+          "shasum": "a01e70f39c8798fa8b6a7be210ececb6067089d9eb9e77cf7aad6122c18db832"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-conductorone_1.8.5_linux_amd64.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_linux_amd64.zip",
+          "shasum": "e471839138501335413ae3fe04d090422297af8c0eae60bdd6be0ef56c3458af"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-conductorone_1.8.5_linux_arm.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_linux_arm.zip",
+          "shasum": "a1039ead05fb830fb269d6da43b7de80b68460607f47f8a43f962e3fade8ef3c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-conductorone_1.8.5_linux_arm64.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_linux_arm64.zip",
+          "shasum": "8895213f22c779bac57464c795d7d76b2bb7b3e0ab6b24766d743f91b1f7656c"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-conductorone_1.8.5_windows_386.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_windows_386.zip",
+          "shasum": "fbfc668deb21a5236dbd0fd2b01dcd7997343f5ccef572e775b636325e64fbfa"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-conductorone_1.8.5_windows_amd64.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_windows_amd64.zip",
+          "shasum": "ef7fffa478f69dc884dc49b525006d0a35f88637da4b8912eb7c2dae7170097b"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-conductorone_1.8.5_windows_arm64.zip",
+          "download_url": "https://github.com/conductorone/terraform-provider-conductorone/releases/download/v1.8.5/terraform-provider-conductorone_1.8.5_windows_arm64.zip",
+          "shasum": "ae2db99a390be95257ef2864671e4368ace342c03ffdb25cb287e804836b73ba"
+        }
+      ]
+    },
+    {
       "version": "1.8.4",
       "protocols": [
         "6.0"
