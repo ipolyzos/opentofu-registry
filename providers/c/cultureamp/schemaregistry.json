@@ -1,6 +1,93 @@
 {
   "versions": [
     {
+      "version": "1.7.2",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-schemaregistry_1.7.2_darwin_amd64.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_darwin_amd64.zip",
+          "shasum": "13c9e3bf09294f3a89e79c457b294260945de66ec98630f3aba93547acf2a169"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-schemaregistry_1.7.2_darwin_arm64.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_darwin_arm64.zip",
+          "shasum": "fd908dbc9e59e9095b39a71d205449efe29c23b8eae647d9cd577ba7209b8150"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-schemaregistry_1.7.2_freebsd_386.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_freebsd_386.zip",
+          "shasum": "c37653c66ce9ea2f79c245a53445dcb783bb21f58db4c12fdf6cb56fa7dd844d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-schemaregistry_1.7.2_freebsd_amd64.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_freebsd_amd64.zip",
+          "shasum": "b05e989a7fa498e455846b663d8003ba904414edcd86dd751b6b14a03b858664"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-schemaregistry_1.7.2_freebsd_arm64.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_freebsd_arm64.zip",
+          "shasum": "303467d6e910fc22ea6744dd109d1b24d2aecc785098c3341cf1409f5fb5b9fc"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-schemaregistry_1.7.2_linux_386.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_linux_386.zip",
+          "shasum": "8a2e1f87b2863870a582cb488f3efda0816b149256dd22e036716c38d6970011"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-schemaregistry_1.7.2_linux_amd64.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_linux_amd64.zip",
+          "shasum": "66674df7f02bd7d9b29cf2976a5355888eb4132a51a7b6e780fd9e1b536fc42e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-schemaregistry_1.7.2_linux_arm64.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_linux_arm64.zip",
+          "shasum": "a45306835d40a2f7699122a3c5b34da36e4861a7e2ad0312330087bde8b5ad13"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-schemaregistry_1.7.2_windows_386.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_windows_386.zip",
+          "shasum": "01568f015c5d04fcdec8d30b93e42d443baf0b60b0a3aa4d406d698f0f5feb35"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-schemaregistry_1.7.2_windows_amd64.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_windows_amd64.zip",
+          "shasum": "acd2bfc9581425d3069676e69c15bdd8298fff4c77f0380bc428334dfe925bde"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-schemaregistry_1.7.2_windows_arm64.zip",
+          "download_url": "https://github.com/cultureamp/terraform-provider-schemaregistry/releases/download/v1.7.2/terraform-provider-schemaregistry_1.7.2_windows_arm64.zip",
+          "shasum": "f3226b1e66a5556bc858a019139222fdb0d42baab1b7d20ae89812417a91572a"
+        }
+      ]
+    },
+    {
       "version": "1.7.1",
       "protocols": [
         "6.0"
