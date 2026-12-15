@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.7.2",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-vy_1.7.2_darwin_amd64.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_darwin_amd64.zip",
+          "shasum": "973b561dc15d809387753174409b889e16c228581e8016e766bf40181af857f4"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-vy_1.7.2_darwin_arm64.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_darwin_arm64.zip",
+          "shasum": "48837e4d964afc80a52d2f9417f5ed14c233c10a4b86ab088deae6cebabb7d2a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-vy_1.7.2_freebsd_386.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_freebsd_386.zip",
+          "shasum": "a15a32f1c1aa2f736ecca9e5179f6e56d00834b0e875e9c9351faf01084bc7f0"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-vy_1.7.2_freebsd_amd64.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_freebsd_amd64.zip",
+          "shasum": "e2101c12922aadea2ff7d9a0206a68ff7cc716a3764e4a3ff88c4d81691a8264"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-vy_1.7.2_freebsd_arm.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_freebsd_arm.zip",
+          "shasum": "e1e33d77a2251c853493cd6bbdcea861216d3eb2fc4202586624bf9aa2935b02"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-vy_1.7.2_freebsd_arm64.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_freebsd_arm64.zip",
+          "shasum": "e645dfd41cb759e48a3da23dee0aa939bd64fb5429832de56177e0e2f5b98523"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-vy_1.7.2_linux_386.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_linux_386.zip",
+          "shasum": "a4bc889e08f5631bd01ed5bb264f6f628587909bfc889b37a3c4a9bb9108c86d"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-vy_1.7.2_linux_amd64.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_linux_amd64.zip",
+          "shasum": "23165576c47ab8a36c84eaa4f0aee43b9acf3a98ddba9b6c8a7299b3bb1ace24"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-vy_1.7.2_linux_arm.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_linux_arm.zip",
+          "shasum": "d7b3d90943b53ac3c488854de5df82b8a32ab9149ed4d5931905c6acdbb6ff65"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-vy_1.7.2_linux_arm64.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_linux_arm64.zip",
+          "shasum": "e96f31d925663b8e4642d1a250ab78ce8727155de70ca2ad0e0a9d131b3e7c0d"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-vy_1.7.2_windows_386.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_windows_386.zip",
+          "shasum": "13f85554b37cf0e1c797992c2fe5bbefabaf958991169b0a79ad69fec96d5c50"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-vy_1.7.2_windows_amd64.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_windows_amd64.zip",
+          "shasum": "6ea7854ef76ae2fec2758da8f19633c5f51acc75115ff1bb42b65282c5eb5024"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-vy_1.7.2_windows_arm64.zip",
+          "download_url": "https://github.com/nsbno/terraform-provider-vy/releases/download/v1.7.2/terraform-provider-vy_1.7.2_windows_arm64.zip",
+          "shasum": "5b11035a76bbe0fa1c976d3ac68fae5d6c6044dc8740ba4494f371ab1543b62c"
+        }
+      ]
+    },
+    {
       "version": "1.7.1",
       "protocols": [
         "6.0"
