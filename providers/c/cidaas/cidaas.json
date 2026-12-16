@@ -1,6 +1,79 @@
 {
   "versions": [
     {
+      "version": "4.1.6",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-cidaas_4.1.6_darwin_amd64.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_darwin_amd64.zip",
+          "shasum": "9344e3288474a6036ebd752ea48a11016e7727ca1f5cbc12390096bb6e3ccfce"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-cidaas_4.1.6_darwin_arm64.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_darwin_arm64.zip",
+          "shasum": "55126d416800347c12879dde00300caa9d6725b6936caa20a977e8c31d8f1bb3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-cidaas_4.1.6_freebsd_386.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_freebsd_386.zip",
+          "shasum": "1783cd05a112be91e050d934cd91ccdfc68b0354f1ad73c396c69a2cb9a5bf5b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-cidaas_4.1.6_freebsd_amd64.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_freebsd_amd64.zip",
+          "shasum": "79259f8ec5debb1b429d0589dc5322654dec3a67fd0777484f9897fc2d71a44d"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-cidaas_4.1.6_linux_amd64.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_linux_amd64.zip",
+          "shasum": "552c469dc3b93196cdee9a75cd2ba86e7400990ee6d10be084b28797c42c6c17"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-cidaas_4.1.6_linux_arm64.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_linux_arm64.zip",
+          "shasum": "6999277909b5ce2165175e09c7e1ecb9a2a9d1a4fee563f6dac8543504c1f3f3"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-cidaas_4.1.6_windows_386.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_windows_386.zip",
+          "shasum": "2ea0c8733faa6d00df48581c7eae3a78d0f9515b548c304594971c632080dd91"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-cidaas_4.1.6_windows_amd64.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_windows_amd64.zip",
+          "shasum": "94e6fabe260f052d052415727ceebcb5773bb732244fbf930ddcf352efdf4af5"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-cidaas_4.1.6_windows_arm64.zip",
+          "download_url": "https://github.com/cidaas/terraform-provider-cidaas/releases/download/v4.1.6/terraform-provider-cidaas_4.1.6_windows_arm64.zip",
+          "shasum": "f83652fc617b19c710f0ac0db209b5f4012ea31f6556fd3f1028b23ede5029c2"
+        }
+      ]
+    },
+    {
       "version": "4.1.5",
       "protocols": [
         "6.0"
