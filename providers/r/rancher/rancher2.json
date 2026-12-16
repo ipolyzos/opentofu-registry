@@ -676,6 +676,81 @@
       ]
     },
     {
+      "version": "15.4.0-rc.2",
+      "protocols": [
+        "4.0",
+        "5.0",
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_darwin_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_darwin_amd64.zip",
+          "shasum": "74bfe9a7d244398bfc3c4634b515de96746d806605a1f742aafd20e8b060feac"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_darwin_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_darwin_arm64.zip",
+          "shasum": "33eac908c12939ecfeb1443ad1a0228351e54474071be7b5fc1646c11c13176b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_freebsd_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_freebsd_amd64.zip",
+          "shasum": "ecce9d138c416e005a7b14ce886ec353a91a2b3f5831735d03f3efe973bc31fb"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_freebsd_arm.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_freebsd_arm.zip",
+          "shasum": "a039d1eda015be7b0622db440740cc577dfcaf70426393bf7125dec432831790"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_freebsd_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_freebsd_arm64.zip",
+          "shasum": "d72d615576369a637c88fbf245f9b1a9cfe6be867bca972820e2fee1327b01f3"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_linux_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_linux_amd64.zip",
+          "shasum": "4990a6978366de64f9d686eb5cab0c078e85ad62857adbc68f073850004fbc3a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_linux_arm.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_linux_arm.zip",
+          "shasum": "72ae105754ec7aa6ac4ba9f7f7e445bc24b1eef6e2860cad81956b73c7e0d24e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_linux_arm64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_linux_arm64.zip",
+          "shasum": "b6ebd92cfa79308ab3652b5c9b0e8a07153f0040f40d3e278d020703e74016c9"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-rancher2_15.4.0-rc.2_windows_amd64.zip",
+          "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.4.0-rc.2/terraform-provider-rancher2_15.4.0-rc.2_windows_amd64.zip",
+          "shasum": "51677831df03a57f3740e6e95dd8eca51069a05bdd727c6b043ec86c67a50fc6"
+        }
+      ]
+    },
+    {
       "version": "15.4.0-rc.1",
       "protocols": [
         "4.0",
