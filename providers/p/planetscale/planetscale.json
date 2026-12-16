@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.23.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-planetscale_1.23.0_darwin_amd64.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_darwin_amd64.zip",
+          "shasum": "cef21f87f2529a76aa2378cd9da872876f6a23a6ddcee16f0e43f574e89c0610"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-planetscale_1.23.0_darwin_arm64.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_darwin_arm64.zip",
+          "shasum": "7f4cae29ce5ed2ab0f04e78494a22450b374f4eb61a97113dad2b72db402fd91"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-planetscale_1.23.0_freebsd_386.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_freebsd_386.zip",
+          "shasum": "a6470679f621511dfdb5c03642555b6197fa8b6e98523d6a5ec7ebec92bc589f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-planetscale_1.23.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_freebsd_amd64.zip",
+          "shasum": "4b441340302c58c369b566d0e1c20ca77c4e458a05b536fa0b41b20070f408d1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-planetscale_1.23.0_freebsd_arm.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_freebsd_arm.zip",
+          "shasum": "79aa30df6b5d0db868e577734fbe1817cd516c635cf889586406d43d823c5634"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-planetscale_1.23.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_freebsd_arm64.zip",
+          "shasum": "585c6a6774291f7affaf7d0061612e1af72725b1349f3bafde5db59de6f4bda9"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-planetscale_1.23.0_linux_386.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_linux_386.zip",
+          "shasum": "9ec490955061c2f28f1e7bc8794c67226e7f5454560707f3ef1da826a241a313"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-planetscale_1.23.0_linux_amd64.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_linux_amd64.zip",
+          "shasum": "cf61d5f583b89ad6e9bc03921012b175361081c1e4836c96eec2f3ca90a25762"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-planetscale_1.23.0_linux_arm.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_linux_arm.zip",
+          "shasum": "08732fcc020f5b3f0a9deb7c98677d5c38dc3165a77065595e6777d9387017e9"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-planetscale_1.23.0_linux_arm64.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_linux_arm64.zip",
+          "shasum": "6b7417e2c31004f4bb4ba2494b0576a07a4314ce0934b3a122e8bd8d09b2f663"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-planetscale_1.23.0_windows_386.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_windows_386.zip",
+          "shasum": "2f0789a674740e3129bd0e89b6279ad484af44e4a83885b098a4e332faa25d8f"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-planetscale_1.23.0_windows_amd64.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_windows_amd64.zip",
+          "shasum": "3a895143db68b3e6abc5cfa5fc59dbeea2439179309221a4ffd681c8bff27f6f"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-planetscale_1.23.0_windows_arm64.zip",
+          "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_windows_arm64.zip",
+          "shasum": "61bdf3835648169df704550cdd9ec00aa0848dc652ca3d6bd9e56469aead98ab"
+        }
+      ]
+    },
+    {
       "version": "1.22.1",
       "protocols": [
         "6.0"
