@@ -1,103 +1,103 @@
 {
   "versions": [
     {
-      "version": "0.4.1+2",
+      "version": "0.5.0",
       "protocols": [
         "5.0"
       ],
-      "shasums_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_SHA256SUMS",
-      "shasums_signature_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_SHA256SUMS.sig",
+      "shasums_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_SHA256SUMS.sig",
       "targets": [
         {
           "os": "darwin",
           "arch": "amd64",
-          "filename": "terraform-provider-wireguard_0.4.1+2_darwin_amd64.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_darwin_amd64.zip",
-          "shasum": "a332abf3a5af839458ef6927334534f3b07b0672bc0c3652d8019b01971f622a"
+          "filename": "terraform-provider-wireguard_0.5.0_darwin_amd64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_darwin_amd64.zip",
+          "shasum": "63d5094d814010d2784990b2d49ff77f309491833cb1ca9d6362cb7efc62849a"
         },
         {
           "os": "darwin",
           "arch": "arm64",
-          "filename": "terraform-provider-wireguard_0.4.1+2_darwin_arm64.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_darwin_arm64.zip",
-          "shasum": "6d09c66f438c40da86cecdd40bf945882e89473f88d072bae894bea5768960f7"
+          "filename": "terraform-provider-wireguard_0.5.0_darwin_arm64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_darwin_arm64.zip",
+          "shasum": "588e19200fcb58565dabe2a68edc0542be9083386029017004f3160960c36bb4"
         },
         {
           "os": "freebsd",
           "arch": "386",
-          "filename": "terraform-provider-wireguard_0.4.1+2_freebsd_386.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_freebsd_386.zip",
-          "shasum": "bb53e6d96713b58adc763ae7a48cc9a2f28f3c4d81aee16b5885d55658a3c682"
+          "filename": "terraform-provider-wireguard_0.5.0_freebsd_386.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_freebsd_386.zip",
+          "shasum": "c4762f0149e703c224d4954ccaa8082d6c71932b968e7b5d3c378402a8f184f8"
         },
         {
           "os": "freebsd",
           "arch": "amd64",
-          "filename": "terraform-provider-wireguard_0.4.1+2_freebsd_amd64.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_freebsd_amd64.zip",
-          "shasum": "0179e031a8233b892556c478f46c49d187bfb21637c31ddbea7da149a16d266b"
+          "filename": "terraform-provider-wireguard_0.5.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_freebsd_amd64.zip",
+          "shasum": "71ec49cde9dc8f18821742a8c1ce5a6bde54e3a28762e445dba243df0a21245e"
         },
         {
           "os": "freebsd",
           "arch": "arm",
-          "filename": "terraform-provider-wireguard_0.4.1+2_freebsd_arm.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_freebsd_arm.zip",
-          "shasum": "2b3abab9b1687c1542a280f4a2d4df3b4ee2af36f1c1b78ae8011ccb1311d7f9"
+          "filename": "terraform-provider-wireguard_0.5.0_freebsd_arm.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_freebsd_arm.zip",
+          "shasum": "48e12dfb03126adec492e7fb9ac23fe53f839430cfc02a29729aa412d2d828a1"
         },
         {
           "os": "freebsd",
           "arch": "arm64",
-          "filename": "terraform-provider-wireguard_0.4.1+2_freebsd_arm64.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_freebsd_arm64.zip",
-          "shasum": "d9e1756eb8e7555ef3c161ae0c816646d0911b449a396b73ae92a4104ce6f0f8"
+          "filename": "terraform-provider-wireguard_0.5.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_freebsd_arm64.zip",
+          "shasum": "07375c14f556c970f2283ef9173b823a1bac609b19807915484c5608865f9326"
         },
         {
           "os": "linux",
           "arch": "386",
-          "filename": "terraform-provider-wireguard_0.4.1+2_linux_386.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_linux_386.zip",
-          "shasum": "47b6d30feacc0d4f735c81c69480d2669bd2b51f95d82b4a312de4babc9eddf4"
+          "filename": "terraform-provider-wireguard_0.5.0_linux_386.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_linux_386.zip",
+          "shasum": "83dd4ff8548aca997784c366237a7bc18fce9384e1068458373e6a62e65aee5d"
         },
         {
           "os": "linux",
           "arch": "amd64",
-          "filename": "terraform-provider-wireguard_0.4.1+2_linux_amd64.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_linux_amd64.zip",
-          "shasum": "a799e18e91f10d490e5b37728bb02d24b02092b0ca3e2db616ede286df06596a"
+          "filename": "terraform-provider-wireguard_0.5.0_linux_amd64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_linux_amd64.zip",
+          "shasum": "faa88ad347d6bc437828d0ba63cd0df227a8124d5255222c8e09393e3df3b196"
         },
         {
           "os": "linux",
           "arch": "arm",
-          "filename": "terraform-provider-wireguard_0.4.1+2_linux_arm.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_linux_arm.zip",
-          "shasum": "591f1a57d15566fad18f84fac74d6b62cf4c27cd0e4dd07d138a65ff70d0d62e"
+          "filename": "terraform-provider-wireguard_0.5.0_linux_arm.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_linux_arm.zip",
+          "shasum": "9408f56465fd38407fa433003e5c470ea2fd5804b7b289a46363fc952262bc6b"
         },
         {
           "os": "linux",
           "arch": "arm64",
-          "filename": "terraform-provider-wireguard_0.4.1+2_linux_arm64.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_linux_arm64.zip",
-          "shasum": "a48701338efd62f56a260004d48edb91bd519521a290bf1b4d864ffac0d46f1a"
+          "filename": "terraform-provider-wireguard_0.5.0_linux_arm64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_linux_arm64.zip",
+          "shasum": "352b7a6c9dee0922e17d4151038cbd776b6c2f164aef55320f9cdc208ab8b65b"
         },
         {
           "os": "windows",
           "arch": "386",
-          "filename": "terraform-provider-wireguard_0.4.1+2_windows_386.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_windows_386.zip",
-          "shasum": "b9154560a71e686c3bf17f50da6c174403b3e85948ce31fc0df380a4b3739962"
+          "filename": "terraform-provider-wireguard_0.5.0_windows_386.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_windows_386.zip",
+          "shasum": "748dc566c9898fade27686f667f69cf9b9f0b0f35aef3500f4e8a5b15824fba6"
         },
         {
           "os": "windows",
           "arch": "amd64",
-          "filename": "terraform-provider-wireguard_0.4.1+2_windows_amd64.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_windows_amd64.zip",
-          "shasum": "e588f04fe30b4bff6b6466ff01bd1702b368d5e405c7f15ec37dd9466019e34f"
+          "filename": "terraform-provider-wireguard_0.5.0_windows_amd64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_windows_amd64.zip",
+          "shasum": "f0a6264c80d27accdfae3efaff7eb5e937860ca36d81be37fa2e5e43478d7eb2"
         },
         {
           "os": "windows",
           "arch": "arm64",
-          "filename": "terraform-provider-wireguard_0.4.1+2_windows_arm64.zip",
-          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_windows_arm64.zip",
-          "shasum": "5396b1af0ec50e73623c66e028770c42bb0c141e0f9d1638732f4a9760f9fbf2"
+          "filename": "terraform-provider-wireguard_0.5.0_windows_arm64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.5.0/terraform-provider-wireguard_0.5.0_windows_arm64.zip",
+          "shasum": "a9148131f5a14cf5a59c5b355a45917e1b8a312dc5eef373965837730a97f2c4"
         }
       ]
     },
@@ -300,6 +300,107 @@
           "filename": "terraform-provider-wireguard_0.4.1_windows_arm64.zip",
           "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1/terraform-provider-wireguard_0.4.1_windows_arm64.zip",
           "shasum": "3d25381c96df52253e7767aae49f0bead427c79f34ecdfb38026335e03c12de2"
+        }
+      ]
+    },
+    {
+      "version": "0.4.1+2",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-wireguard_0.4.1+2_darwin_amd64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_darwin_amd64.zip",
+          "shasum": "a332abf3a5af839458ef6927334534f3b07b0672bc0c3652d8019b01971f622a"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-wireguard_0.4.1+2_darwin_arm64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_darwin_arm64.zip",
+          "shasum": "6d09c66f438c40da86cecdd40bf945882e89473f88d072bae894bea5768960f7"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-wireguard_0.4.1+2_freebsd_386.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_freebsd_386.zip",
+          "shasum": "bb53e6d96713b58adc763ae7a48cc9a2f28f3c4d81aee16b5885d55658a3c682"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-wireguard_0.4.1+2_freebsd_amd64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_freebsd_amd64.zip",
+          "shasum": "0179e031a8233b892556c478f46c49d187bfb21637c31ddbea7da149a16d266b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-wireguard_0.4.1+2_freebsd_arm.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_freebsd_arm.zip",
+          "shasum": "2b3abab9b1687c1542a280f4a2d4df3b4ee2af36f1c1b78ae8011ccb1311d7f9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-wireguard_0.4.1+2_freebsd_arm64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_freebsd_arm64.zip",
+          "shasum": "d9e1756eb8e7555ef3c161ae0c816646d0911b449a396b73ae92a4104ce6f0f8"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-wireguard_0.4.1+2_linux_386.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_linux_386.zip",
+          "shasum": "47b6d30feacc0d4f735c81c69480d2669bd2b51f95d82b4a312de4babc9eddf4"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-wireguard_0.4.1+2_linux_amd64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_linux_amd64.zip",
+          "shasum": "a799e18e91f10d490e5b37728bb02d24b02092b0ca3e2db616ede286df06596a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-wireguard_0.4.1+2_linux_arm.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_linux_arm.zip",
+          "shasum": "591f1a57d15566fad18f84fac74d6b62cf4c27cd0e4dd07d138a65ff70d0d62e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-wireguard_0.4.1+2_linux_arm64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_linux_arm64.zip",
+          "shasum": "a48701338efd62f56a260004d48edb91bd519521a290bf1b4d864ffac0d46f1a"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-wireguard_0.4.1+2_windows_386.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_windows_386.zip",
+          "shasum": "b9154560a71e686c3bf17f50da6c174403b3e85948ce31fc0df380a4b3739962"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-wireguard_0.4.1+2_windows_amd64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_windows_amd64.zip",
+          "shasum": "e588f04fe30b4bff6b6466ff01bd1702b368d5e405c7f15ec37dd9466019e34f"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-wireguard_0.4.1+2_windows_arm64.zip",
+          "download_url": "https://github.com/ojford/terraform-provider-wireguard/releases/download/v0.4.1+2/terraform-provider-wireguard_0.4.1+2_windows_arm64.zip",
+          "shasum": "5396b1af0ec50e73623c66e028770c42bb0c141e0f9d1638732f4a9760f9fbf2"
         }
       ]
     },
@@ -952,114 +1053,6 @@
       ]
     },
     {
-      "version": "0.2.1+1",
-      "protocols": [
-        "5.0"
-      ],
-      "shasums_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_SHA256SUMS",
-      "shasums_signature_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_SHA256SUMS.sig",
-      "targets": [
-        {
-          "os": "darwin",
-          "arch": "amd64",
-          "filename": "terraform-provider-wireguard_0.2.1+1_darwin_amd64.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_darwin_amd64.zip",
-          "shasum": "04d17adac6ca203507bba2b7d3b5cc0b85e946bf4ad7746b16ba146db5dfd990"
-        },
-        {
-          "os": "darwin",
-          "arch": "arm64",
-          "filename": "terraform-provider-wireguard_0.2.1+1_darwin_arm64.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_darwin_arm64.zip",
-          "shasum": "009645a608fb39d0230e9d138dbe92e9d22a6db8db3ae9338138e7996c4f3a12"
-        },
-        {
-          "os": "freebsd",
-          "arch": "386",
-          "filename": "terraform-provider-wireguard_0.2.1+1_freebsd_386.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_freebsd_386.zip",
-          "shasum": "aafbc86fa66fe07ea4dc8b04838a3323b7074637e015ca723a0902fed67a5181"
-        },
-        {
-          "os": "freebsd",
-          "arch": "amd64",
-          "filename": "terraform-provider-wireguard_0.2.1+1_freebsd_amd64.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_freebsd_amd64.zip",
-          "shasum": "add7f3a817dcd8f02dd753801946a2a99026b0a9f5546660dd0afeef01db697b"
-        },
-        {
-          "os": "freebsd",
-          "arch": "arm",
-          "filename": "terraform-provider-wireguard_0.2.1+1_freebsd_arm.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_freebsd_arm.zip",
-          "shasum": "b30a4fe2ca2f2e0378ec2dd1b14af503a6330f3786fe703f1b4c9cf47247e988"
-        },
-        {
-          "os": "freebsd",
-          "arch": "arm64",
-          "filename": "terraform-provider-wireguard_0.2.1+1_freebsd_arm64.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_freebsd_arm64.zip",
-          "shasum": "7c7c5e874701721ae98e7fac6899d9f10da0fa8da49298f79e1dd8ba048fbc74"
-        },
-        {
-          "os": "linux",
-          "arch": "386",
-          "filename": "terraform-provider-wireguard_0.2.1+1_linux_386.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_linux_386.zip",
-          "shasum": "04acad469bdb1e024327b1dbff3e793e9686eeb5de4ac920c580cb290907f899"
-        },
-        {
-          "os": "linux",
-          "arch": "amd64",
-          "filename": "terraform-provider-wireguard_0.2.1+1_linux_amd64.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_linux_amd64.zip",
-          "shasum": "a81daf9aaa2693bc95f628dfbdefc92b865a9f429933fd68370ffa250ec23d0d"
-        },
-        {
-          "os": "linux",
-          "arch": "arm",
-          "filename": "terraform-provider-wireguard_0.2.1+1_linux_arm.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_linux_arm.zip",
-          "shasum": "2688b47e2d30fc7b0544ac078810469709761474c34cc59a7134bf8845b549b0"
-        },
-        {
-          "os": "linux",
-          "arch": "arm64",
-          "filename": "terraform-provider-wireguard_0.2.1+1_linux_arm64.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_linux_arm64.zip",
-          "shasum": "19a6b5293c4ae3ff109d07ab343fda87d624c3b01ff9e14d381691052e9d3278"
-        },
-        {
-          "os": "windows",
-          "arch": "386",
-          "filename": "terraform-provider-wireguard_0.2.1+1_windows_386.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_windows_386.zip",
-          "shasum": "023de3414bb8323e8f62cd0299623c20143b2dce27a603020763ac67ff59793d"
-        },
-        {
-          "os": "windows",
-          "arch": "amd64",
-          "filename": "terraform-provider-wireguard_0.2.1+1_windows_amd64.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_windows_amd64.zip",
-          "shasum": "fd0ab68a3adc0eecc913d412c5eade952014725a2c28e2083a0c402186da299b"
-        },
-        {
-          "os": "windows",
-          "arch": "arm",
-          "filename": "terraform-provider-wireguard_0.2.1+1_windows_arm.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_windows_arm.zip",
-          "shasum": "605da3945ef321d6f8c1fa52aa7ede611af51d26166539ea6497d222432300aa"
-        },
-        {
-          "os": "windows",
-          "arch": "arm64",
-          "filename": "terraform-provider-wireguard_0.2.1+1_windows_arm64.zip",
-          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_windows_arm64.zip",
-          "shasum": "031f4e9d079bc3260d352e82ea9b9cac9b92aa20066f17b280d6a1a53fd82a67"
-        }
-      ]
-    },
-    {
       "version": "0.2.1",
       "protocols": [
         "5.0"
@@ -1164,6 +1157,114 @@
           "filename": "terraform-provider-wireguard_0.2.1_windows_arm64.zip",
           "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1/terraform-provider-wireguard_0.2.1_windows_arm64.zip",
           "shasum": "090ff5ffbd084b95082ba0f7944fd0fb0ebb57489321b119c1e49c922bafd8a9"
+        }
+      ]
+    },
+    {
+      "version": "0.2.1+1",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-wireguard_0.2.1+1_darwin_amd64.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_darwin_amd64.zip",
+          "shasum": "04d17adac6ca203507bba2b7d3b5cc0b85e946bf4ad7746b16ba146db5dfd990"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-wireguard_0.2.1+1_darwin_arm64.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_darwin_arm64.zip",
+          "shasum": "009645a608fb39d0230e9d138dbe92e9d22a6db8db3ae9338138e7996c4f3a12"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-wireguard_0.2.1+1_freebsd_386.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_freebsd_386.zip",
+          "shasum": "aafbc86fa66fe07ea4dc8b04838a3323b7074637e015ca723a0902fed67a5181"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-wireguard_0.2.1+1_freebsd_amd64.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_freebsd_amd64.zip",
+          "shasum": "add7f3a817dcd8f02dd753801946a2a99026b0a9f5546660dd0afeef01db697b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-wireguard_0.2.1+1_freebsd_arm.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_freebsd_arm.zip",
+          "shasum": "b30a4fe2ca2f2e0378ec2dd1b14af503a6330f3786fe703f1b4c9cf47247e988"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-wireguard_0.2.1+1_freebsd_arm64.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_freebsd_arm64.zip",
+          "shasum": "7c7c5e874701721ae98e7fac6899d9f10da0fa8da49298f79e1dd8ba048fbc74"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-wireguard_0.2.1+1_linux_386.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_linux_386.zip",
+          "shasum": "04acad469bdb1e024327b1dbff3e793e9686eeb5de4ac920c580cb290907f899"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-wireguard_0.2.1+1_linux_amd64.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_linux_amd64.zip",
+          "shasum": "a81daf9aaa2693bc95f628dfbdefc92b865a9f429933fd68370ffa250ec23d0d"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-wireguard_0.2.1+1_linux_arm.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_linux_arm.zip",
+          "shasum": "2688b47e2d30fc7b0544ac078810469709761474c34cc59a7134bf8845b549b0"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-wireguard_0.2.1+1_linux_arm64.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_linux_arm64.zip",
+          "shasum": "19a6b5293c4ae3ff109d07ab343fda87d624c3b01ff9e14d381691052e9d3278"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-wireguard_0.2.1+1_windows_386.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_windows_386.zip",
+          "shasum": "023de3414bb8323e8f62cd0299623c20143b2dce27a603020763ac67ff59793d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-wireguard_0.2.1+1_windows_amd64.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_windows_amd64.zip",
+          "shasum": "fd0ab68a3adc0eecc913d412c5eade952014725a2c28e2083a0c402186da299b"
+        },
+        {
+          "os": "windows",
+          "arch": "arm",
+          "filename": "terraform-provider-wireguard_0.2.1+1_windows_arm.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_windows_arm.zip",
+          "shasum": "605da3945ef321d6f8c1fa52aa7ede611af51d26166539ea6497d222432300aa"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-wireguard_0.2.1+1_windows_arm64.zip",
+          "download_url": "https://github.com/OJFord/terraform-provider-wireguard/releases/download/v0.2.1+1/terraform-provider-wireguard_0.2.1+1_windows_arm64.zip",
+          "shasum": "031f4e9d079bc3260d352e82ea9b9cac9b92aa20066f17b280d6a1a53fd82a67"
         }
       ]
     },
