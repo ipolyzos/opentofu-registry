@@ -1,6 +1,86 @@
 {
   "versions": [
     {
+      "version": "1.4.4",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-hsdp_1.4.4_darwin_amd64.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_darwin_amd64.zip",
+          "shasum": "ba7b3366c700dad3555827cd53ed57613819cbbf913e004096f3391308c5fb28"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-hsdp_1.4.4_darwin_arm64.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_darwin_arm64.zip",
+          "shasum": "55433fb812fae83851aa6fd96b079f64ce2fa8d9d261e58cd94bf6678eae1b38"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-hsdp_1.4.4_freebsd_amd64.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_freebsd_amd64.zip",
+          "shasum": "0eb027c0710477b166b2906069e4d6b06dbe2b1759a06f96fabf6a18bd0a7b72"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-hsdp_1.4.4_freebsd_arm.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_freebsd_arm.zip",
+          "shasum": "7bf5b2e55ec4088d0dc3540a5b8734090f4763bc7c53fcd61ac9b48cd49b46f1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-hsdp_1.4.4_freebsd_arm64.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_freebsd_arm64.zip",
+          "shasum": "e64940c8c3a839a6e72663893f2acb5d67b641f51a4cba5b4e77e6ee838653bc"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-hsdp_1.4.4_linux_amd64.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_linux_amd64.zip",
+          "shasum": "9a1b182cde3fdcc7e7a402e37adb28d2bd61800ded9e80af09e02662e31ce376"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-hsdp_1.4.4_linux_arm.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_linux_arm.zip",
+          "shasum": "60e3e420fe3fd26c635044ea7f942991c3f326e03b6b95f2468ba830e58a329a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-hsdp_1.4.4_linux_arm64.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_linux_arm64.zip",
+          "shasum": "55049882667905ccd85d7fb337644b242f12c7caa14e263226932e53b5f9902a"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-hsdp_1.4.4_windows_amd64.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_windows_amd64.zip",
+          "shasum": "e9bc6a03cd850b18803c945acf7d5b47cc740e84fbf92513e3937f05fd6b945f"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-hsdp_1.4.4_windows_arm64.zip",
+          "download_url": "https://github.com/philips-software/terraform-provider-hsdp/releases/download/v1.4.4/terraform-provider-hsdp_1.4.4_windows_arm64.zip",
+          "shasum": "5b44921d58857687e678fe863123b0af887fd9af7ff28224d90583e204aa7f96"
+        }
+      ]
+    },
+    {
       "version": "1.4.3",
       "protocols": [
         "5.0"
