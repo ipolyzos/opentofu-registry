@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.4.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_darwin_amd64.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_darwin_amd64.zip",
+          "shasum": "3c3bb70f83cb967f419eb0c87cd24924abdcefdccef39bd8342a2c40688c8d43"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_darwin_arm64.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_darwin_arm64.zip",
+          "shasum": "a1ac1af5bee9435d757378ccbbbaabf852a719bbf58b7650c6d0141b8b5f6386"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_freebsd_386.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_freebsd_386.zip",
+          "shasum": "b8aff4d223ad02fb097480e50098d1ff10542b35aa5bd8884241260a80d89ae2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_freebsd_amd64.zip",
+          "shasum": "2d3516befc1ae4d29b2bc2cddb8c498c19a1d889acde53c8bef4dd6edca4fe2e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_freebsd_arm.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_freebsd_arm.zip",
+          "shasum": "2effa02076e1eb43c9ebf86cfbfb3aede9e6d806a32f3d9b8f0e9939ae69e590"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_freebsd_arm64.zip",
+          "shasum": "7a125f6bc231414e21e86b68915dedea009d4bdfc268a686e4dc44a662e2293a"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_linux_386.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_linux_386.zip",
+          "shasum": "cc0d441e6132cd0cc409ed3a64c007e36836027c6d2c05960f7b3f54984c7ff6"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_linux_amd64.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_linux_amd64.zip",
+          "shasum": "f77794100bd6b31d36e5e52f7d9024487e99ad9a9c710d43cd48e37f42f7e77a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_linux_arm.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_linux_arm.zip",
+          "shasum": "cf45112f6051baceecd573149118ff181b04900faf749c1a7e1901a0460e5a14"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_linux_arm64.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_linux_arm64.zip",
+          "shasum": "c01217fac2420d0d82b544fb3bf37925e63e36f71e55bc14cc26da1b202a0419"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_windows_386.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_windows_386.zip",
+          "shasum": "c948770f7de32257f6111921291fa7609d51f102e26b79a9b8f59c05542c3f14"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_windows_amd64.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_windows_amd64.zip",
+          "shasum": "be1387250fcb1781259cf7e0237b0aa66ae1b88cc42993f528491d107cdb8801"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-cloudconnexa_1.4.0_windows_arm64.zip",
+          "download_url": "https://github.com/openvpn/terraform-provider-cloudconnexa/releases/download/v1.4.0/terraform-provider-cloudconnexa_1.4.0_windows_arm64.zip",
+          "shasum": "e4ffd070462de2d11e8e16d71c035e06011befee00a9af1a0ddf74b52cefaf60"
+        }
+      ]
+    },
+    {
       "version": "1.3.0",
       "protocols": [
         "5.0"
