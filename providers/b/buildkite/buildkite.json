@@ -1,6 +1,58 @@
 {
   "versions": [
     {
+      "version": "1.53.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/buildkite/terraform-provider-buildkite/releases/download/v1.53.0/terraform-provider-buildkite_1.53.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/buildkite/terraform-provider-buildkite/releases/download/v1.53.0/terraform-provider-buildkite_1.53.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-buildkite_1.53.0_darwin_amd64.zip",
+          "download_url": "https://github.com/buildkite/terraform-provider-buildkite/releases/download/v1.53.0/terraform-provider-buildkite_1.53.0_darwin_amd64.zip",
+          "shasum": "7ff3d201cc98778f6b4b9a0d1a20a4d9d7ff374e291dafea8ee72e99e1c2f37c"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-buildkite_1.53.0_darwin_arm64.zip",
+          "download_url": "https://github.com/buildkite/terraform-provider-buildkite/releases/download/v1.53.0/terraform-provider-buildkite_1.53.0_darwin_arm64.zip",
+          "shasum": "767ff4d9ccab06732d81e633da1b33e394dde35ebd071dfb5cbbf12709150431"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-buildkite_1.53.0_linux_amd64.zip",
+          "download_url": "https://github.com/buildkite/terraform-provider-buildkite/releases/download/v1.53.0/terraform-provider-buildkite_1.53.0_linux_amd64.zip",
+          "shasum": "3302956e18e6107f0be2f1cd281fd99e6cfeeff5987f30fda7ee4952c8358de1"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-buildkite_1.53.0_linux_arm64.zip",
+          "download_url": "https://github.com/buildkite/terraform-provider-buildkite/releases/download/v1.53.0/terraform-provider-buildkite_1.53.0_linux_arm64.zip",
+          "shasum": "1a331200fd430a38417fd0c1ac7cf5d67d8134268e252679b97c2c5bd7daaa18"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-buildkite_1.53.0_windows_amd64.zip",
+          "download_url": "https://github.com/buildkite/terraform-provider-buildkite/releases/download/v1.53.0/terraform-provider-buildkite_1.53.0_windows_amd64.zip",
+          "shasum": "1dbb765fa4608f91a7388800f250ab577cb6c4f6a7f89fb0b066b5b15687dce1"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-buildkite_1.53.0_windows_arm64.zip",
+          "download_url": "https://github.com/buildkite/terraform-provider-buildkite/releases/download/v1.53.0/terraform-provider-buildkite_1.53.0_windows_arm64.zip",
+          "shasum": "792e0609ad0ee6415d7272bba526a8dc382f02bfbeee45dba09f2ba14011eaa3"
+        }
+      ]
+    },
+    {
       "version": "1.52.0",
       "protocols": [
         "6.0"
