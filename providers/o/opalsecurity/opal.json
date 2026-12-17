@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.11.19",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-opal_3.11.19_darwin_amd64.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_darwin_amd64.zip",
+          "shasum": "6672f5105f92d0d93f66ac4db1fe6205f58cafc8dc98f9ce2484845e80a88f1a"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-opal_3.11.19_darwin_arm64.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_darwin_arm64.zip",
+          "shasum": "cf716ae5c598ec810e2775ee8b154137dc7642f45edd940ec5e760028144bd38"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-opal_3.11.19_freebsd_386.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_freebsd_386.zip",
+          "shasum": "ac5a01dad1ad55e10e0f881a8e22c1fa832eaceae79dc84dd05ad689a0c57637"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-opal_3.11.19_freebsd_amd64.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_freebsd_amd64.zip",
+          "shasum": "73d335bc0dc5c88acd7466814acc7800d95355e25d0b156e1250d2da1eea3e18"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-opal_3.11.19_freebsd_arm.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_freebsd_arm.zip",
+          "shasum": "9b5a6ff7acecd6da667ff77bf4f36df9daa096dca6ba9548b9a86a3ed607913f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-opal_3.11.19_freebsd_arm64.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_freebsd_arm64.zip",
+          "shasum": "ac7d23a4a79a4e36643d2541159d65f8952bcec237128036f569a2d7f5e55961"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-opal_3.11.19_linux_386.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_linux_386.zip",
+          "shasum": "e1b43b91244057a444be6169c32d8bcf5875c82bb40d14ac277efac61ca190db"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-opal_3.11.19_linux_amd64.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_linux_amd64.zip",
+          "shasum": "58c9da7989e7a6e996a30af5f0c2907598785f5ff2b379284971574ef3f88321"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-opal_3.11.19_linux_arm.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_linux_arm.zip",
+          "shasum": "612c8e94b72e39ba099e583c7b2703dde99f0cd1162f8bb59b9be322b49af550"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-opal_3.11.19_linux_arm64.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_linux_arm64.zip",
+          "shasum": "bdb3b3f99a96fdc2c72a22347552fc504982c0d4fb8245d23f612dd9fd9a52ed"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-opal_3.11.19_windows_386.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_windows_386.zip",
+          "shasum": "b3e4307d055244cded0f3182738dea3a917248a56bd80c6eab1ffdad4b86432c"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-opal_3.11.19_windows_amd64.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_windows_amd64.zip",
+          "shasum": "222dd528623b236c0b247793ada0a2cd717987540cecf1dccaadda8dbb41e965"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-opal_3.11.19_windows_arm64.zip",
+          "download_url": "https://github.com/opalsecurity/terraform-provider-opal/releases/download/v3.11.19/terraform-provider-opal_3.11.19_windows_arm64.zip",
+          "shasum": "12c92b830d7938aa4523173c2aa68abc8fb446cf3d3c4164a334c2f3388b44e2"
+        }
+      ]
+    },
+    {
       "version": "3.11.18",
       "protocols": [
         "6.0"
