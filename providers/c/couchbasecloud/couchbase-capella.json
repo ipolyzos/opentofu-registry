@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.15.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_darwin_amd64.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_darwin_amd64.zip",
+          "shasum": "1660e8ed410e46457a6d071164230c205b65235f48edd29e31f6624d2034a895"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_darwin_arm64.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_darwin_arm64.zip",
+          "shasum": "63f9f182db0d1ccbe42e24a564ef30affc943d15377edb5bc5a0136778c98a97"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_freebsd_386.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_freebsd_386.zip",
+          "shasum": "56920c9df2511ce7a9dc11c8cb06040ad92320790b9790fdae2141ee0d5c16fa"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_freebsd_amd64.zip",
+          "shasum": "269452d27d60e7e99104cfef5b5d2d8e29c42dd7ade3f9e7a6640311e6cad2c1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_freebsd_arm.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_freebsd_arm.zip",
+          "shasum": "45db86e84861b8e594eb51faf97f7d65f576dcff0e156aa9e889d38c11a1e3ec"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_freebsd_arm64.zip",
+          "shasum": "4152ad00c03d7a55ec19b9d5bf05749a8044a8d7830fd9024d93523b2208fe5c"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_linux_386.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_linux_386.zip",
+          "shasum": "b8d9be6d41714c187c480f74284dce3b02ca33077502e981cc25f8c340d2e6c3"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_linux_amd64.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_linux_amd64.zip",
+          "shasum": "236d99164a4f9ed745c50192eaf56ca1f791f0570779e31b3b82208d3ccfe4ba"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_linux_arm.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_linux_arm.zip",
+          "shasum": "9fb3a293b6201958fe5d03222e48e5b3f691f0de697582a3b28837a22224e92e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_linux_arm64.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_linux_arm64.zip",
+          "shasum": "5aece7d8a5a2307a69dcd5593ceface90131c43d912de6a2dd42f508beac99a8"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_windows_386.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_windows_386.zip",
+          "shasum": "869fd7ed2bd2c558b3f9fb610d87db4c2b6e9ed2213bffadc9dcece197772a12"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_windows_amd64.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_windows_amd64.zip",
+          "shasum": "5aaa51367741b6d9a701ff8bc0e80a5481ecc346525f0b076efb11f67e7a8406"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-couchbase-capella_1.15.0_windows_arm64.zip",
+          "download_url": "https://github.com/couchbasecloud/terraform-provider-couchbase-capella/releases/download/v1.15.0/terraform-provider-couchbase-capella_1.15.0_windows_arm64.zip",
+          "shasum": "22a0e9c499d386eccf3ef655f083082ee647eb0e066aa82401eeffd0442cc875"
+        }
+      ]
+    },
+    {
       "version": "1.14.0",
       "protocols": [
         "6.0"
