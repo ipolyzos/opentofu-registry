@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "1.11.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-celerdatabyoc_1.11.0_darwin_amd64.zip",
+          "download_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_darwin_amd64.zip",
+          "shasum": "176f33a596c38f9ca2fd4fb6b4a6bb6bbd818f7ce915c14b11aa7c0047a9f0f1"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-celerdatabyoc_1.11.0_darwin_arm64.zip",
+          "download_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_darwin_arm64.zip",
+          "shasum": "e5b429c33e39ac82bea72d12b639265f982101a0cca6a64425670fc2ba858acc"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-celerdatabyoc_1.11.0_linux_amd64.zip",
+          "download_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_linux_amd64.zip",
+          "shasum": "be8d46d83c42175443a1ea17fc51f9043e9bf1350ba3215093f42dbeddfd40a8"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-celerdatabyoc_1.11.0_linux_arm.zip",
+          "download_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_linux_arm.zip",
+          "shasum": "461f1789c9b79b5d79d2c030be8bf5778f6c2382ed6fbb83f23d207e003c4503"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-celerdatabyoc_1.11.0_linux_arm64.zip",
+          "download_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_linux_arm64.zip",
+          "shasum": "5e6945ed612b7acc39bd43c35b6243413c11470850a2c2dce7dab09520ef38e9"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-celerdatabyoc_1.11.0_windows_amd64.zip",
+          "download_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_windows_amd64.zip",
+          "shasum": "eff1d7c71d75ce4f754df0c9c6e73f01e2feb71e3d342f5a69bead3ebf63f857"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-celerdatabyoc_1.11.0_windows_arm64.zip",
+          "download_url": "https://github.com/celerdata/terraform-provider-celerdatabyoc/releases/download/v1.11.0/terraform-provider-celerdatabyoc_1.11.0_windows_arm64.zip",
+          "shasum": "ca6831a68deed65055267c56814584e4ba7fe2c2ee718a5f12d72dd86d344430"
+        }
+      ]
+    },
+    {
       "version": "1.10.0",
       "protocols": [
         "5.0"
