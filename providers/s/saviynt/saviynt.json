@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.4.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-saviynt_0.4.1_darwin_amd64.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_darwin_amd64.zip",
+          "shasum": "16e27d94235603ce55048be160896f88efcadcee78fb95c2e606c8baa59c688b"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-saviynt_0.4.1_darwin_arm64.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_darwin_arm64.zip",
+          "shasum": "b34c43c19574a8311afad5639bb8783055c179580d32f2ddb969ece985ec88b4"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-saviynt_0.4.1_freebsd_386.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_freebsd_386.zip",
+          "shasum": "07c700170d793078bb25bee431844e86472bfa1b33334511ce7b02da32d05255"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-saviynt_0.4.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_freebsd_amd64.zip",
+          "shasum": "8a3b05f8c1d033bdfd463f68e8b2ec633c696bbbfbb2bf0073e032d94f17db88"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-saviynt_0.4.1_freebsd_arm.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_freebsd_arm.zip",
+          "shasum": "6633b6965fce3979b44caf7b8b2610c66c72e1cdcc31e33e50a15f25840f64c5"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-saviynt_0.4.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_freebsd_arm64.zip",
+          "shasum": "3446a092b4faf2584b78794ad7be1e230620942d528fe99975e79b21819295a8"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-saviynt_0.4.1_linux_386.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_linux_386.zip",
+          "shasum": "c0d302431ea6470a5ca64c46ca82aa22ff63729dee3f4770a421da56bf969e6b"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-saviynt_0.4.1_linux_amd64.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_linux_amd64.zip",
+          "shasum": "0b4d7f4ff5be225355c1c99b31ac8304506228a6f13d569bf7cd0c8d8f0bb50f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-saviynt_0.4.1_linux_arm.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_linux_arm.zip",
+          "shasum": "cf36a754fb331daf8375cdd4c6bd651c518ad264a598040fffe43ab4630c389f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-saviynt_0.4.1_linux_arm64.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_linux_arm64.zip",
+          "shasum": "94d6f14b980d0e3348505be496238e5ad60eac2ced583245ddef4d05eb74cb3a"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-saviynt_0.4.1_windows_386.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_windows_386.zip",
+          "shasum": "b004ab5c3e2a77fb4cfbcc7a2dd92f96daab33103571f08fe9252289f2e3de1c"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-saviynt_0.4.1_windows_amd64.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_windows_amd64.zip",
+          "shasum": "5860c7ecdd8c5c3246f6112fed9b4ed2cbe4ae25ca77d4c6cf0ba865dbb27d4b"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-saviynt_0.4.1_windows_arm64.zip",
+          "download_url": "https://github.com/saviynt/terraform-provider-saviynt/releases/download/v0.4.1/terraform-provider-saviynt_0.4.1_windows_arm64.zip",
+          "shasum": "3662c533373b779ba124c09565cfd805fc9032580f3ab1eb0ecb05c52727c860"
+        }
+      ]
+    },
+    {
       "version": "0.4",
       "protocols": [
         "6.0"
