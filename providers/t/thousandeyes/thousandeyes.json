@@ -1,6 +1,86 @@
 {
   "versions": [
     {
+      "version": "3.4.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-thousandeyes_3.4.0_darwin_amd64.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_darwin_amd64.zip",
+          "shasum": "aced45478f59c93e36a9d93687525f0529260901f1be57eb0ed82a260dc55069"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-thousandeyes_3.4.0_darwin_arm64.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_darwin_arm64.zip",
+          "shasum": "a9cfb14860b6c2a9bcbabcc88104636189ed70e56be0674d8d49880a91f126db"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-thousandeyes_3.4.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_freebsd_amd64.zip",
+          "shasum": "7a0df615ad3421199846dc89a4b89d1d35b69394519ac19bdb257e704f316e33"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-thousandeyes_3.4.0_freebsd_arm.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_freebsd_arm.zip",
+          "shasum": "6c0d1f2fef79080bfeb5bcaa6f3dc08331aa4d2d5ff0277e2305fa7c06a33607"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-thousandeyes_3.4.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_freebsd_arm64.zip",
+          "shasum": "3430a70b5128a27d49cc63386199a0b9bbeca143b4b980710fab7703e846cc23"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-thousandeyes_3.4.0_linux_amd64.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_linux_amd64.zip",
+          "shasum": "2006b03bd00d92a9e7c814701182442eaef8782589adb3c97510187ffbab72e3"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-thousandeyes_3.4.0_linux_arm.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_linux_arm.zip",
+          "shasum": "14a2e5aa58af5f1db40da96305642e8053bf478ff7a0eb3f3c7281b0e5d20668"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-thousandeyes_3.4.0_linux_arm64.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_linux_arm64.zip",
+          "shasum": "9cb60f5d8b69d1f0e08a77886d4cd41be07bea1c1237978bdbcee1069972a0fc"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-thousandeyes_3.4.0_windows_amd64.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_windows_amd64.zip",
+          "shasum": "db09bd77e5736a82851976007b194cc4759b36e66be08fd4a2cf77f3a2c93754"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-thousandeyes_3.4.0_windows_arm64.zip",
+          "download_url": "https://github.com/thousandeyes/terraform-provider-thousandeyes/releases/download/v3.4.0/terraform-provider-thousandeyes_3.4.0_windows_arm64.zip",
+          "shasum": "1cca9b63038acfa3d87a7e513293a5ac7d3c5f87efbbfadbc80fd4a088a1405d"
+        }
+      ]
+    },
+    {
       "version": "3.3.2",
       "protocols": [
         "5.0"
