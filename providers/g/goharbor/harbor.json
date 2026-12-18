@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.13.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-harbor_3.13.0_darwin_amd64.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_darwin_amd64.zip",
+          "shasum": "03facd93df3a2b0ea74cc31ca4647a094ea793c937ee26c885ee7f13c6ce5d70"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-harbor_3.13.0_darwin_arm64.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_darwin_arm64.zip",
+          "shasum": "0bdb3e45da5f50eadcf25866ca651b0965689b44a7b89e455ae6112a90fa5b8c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-harbor_3.13.0_freebsd_386.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_freebsd_386.zip",
+          "shasum": "caaac660b6eb7069d826f9650af94aa153760040fbe8a439d2762697cbebc0f4"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-harbor_3.13.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_freebsd_amd64.zip",
+          "shasum": "8005e7707cb5a362ca19667e2110c257278271d9836150812466155521cb40f4"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-harbor_3.13.0_freebsd_arm.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_freebsd_arm.zip",
+          "shasum": "ebcc236a0e02670c710c2e5563f32440b2edb28141682f877b865788c06a40d0"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-harbor_3.13.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_freebsd_arm64.zip",
+          "shasum": "6930d842d38c9962dfd800cde5e13fc4d797d65d314fffb548c0757019de0bce"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-harbor_3.13.0_linux_386.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_linux_386.zip",
+          "shasum": "7afcfc283094d67d4dca3752df93189cb7d7e3011e954e0beb6b310c9baca358"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-harbor_3.13.0_linux_amd64.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_linux_amd64.zip",
+          "shasum": "68dd2aa7a3ebb722a18143ef2f68524062c911ba761826879a74275b467a2008"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-harbor_3.13.0_linux_arm.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_linux_arm.zip",
+          "shasum": "ae57613ddf2d0a546a67989cc9f8da38535dd899fac7f54df9b48e8bb26a577d"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-harbor_3.13.0_linux_arm64.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_linux_arm64.zip",
+          "shasum": "23c2c2dd9f17aa710c633836c80059a818e47d5423bfc0fec8a83cd9089aeadc"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-harbor_3.13.0_windows_386.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_windows_386.zip",
+          "shasum": "382a2019a8bec0c5ac6220e0dc6f2a627300cb922063e71f299930252741abbb"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-harbor_3.13.0_windows_amd64.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_windows_amd64.zip",
+          "shasum": "e07123f6f89e50842bffe6fa8fcc5f5eeab92ee2b02c7b463ed59213ed5b410e"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-harbor_3.13.0_windows_arm64.zip",
+          "download_url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_windows_arm64.zip",
+          "shasum": "3f892cc059350f843eee3100cac7d4291310fecc7936371d57df02633432c489"
+        }
+      ]
+    },
+    {
       "version": "3.12.5",
       "protocols": [
         "5.0"
