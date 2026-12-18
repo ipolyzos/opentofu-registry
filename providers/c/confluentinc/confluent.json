@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "2.97.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluent_2.97.0_darwin_amd64.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_darwin_amd64.zip",
+          "shasum": "85d764c6fce38155fa287a27ccc340700e8abd412b45818582b2abfd5ff5b78d"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluent_2.97.0_darwin_arm64.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_darwin_arm64.zip",
+          "shasum": "f036f4861048d98daa43592df8819d8c5c00e369d84dc7704de4cbb128c7bb24"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-confluent_2.97.0_freebsd_386.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_freebsd_386.zip",
+          "shasum": "979bc17d7deadeb92edca78b69c42921999b16fd75d79551ffc1ba76546bcb62"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluent_2.97.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_freebsd_amd64.zip",
+          "shasum": "b8608714fff7a2a6bccb562fe92cd4c9bec299d41f6acf89829638c3a751ea76"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-confluent_2.97.0_freebsd_arm.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_freebsd_arm.zip",
+          "shasum": "1b3a82aac4f5001f106cfbfe67d1f2132188602039bdd029a5209eae3d506440"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluent_2.97.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_freebsd_arm64.zip",
+          "shasum": "a5080e1378f7bdca30a4c27d318f0c86e8b78140388a03087e81eba480a6a366"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-confluent_2.97.0_linux_386.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_linux_386.zip",
+          "shasum": "3b014955469d9d95f31484d044e1672cdb11dcf0164481523b2ba0535aba894e"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluent_2.97.0_linux_amd64.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_linux_amd64.zip",
+          "shasum": "8b362d0157f5574880f9f1a65afa7082ca67c3853a0c4187845b65870ce7a9f7"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-confluent_2.97.0_linux_arm.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_linux_arm.zip",
+          "shasum": "55aaf1308a4807c05ceae6a80be880cf85fdb17a5afaa3339b442f8aa3ffa616"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluent_2.97.0_linux_arm64.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_linux_arm64.zip",
+          "shasum": "41ab90405d64fa6e737671890f5ece63d6dc506486afef620cabb9b62c44df64"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-confluent_2.97.0_windows_386.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_windows_386.zip",
+          "shasum": "7c9d9b1a627d18dd77c144348fd494bd16b4535fa088e8b12ed4dcf2228e28aa"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluent_2.97.0_windows_amd64.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_windows_amd64.zip",
+          "shasum": "7752db2ac0c88e05195862a8cb58e937428182e5137428220895342d01cc570e"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluent_2.97.0_windows_arm64.zip",
+          "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_windows_arm64.zip",
+          "shasum": "c2dc4f3e2653b3cb2736ed93de2d735f72bb8dc7262845bbe980632172eaf40f"
+        }
+      ]
+    },
+    {
       "version": "2.96.0",
       "protocols": [
         "5.0"
