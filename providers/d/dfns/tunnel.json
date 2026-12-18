@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.10.5",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-tunnel_1.10.5_darwin_amd64.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_darwin_amd64.zip",
+          "shasum": "7d1cc2173eaad4b685a54d52eef6a5b7bf46fc0a9308e0cecc8096120106216b"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-tunnel_1.10.5_darwin_arm64.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_darwin_arm64.zip",
+          "shasum": "09d71faa70e5899e819453928f059a6e6ccca344c023df71c984877f086fc2bc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-tunnel_1.10.5_freebsd_386.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_freebsd_386.zip",
+          "shasum": "6d9ddad4fe39b19f7935990efc66322066afd480c4533a82a984bb287ded01a1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-tunnel_1.10.5_freebsd_amd64.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_freebsd_amd64.zip",
+          "shasum": "907d1537e669ea93862fa3ad96bacca260dfce40633583f2f0408d70351b6019"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-tunnel_1.10.5_freebsd_arm.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_freebsd_arm.zip",
+          "shasum": "ecb89fd8dec2b04483977dd33ba42ea0b9d01b4cd6c0b07088d7b318553e3931"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-tunnel_1.10.5_freebsd_arm64.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_freebsd_arm64.zip",
+          "shasum": "c4e0e8ccf9d99ac05dfee775bee5b8996de3488ea575af4004a4ff633b7eeee8"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-tunnel_1.10.5_linux_386.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_linux_386.zip",
+          "shasum": "cf4d70e06b131e1b47360ae958c7fd2bbffa7dab25524bd2f821f32ff6e2fff8"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-tunnel_1.10.5_linux_amd64.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_linux_amd64.zip",
+          "shasum": "15ee4b5825b0a63a9fe052b1ae4745b086f93814cb0f1e563bbcc68340fc15a1"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-tunnel_1.10.5_linux_arm.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_linux_arm.zip",
+          "shasum": "abe2aac61772524ceb2b3a0540079bc564777c8bc1601e2667a7391a48905de3"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-tunnel_1.10.5_linux_arm64.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_linux_arm64.zip",
+          "shasum": "46c019d2fb7d7d2f4c409b030006ba83a12adaf9d366fb023503882403c78290"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-tunnel_1.10.5_windows_386.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_windows_386.zip",
+          "shasum": "aefffab5d65a0a8b1943473b7bb9f347ba969ede885dc1ca86789aba8246ded3"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-tunnel_1.10.5_windows_amd64.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_windows_amd64.zip",
+          "shasum": "d11738936b31dffc5245a72acf3cafaf66f0c004ada4a2ec3e7ce3182c3c39ed"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-tunnel_1.10.5_windows_arm64.zip",
+          "download_url": "https://github.com/dfns/terraform-provider-tunnel/releases/download/v1.10.5/terraform-provider-tunnel_1.10.5_windows_arm64.zip",
+          "shasum": "b5843693229f91f630b4ae84a19540af4b6e322166eb9d411f3264f95d033e62"
+        }
+      ]
+    },
+    {
       "version": "1.10.4",
       "protocols": [
         "6.0"
