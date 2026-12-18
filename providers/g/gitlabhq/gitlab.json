@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "19.7.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-gitlab_19.7.0_darwin_amd64.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_darwin_amd64.zip",
+          "shasum": "df1cd29a333a952a1d8c2578cc5b3a2d34fb9beb9ba954247289e512827b385d"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-gitlab_19.7.0_darwin_arm64.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_darwin_arm64.zip",
+          "shasum": "506546a0d6ebdf56978bcc1c6adfb94ead5b8b15f3804d38a24f0f2dbe6f1fe9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-gitlab_19.7.0_freebsd_386.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_freebsd_386.zip",
+          "shasum": "ec308e06fc21a8d4dbde329f98e7c3ae079d49a91a18551d13f34a64aa3736dc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-gitlab_19.7.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_freebsd_amd64.zip",
+          "shasum": "e4eccc895d09164e16e2141dbac3801383e836311e3867c48ae267e532107cb3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-gitlab_19.7.0_freebsd_arm.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_freebsd_arm.zip",
+          "shasum": "6234bc2bfbade91eecccbd14f6c0b87f25ce387236e01768675e7bcd698a6e16"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-gitlab_19.7.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_freebsd_arm64.zip",
+          "shasum": "a51342b2595e6cbff42e658002ad1f87872098239d7e23abc99c8a229b17263e"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-gitlab_19.7.0_linux_386.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_linux_386.zip",
+          "shasum": "f5f5aa5d37b6a1620463c165f4bf059f073ff5f7319bc06aee849f44c5012fca"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-gitlab_19.7.0_linux_amd64.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_linux_amd64.zip",
+          "shasum": "c9f74039071304ca9b9190380f0d57d11e52ac97be1f48eee43660d7a3b6099f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-gitlab_19.7.0_linux_arm.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_linux_arm.zip",
+          "shasum": "e172c33ecfe4d87d550e9ca3597749ff32198ba801f4703cdabce3ede4c31550"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-gitlab_19.7.0_linux_arm64.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_linux_arm64.zip",
+          "shasum": "74663f645b51b95921563b21505f03ea6175adcc4e91683725fd7af81eca741c"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-gitlab_19.7.0_windows_386.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_windows_386.zip",
+          "shasum": "e231336e6ed2e13c45096c218a9fbbfc44133ea54d5c2436de533abaa6ddda04"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-gitlab_19.7.0_windows_amd64.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_windows_amd64.zip",
+          "shasum": "6691d021b473fe4d78b09ba7cc0ad13de8c2cc1e60724296859f0c8af19cc4ba"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-gitlab_19.7.0_windows_arm64.zip",
+          "download_url": "https://github.com/gitlabhq/terraform-provider-gitlab/releases/download/v19.7.0/terraform-provider-gitlab_19.7.0_windows_arm64.zip",
+          "shasum": "b1c25fdc479bd5e9d832b648943eda9f938a1c5a5887883dda552dc7919d27b0"
+        }
+      ]
+    },
+    {
       "version": "19.6.0",
       "protocols": [
         "6.0"
