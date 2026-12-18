@@ -1,6 +1,30 @@
 {
   "versions": [
     {
+      "version": "2.5.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/hitachi-vantara/terraform-provider-hitachi/releases/download/v2.5.0/terraform-provider-hitachi_2.5.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/hitachi-vantara/terraform-provider-hitachi/releases/download/v2.5.0/terraform-provider-hitachi_2.5.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-hitachi_2.5.0_linux_amd64.zip",
+          "download_url": "https://github.com/hitachi-vantara/terraform-provider-hitachi/releases/download/v2.5.0/terraform-provider-hitachi_2.5.0_linux_amd64.zip",
+          "shasum": "f1c39197fddc1b8f71259fb997cd67c63f96c542cffe711b21aeeb07ebfcd6d2"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-hitachi_2.5.0_linux_arm64.zip",
+          "download_url": "https://github.com/hitachi-vantara/terraform-provider-hitachi/releases/download/v2.5.0/terraform-provider-hitachi_2.5.0_linux_arm64.zip",
+          "shasum": "34cca8ceb4d492346bba4cd54563d795e44212bb0b19d3a6e6d190a66e511fe0"
+        }
+      ]
+    },
+    {
       "version": "2.4.0",
       "protocols": [
         "5.0"
