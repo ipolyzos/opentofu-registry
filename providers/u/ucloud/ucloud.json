@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.53.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-ucloud_1.53.0_darwin_amd64.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_darwin_amd64.zip",
+          "shasum": "7425d7624182e8d1d0e5c050f71cdd8c28862080a155f39fd2ceb14f7d53399b"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-ucloud_1.53.0_darwin_arm64.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_darwin_arm64.zip",
+          "shasum": "073824715e1abc74aba1edfe1d3cc2b68c84bbe2301b031c0e576d74f5ac572f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-ucloud_1.53.0_freebsd_386.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_freebsd_386.zip",
+          "shasum": "cec23841017151a756c2f02eff6c90b44ad64426caf8cdc785e31976fc988bd3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-ucloud_1.53.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_freebsd_amd64.zip",
+          "shasum": "77c13b05542ecffbef559c0fbdb0f5f48b1b3f65264351ca5687fb7ffea90a05"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-ucloud_1.53.0_freebsd_arm.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_freebsd_arm.zip",
+          "shasum": "d25194cf5cc8a450a6880bed1031bc00eb98cd247b57a1a18f5291b281226ffe"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-ucloud_1.53.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_freebsd_arm64.zip",
+          "shasum": "d876eb8e91167096350f42703f69006b9771e352a408ce18cd358c12bbec61c7"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-ucloud_1.53.0_linux_386.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_linux_386.zip",
+          "shasum": "8a4e2bede5a219ccbd367bd5bf269fd4c503c74448bbb0e300856c7dbacda906"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-ucloud_1.53.0_linux_amd64.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_linux_amd64.zip",
+          "shasum": "69719c40f219314ac036af0bc26d745cf775b2705a24d5bf988e3021819e5bc4"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-ucloud_1.53.0_linux_arm.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_linux_arm.zip",
+          "shasum": "b7196263634e8d9cefb741f3975a3d9b5f537770c15772bf27286bbdd59bf3e5"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-ucloud_1.53.0_linux_arm64.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_linux_arm64.zip",
+          "shasum": "48b447d19dd873058a9c7555eac0d6686642752496979ed75e93a619afd4367a"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-ucloud_1.53.0_windows_386.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_windows_386.zip",
+          "shasum": "b5e7011d8716dd327e9d4995967a865fcff2c5435154ed23b70b8dbd82439062"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-ucloud_1.53.0_windows_amd64.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_windows_amd64.zip",
+          "shasum": "0885a98389cb838a1e1b2cc19cfe2bc3d9590649e04710a8733b7beea205d154"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-ucloud_1.53.0_windows_arm64.zip",
+          "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.53.0/terraform-provider-ucloud_1.53.0_windows_arm64.zip",
+          "shasum": "1e98905ff37541b929487a9f6386cec814d99f185c10d916e1cab129b6e64a6b"
+        }
+      ]
+    },
+    {
       "version": "1.52.0",
       "protocols": [
         "6.0"
