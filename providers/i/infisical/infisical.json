@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.20.34",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-infisical_0.20.34_darwin_amd64.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_darwin_amd64.zip",
+          "shasum": "fa02d1cdafc3dafd893bb0b3a43b29ec986331e66c1ac6fbb812844a8fce2dd9"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-infisical_0.20.34_darwin_arm64.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_darwin_arm64.zip",
+          "shasum": "ca63107f04b175a48e601a415a25ea49ffa1dc1a0a7c8d05684433cbdacd8ba8"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-infisical_0.20.34_freebsd_386.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_freebsd_386.zip",
+          "shasum": "ef066fc1d19fcb12ca7736182fd553a288aaab5d5c4834e067814a4e132ccd27"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-infisical_0.20.34_freebsd_amd64.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_freebsd_amd64.zip",
+          "shasum": "41d19f28ad46ba3c3de6f01d433704ac479d6020d7ad779cbf3632162152dddb"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-infisical_0.20.34_freebsd_arm.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_freebsd_arm.zip",
+          "shasum": "f9d407bba3433b75003d89288ecda9430fa199753cca40a527314eb49c978fb8"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-infisical_0.20.34_freebsd_arm64.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_freebsd_arm64.zip",
+          "shasum": "6b44839ae7989e43bbefeffe0955c92f1d9ebf8872a0bb4ce92c794e2aab799b"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-infisical_0.20.34_linux_386.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_linux_386.zip",
+          "shasum": "f155210fe37c538f7f80eb4ccd5521f795814cdbe1ceff35c88d7bce2e39a05e"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-infisical_0.20.34_linux_amd64.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_linux_amd64.zip",
+          "shasum": "1801b7d0cecf7b1fc416d452a26d33927e94fff09d83553a308f09fbf61a617a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-infisical_0.20.34_linux_arm.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_linux_arm.zip",
+          "shasum": "a509e166e41bb501dcbc3b269d5d49512f467be29e8eeb8a0db6640f6bf4043c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-infisical_0.20.34_linux_arm64.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_linux_arm64.zip",
+          "shasum": "d67928fc9f657721caeace302106f57438aba1a4b1340d712088ad57b957b47a"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-infisical_0.20.34_windows_386.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_windows_386.zip",
+          "shasum": "706e965727cb824fd3923622027af01a766f3b0e3f4628106bd7a5d260573ecc"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-infisical_0.20.34_windows_amd64.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_windows_amd64.zip",
+          "shasum": "d72b9df98ec5550d8a1308337f80d970fcbcbf2467e38d7a2f00ac61630b0231"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-infisical_0.20.34_windows_arm64.zip",
+          "download_url": "https://github.com/infisical/terraform-provider-infisical/releases/download/v0.20.34/terraform-provider-infisical_0.20.34_windows_arm64.zip",
+          "shasum": "7986cf02ae392fc4b55f1cf5fef6bf6da7fcc220dfe963ca9182e07d3dbc8525"
+        }
+      ]
+    },
+    {
       "version": "0.20.33",
       "protocols": [
         "6.0"
