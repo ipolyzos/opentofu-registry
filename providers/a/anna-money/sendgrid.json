@@ -1,6 +1,100 @@
 {
   "versions": [
     {
+      "version": "2.2.9",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-sendgrid_2.2.9_darwin_amd64.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_darwin_amd64.zip",
+          "shasum": "066f987dc33f4387cd0d1acb4e76aff9db0f14e2c07586a5a40331ed22b0bd56"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-sendgrid_2.2.9_darwin_arm64.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_darwin_arm64.zip",
+          "shasum": "c0b5bebda5dd2aef3cf5d8b362585dc2a066a3840a4587532ffffc3d9767f33a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-sendgrid_2.2.9_freebsd_386.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_freebsd_386.zip",
+          "shasum": "57a499dc7e062caab2ba59ea1c68ae102b7fb9d1816841385c4b990c280f9f27"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-sendgrid_2.2.9_freebsd_amd64.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_freebsd_amd64.zip",
+          "shasum": "1cc64158b09d601ba9163d7b89578eab917bcbc570a692c5033a88d0c34efd7c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-sendgrid_2.2.9_freebsd_arm.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_freebsd_arm.zip",
+          "shasum": "3c31ace21e1e35c6bdf3aa49aa6e20d75181893da18950c70f071b13c8ad1a7f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-sendgrid_2.2.9_freebsd_arm64.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_freebsd_arm64.zip",
+          "shasum": "f99f400c3c02662788c5107d012c26242e7d0bcc18dca57b0dc4a63aec66eb20"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-sendgrid_2.2.9_linux_386.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_linux_386.zip",
+          "shasum": "61d5e6c30581566c71cde35c319cc8b4591319e5ece206a315155952d0ab07d9"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-sendgrid_2.2.9_linux_amd64.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_linux_amd64.zip",
+          "shasum": "a6d7a0c078368f2bbd22e1331db308fd7c5f3e1f8f5a43b5e74bfcac834d3dd0"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-sendgrid_2.2.9_linux_arm.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_linux_arm.zip",
+          "shasum": "7b6da511cc2b14bd825379edb30e6ee165521d8ff818257f76d48d262754e6d8"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-sendgrid_2.2.9_linux_arm64.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_linux_arm64.zip",
+          "shasum": "5d85027da2651cd71a689a3aca1b55fa4976f4fd6d76f8e6c3cbefbc33d04277"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-sendgrid_2.2.9_windows_386.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_windows_386.zip",
+          "shasum": "ec761c8aea4d107002f66fae1876f20af4cfa0051b27fefe5e35a2dac1fc6c85"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-sendgrid_2.2.9_windows_amd64.zip",
+          "download_url": "https://github.com/anna-money/terraform-provider-sendgrid/releases/download/v2.2.9/terraform-provider-sendgrid_2.2.9_windows_amd64.zip",
+          "shasum": "8660af16e1aeaff6ef523735711fda09b6d61c75d102142d3180f48fe5d4dc0c"
+        }
+      ]
+    },
+    {
       "version": "2.2.8",
       "protocols": [
         "5.0"
