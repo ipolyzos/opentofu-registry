@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.12.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-ioriver_1.12.0_darwin_amd64.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_darwin_amd64.zip",
+          "shasum": "7641451ca8db97de62d791233d78af0447afbcc83423e28711a684fef023fe90"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-ioriver_1.12.0_darwin_arm64.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_darwin_arm64.zip",
+          "shasum": "12d405251dc685e3da18e53cf2fec2e026447e895e76a315ab2046ee39474ff4"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-ioriver_1.12.0_freebsd_386.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_freebsd_386.zip",
+          "shasum": "dcd7b86f4db3c3550e79b6a02cd53028960815fc55c174b6c2abfc09877a814d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-ioriver_1.12.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_freebsd_amd64.zip",
+          "shasum": "f15dbfaddd71ce3455b428c7e2af7e478e65a73b715311de7e29703f80e19d74"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-ioriver_1.12.0_freebsd_arm.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_freebsd_arm.zip",
+          "shasum": "a82fd80d36671b00467332c5f02557a1a059f4e33b9cdd3396da1ec67b8aede1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-ioriver_1.12.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_freebsd_arm64.zip",
+          "shasum": "9a921e0406f3a7d4ecdf460d71c62cdf50b9f5cbecb3f3d64c4e53ac2a415ff2"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-ioriver_1.12.0_linux_386.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_linux_386.zip",
+          "shasum": "23d4bde737866041f5c2b0d4730eedf483252e8ae1f588bda1ad37673ba61eb8"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-ioriver_1.12.0_linux_amd64.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_linux_amd64.zip",
+          "shasum": "8e9eb0c7829d9c465988e1961a9ea63e55e1327e758ba03814b19e2803c9f98c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-ioriver_1.12.0_linux_arm.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_linux_arm.zip",
+          "shasum": "ec75cf8871b577d46482481378da87f484ace3e684c99fb2ba30bb6e1222a108"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-ioriver_1.12.0_linux_arm64.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_linux_arm64.zip",
+          "shasum": "7bcc3b31dd2d0cca97f6dde7558465feb2a01000dd3859f957353164c6fad2e0"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-ioriver_1.12.0_windows_386.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_windows_386.zip",
+          "shasum": "6b92cf641cd749cc92dc33e9081bb407f65a414446a2fba70b9f41fbb23cec37"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-ioriver_1.12.0_windows_amd64.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_windows_amd64.zip",
+          "shasum": "19c7313c05afb3ed45b874c6f93501657f8641c8726c0e49f836f7b0d481bf14"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-ioriver_1.12.0_windows_arm64.zip",
+          "download_url": "https://github.com/ioriver/terraform-provider-ioriver/releases/download/v1.12.0/terraform-provider-ioriver_1.12.0_windows_arm64.zip",
+          "shasum": "29beba8a538dd3f1f1460425daae01fc7228350ffd31868c17fdbd77a1a76e5f"
+        }
+      ]
+    },
+    {
       "version": "1.11.0",
       "protocols": [
         "6.0"
