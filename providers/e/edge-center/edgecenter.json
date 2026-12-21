@@ -1,6 +1,93 @@
 {
   "versions": [
     {
+      "version": "0.18.8",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-edgecenter_0.18.8_darwin_amd64.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_darwin_amd64.zip",
+          "shasum": "b2d77cf619f6a12d36fef6da62281ed1579f4c60aeab9e95369dcd96be91324b"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-edgecenter_0.18.8_darwin_arm64.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_darwin_arm64.zip",
+          "shasum": "ff4bc1b36bcabd26acd77c41660b4b4ad19610fc84e71a6e53e45027a529c694"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-edgecenter_0.18.8_freebsd_386.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_freebsd_386.zip",
+          "shasum": "735d4f7cfa33a92510ecdacb16479e8d931ab811ffa75c515a297c7a85867c2e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-edgecenter_0.18.8_freebsd_amd64.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_freebsd_amd64.zip",
+          "shasum": "e1b31d379fbfbb7c0113707dfbdda27ca437b705d9a02e1fa7b18275e703def3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-edgecenter_0.18.8_freebsd_arm.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_freebsd_arm.zip",
+          "shasum": "1d0eaee8b2b610b822657e8a2a4f82df94fe2cda4e60a9d068495f5a1e52b3bd"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-edgecenter_0.18.8_linux_386.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_linux_386.zip",
+          "shasum": "a30ce010e3cbf6874edc652a7ff3e99e93150260374507b07421ee383db65a04"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-edgecenter_0.18.8_linux_amd64.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_linux_amd64.zip",
+          "shasum": "c477ff49d7f939ab07b5181f84c69d303aba51983722ef38424436efd157df87"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-edgecenter_0.18.8_linux_arm.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_linux_arm.zip",
+          "shasum": "961a2ec983b83f8ef3e584e64e9b22416f45766818d04adda678beca69171d42"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-edgecenter_0.18.8_linux_arm64.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_linux_arm64.zip",
+          "shasum": "13e15f39b5fb4e504783b63e70f05e9f78ce680c3443f6f59ddd3cc438f33c07"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-edgecenter_0.18.8_windows_386.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_windows_386.zip",
+          "shasum": "98387979861cff9a4b6fb381e39f229377acaba50cfed11017576380911c2586"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-edgecenter_0.18.8_windows_amd64.zip",
+          "download_url": "https://github.com/edge-center/terraform-provider-edgecenter/releases/download/v0.18.8/terraform-provider-edgecenter_0.18.8_windows_amd64.zip",
+          "shasum": "1ca1fface5c59e8e5dcfe22523565ebd114a1fa88fd6ff0a539f8730fcc1a82a"
+        }
+      ]
+    },
+    {
       "version": "0.18.7",
       "protocols": [
         "5.0"
