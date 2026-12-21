@@ -1,6 +1,100 @@
 {
   "versions": [
     {
+      "version": "5.33.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-rootly_5.33.0_darwin_amd64.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_darwin_amd64.zip",
+          "shasum": "6ecca638d247694c889d2ff588ca2b8787904d53bff29ea44a04ea5d47967c2e"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-rootly_5.33.0_darwin_arm64.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_darwin_arm64.zip",
+          "shasum": "c0f48088756baf5688fec00569e881cc3a4fed346c01b79428d710d5883d72f7"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-rootly_5.33.0_freebsd_386.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_freebsd_386.zip",
+          "shasum": "dc2a3ffb6fd2f973f75893f262ccd95b419accc7e855fc0866e03fd8b07357e0"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-rootly_5.33.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_freebsd_amd64.zip",
+          "shasum": "46f631501d63c29db7bc748876b909cef7e3e49f910007802df5ea5367cb2627"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-rootly_5.33.0_freebsd_arm.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_freebsd_arm.zip",
+          "shasum": "d16aabe49f4a70816d2c4340924e57e798c17591ee04740e2a2e7fb69ba9a8df"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-rootly_5.33.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_freebsd_arm64.zip",
+          "shasum": "9f677ffe5f28e58e4e03bf251f97ab0d5fc92473441092806c19e383f357eb84"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-rootly_5.33.0_linux_386.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_linux_386.zip",
+          "shasum": "20f867a1b4c955a74e4265d9f0d19b2a5d94e520db584d2542158a6a1a30a056"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-rootly_5.33.0_linux_amd64.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_linux_amd64.zip",
+          "shasum": "ddfbfc7bc2b0867e00b9b725bb20e75a7f3e14531c66f2dd511061658cbecdd6"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-rootly_5.33.0_linux_arm.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_linux_arm.zip",
+          "shasum": "a42ac1a73c402d6105ed3396ae2e30d50baa8c103f5c72ad302db1d1bd8010fb"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-rootly_5.33.0_linux_arm64.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_linux_arm64.zip",
+          "shasum": "9d71a5556716323b9edde2531509d7dc823c6c9a809b6e28a41921ada432077c"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-rootly_5.33.0_windows_386.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_windows_386.zip",
+          "shasum": "e31588cbe53aa5036cc1b10f6da81b2d2c50e4954fd33f818bfd877e22da5687"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-rootly_5.33.0_windows_amd64.zip",
+          "download_url": "https://github.com/rootlyhq/terraform-provider-rootly/releases/download/v5.33.0/terraform-provider-rootly_5.33.0_windows_amd64.zip",
+          "shasum": "3a1de92fc4455e49124b4456e7d6ef24f877508ad5fa8aeaaa5fcd548c4d9229"
+        }
+      ]
+    },
+    {
       "version": "5.32.0",
       "protocols": [
         "5.0"
