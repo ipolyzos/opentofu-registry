@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.89.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-myrasec_1.89.0_darwin_amd64.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_darwin_amd64.zip",
+          "shasum": "7807c8d2ad37b0c66797084d97c50821a9d2f7eb13f2f304f23e81084fbeec00"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-myrasec_1.89.0_darwin_arm64.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_darwin_arm64.zip",
+          "shasum": "e0361d1dac895f466bf08dd56994d2f54499cd10208d1f67b7e10d7d8d908863"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-myrasec_1.89.0_freebsd_386.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_freebsd_386.zip",
+          "shasum": "bd635a2ff7bc80e2598bda8b78074042fd60a249edc08f94cfd79bbd26187d64"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-myrasec_1.89.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_freebsd_amd64.zip",
+          "shasum": "492348d7c8229c061d09b00d0058f60799a6fc60fcc2745aac0d340b9de76610"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-myrasec_1.89.0_freebsd_arm.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_freebsd_arm.zip",
+          "shasum": "5663b9293817e566fe3a8130d12e0c345a64ae642a16b1a2d5ed2a4059c9c374"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-myrasec_1.89.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_freebsd_arm64.zip",
+          "shasum": "f99d54818a8bfd9a14662af91d2ce5636000ef2de0cf170dd5edfd70109d7690"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-myrasec_1.89.0_linux_386.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_linux_386.zip",
+          "shasum": "50e9b1f5a48ddf69504a67822625d9b9c7e0068b2a99be61359e9ed0e6abc111"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-myrasec_1.89.0_linux_amd64.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_linux_amd64.zip",
+          "shasum": "6382177eae576340e8ba6c1f35861022e1774257c0b9f2cb3fbe4709f868db31"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-myrasec_1.89.0_linux_arm.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_linux_arm.zip",
+          "shasum": "f1cfdec09f141555ff5171a5d31c20f2f14e02b94a5cab9403a580071ca9264b"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-myrasec_1.89.0_linux_arm64.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_linux_arm64.zip",
+          "shasum": "6fe086231c0b30f5ede23f25e740dcc89bec9fe15b2fa6a94d4efa235991858a"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-myrasec_1.89.0_windows_386.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_windows_386.zip",
+          "shasum": "e9724e30a4ac84ecfb2975b8741942765cb6533431e3b35df5c915a0e51f186f"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-myrasec_1.89.0_windows_amd64.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_windows_amd64.zip",
+          "shasum": "4bb37e84dc9ece3856046bfe3e58613d865c4fd80ed527734a7da9dff4ed10c5"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-myrasec_1.89.0_windows_arm64.zip",
+          "download_url": "https://github.com/myra-security-gmbh/terraform-provider-myrasec/releases/download/v1.89.0/terraform-provider-myrasec_1.89.0_windows_arm64.zip",
+          "shasum": "fa90cab34fb224416180c2ec1e99cae73125bd5d78bfecdd7fd6b73261916f6c"
+        }
+      ]
+    },
+    {
       "version": "1.88.0",
       "protocols": [
         "5.0"
