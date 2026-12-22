@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.2.22",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-commvault_1.2.22_darwin_amd64.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_darwin_amd64.zip",
+          "shasum": "fc948569852c8a86239469b674ab1d066584dc32a7c25b38a621902668265eae"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-commvault_1.2.22_darwin_arm64.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_darwin_arm64.zip",
+          "shasum": "ed1e09d8cf15f0c82bef029bf25ef169550e004266d426d7310782e0c7e70f32"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-commvault_1.2.22_freebsd_386.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_freebsd_386.zip",
+          "shasum": "88dd862656f5a5467e99562d424156f524c307828020184b06f03d0f423aacf1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-commvault_1.2.22_freebsd_amd64.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_freebsd_amd64.zip",
+          "shasum": "a6e96b2d53568728a5c297da9724306bd4fd8be4c9b95febbe659810d70b0893"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-commvault_1.2.22_freebsd_arm.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_freebsd_arm.zip",
+          "shasum": "2b60738bed806df04146050be782d0fb0ace1369a0be287177a5017594ddaa9f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-commvault_1.2.22_freebsd_arm64.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_freebsd_arm64.zip",
+          "shasum": "315fead9bc42e9dcef118abfd61508b0fd7855ca675107c39f26bd0f93bcbb21"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-commvault_1.2.22_linux_386.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_linux_386.zip",
+          "shasum": "cb9eb2613b433200543582199588f3cf8ae98c41d3134a8ae40759e20ddc9e5e"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-commvault_1.2.22_linux_amd64.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_linux_amd64.zip",
+          "shasum": "287117b7de93dcf82a6ff205756eb4cf37bb66106f534d818d27f572e7e0f02b"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-commvault_1.2.22_linux_arm.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_linux_arm.zip",
+          "shasum": "10394dea1bd276a09f6bf4b6278f0e26d9ebc669c27591bd146cf108319d0e6c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-commvault_1.2.22_linux_arm64.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_linux_arm64.zip",
+          "shasum": "5b1e40ac68fe4def43e47ed2f5122752778de28205793862c02e1e1f3c2013a6"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-commvault_1.2.22_windows_386.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_windows_386.zip",
+          "shasum": "5e6f7b199dd842fbfeec3bd761541458fc0cc1b3ead9cf9e710a2dc5a8aae1bb"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-commvault_1.2.22_windows_amd64.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_windows_amd64.zip",
+          "shasum": "8c037e6d52c5ca70f2044891f58cbbc564b62c282154c4992d75fa0c03e2913c"
+        },
+        {
+          "os": "windows",
+          "arch": "arm",
+          "filename": "terraform-provider-commvault_1.2.22_windows_arm.zip",
+          "download_url": "https://github.com/commvault/terraform-provider-commvault/releases/download/v1.2.22/terraform-provider-commvault_1.2.22_windows_arm.zip",
+          "shasum": "180e84ec63a7a1cb7276814283dc1efce1af5282afa3484e45da9f880389a23f"
+        }
+      ]
+    },
+    {
       "version": "1.2.21",
       "protocols": [
         "5.0"
