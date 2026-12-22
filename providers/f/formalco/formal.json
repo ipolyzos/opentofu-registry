@@ -109,6 +109,107 @@
       ]
     },
     {
+      "version": "4.52.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-formal_4.52.0_darwin_amd64.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_darwin_amd64.zip",
+          "shasum": "0a786c2362dc64343788bcbbfc6ff1fd5e931232aaa46c5e03170c50fbc2c1a2"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-formal_4.52.0_darwin_arm64.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_darwin_arm64.zip",
+          "shasum": "347345179f94c9d447caa213b7185f64a5aa10c24ef3a9e4b2c329440cdcef10"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-formal_4.52.0_freebsd_386.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_freebsd_386.zip",
+          "shasum": "bb36e914cb296c93bef81589b0198ea78e5d856a3b16924210b557624e32a995"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-formal_4.52.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_freebsd_amd64.zip",
+          "shasum": "e97c5b8bef8b49fc719cacde1a96aabab9be49cba08688cb63321dfb9a0d45a9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-formal_4.52.0_freebsd_arm.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_freebsd_arm.zip",
+          "shasum": "01cae8ed5a56195b09f6b57326171b5c5f89eeb27a7ab2bbdea8cd7331eb793d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-formal_4.52.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_freebsd_arm64.zip",
+          "shasum": "50c96d35ed7f1cd7a1637914f43406951bf0541bd97f44a85a509976d0023b11"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-formal_4.52.0_linux_386.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_linux_386.zip",
+          "shasum": "541c7a9ba4b32c47fc9a5e53ca5e3171d5e0485c98cf42336fcc4f3e0c2e4146"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-formal_4.52.0_linux_amd64.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_linux_amd64.zip",
+          "shasum": "62ae013916465b3219da8031e3f47c09af61b6726955273d9e8d61aa15136a3f"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-formal_4.52.0_linux_arm.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_linux_arm.zip",
+          "shasum": "7c6bba28233c88f9657164f0514b704a8e7b407a75a749ebd336422fd407e0b6"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-formal_4.52.0_linux_arm64.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_linux_arm64.zip",
+          "shasum": "a4b660eacbcd36892f5ffb3b03fd9f8ebf1ff8ddc56b30a3503a0a250bbdbfb8"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-formal_4.52.0_windows_386.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_windows_386.zip",
+          "shasum": "f4c5b5dfd4bce0a06332637ef3ba41796d3a4fa37fc218f15cd4ed4916be394f"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-formal_4.52.0_windows_amd64.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_windows_amd64.zip",
+          "shasum": "8ea84c49a54ad6b0206b52cf8c4c71d59dac5fb526e40a0be8dd6d06814a87ff"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-formal_4.52.0_windows_arm64.zip",
+          "download_url": "https://github.com/formalco/terraform-provider-formal/releases/download/v4.52.0/terraform-provider-formal_4.52.0_windows_arm64.zip",
+          "shasum": "7d975d2bd7eef5334997c0d8a5aaebc633a0ec6f45c7f6d23168730512bc41bf"
+        }
+      ]
+    },
+    {
       "version": "4.51.0",
       "protocols": [
         "5.0"
