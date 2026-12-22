@@ -1,6 +1,128 @@
 {
   "versions": [
     {
+      "version": "5.3.1",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-basistheory_5.3.1_darwin_amd64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_darwin_amd64.zip",
+          "shasum": "de95acf81649ae0398d6ee996fc37d5af6b95464e4ec68694846fd25b39057e1"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-basistheory_5.3.1_darwin_arm64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_darwin_arm64.zip",
+          "shasum": "c2a9b12834540a42258983419424f7a2d4b3824179e2febf945a4660d8e9655d"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-basistheory_5.3.1_freebsd_386.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_freebsd_386.zip",
+          "shasum": "771655d22f665a017a2a4394df347e482c1d1c56adc89b0071e02f837174702c"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-basistheory_5.3.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_freebsd_amd64.zip",
+          "shasum": "3acd942c4027076cbcb08bb1d2aac8a30ca5d963a8154ff6c06244fd85b25170"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-basistheory_5.3.1_freebsd_arm.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_freebsd_arm.zip",
+          "shasum": "ca685cec60acf5a388a0ca8e3aa60164d45fea9503e3ea24bc68947b2bf3c8ff"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-basistheory_5.3.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_freebsd_arm64.zip",
+          "shasum": "c23f29ea62be44b967e73c4245c493b4e1c5b49e7823632bfd5207af0ea5206d"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-basistheory_5.3.1_linux_386.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_linux_386.zip",
+          "shasum": "e6612c500e4c4271f88764d34b0bf34331274e4223d7c57ed9fa3e23719ccb52"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-basistheory_5.3.1_linux_amd64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_linux_amd64.zip",
+          "shasum": "b89a689aa4c894e453aa5ae0440c2f50d8f6a4fff6a379e0fb71e19b257d37ac"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-basistheory_5.3.1_linux_arm.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_linux_arm.zip",
+          "shasum": "33a06de8254064229ef6674abc586d28b8217c428eff79ff2abfd71fd5c14f35"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-basistheory_5.3.1_linux_arm64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_linux_arm64.zip",
+          "shasum": "504ae90ddc47373792b63364b6185ae09fcdb8b97dcfc96ee168d9fcd71f0f79"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-basistheory_5.3.1_windows_386.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_windows_386.zip",
+          "shasum": "6dd974d7b92251dd3ad5b3203fe74c54d7a3cc6037521f1e51de5945506eb343"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-basistheory_5.3.1_windows_amd64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_windows_amd64.zip",
+          "shasum": "704e1ee87968d7285c46bc3276de99ff4f2d688ebb0ab7a96caade039b7e40d9"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-basistheory_5.3.1_windows_arm64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_windows_arm64.zip",
+          "shasum": "7033cfff620c107dc73903072320436f8c21d49e8da342581eb790cd33627335"
+        },
+        {
+          "os": "openbsd",
+          "arch": "386",
+          "filename": "terraform-provider-basistheory_5.3.1_openbsd_386.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_openbsd_386.zip",
+          "shasum": "6ef6c7e4af434a918a878f3c75e2ef78f5e7f6147a42be7cad613fab39092d8a"
+        },
+        {
+          "os": "openbsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-basistheory_5.3.1_openbsd_amd64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_openbsd_amd64.zip",
+          "shasum": "af336b381b69a354ec324974143657e53ebe2b5ee447b7d98c3e35287ccbc20e"
+        },
+        {
+          "os": "solaris",
+          "arch": "amd64",
+          "filename": "terraform-provider-basistheory_5.3.1_solaris_amd64.zip",
+          "download_url": "https://github.com/basis-theory/terraform-provider-basistheory/releases/download/v5.3.1/terraform-provider-basistheory_5.3.1_solaris_amd64.zip",
+          "shasum": "edcb2840393b1c2f012be15674a5afa65019aa9046259a8987f6e7151c693d5b"
+        }
+      ]
+    },
+    {
       "version": "5.3.0",
       "protocols": [
         "5.0"
