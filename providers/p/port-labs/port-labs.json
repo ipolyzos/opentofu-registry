@@ -102,6 +102,107 @@
       ]
     },
     {
+      "version": "2.44.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-port-labs_2.44.0_darwin_amd64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_darwin_amd64.zip",
+          "shasum": "6b7fa23c0e5f4dd093b8a2379033549dcbeee098ff3fa040bc9f0e803376573e"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-port-labs_2.44.0_darwin_arm64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_darwin_arm64.zip",
+          "shasum": "e14fa9980f305599cd0c915fb0cad56838c7e41f571978960196880ae1ffecec"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-port-labs_2.44.0_freebsd_386.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_freebsd_386.zip",
+          "shasum": "bf34f83e58590ea607b25eb896564bbde22150a052b39f77daeb7f31282cffdc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-port-labs_2.44.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_freebsd_amd64.zip",
+          "shasum": "419df762060d7e946467393b64446a6310ba15327dee6278a149ca8b4a8de7ab"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-port-labs_2.44.0_freebsd_arm.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_freebsd_arm.zip",
+          "shasum": "bc7e464b675247ec5a1b807e22b8f2559efb2dedc6b5b0f37963c3ff13bfa0e0"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-port-labs_2.44.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_freebsd_arm64.zip",
+          "shasum": "8f1bf547195ade4995dbbff763439846f3086cc0fbb43a4eaa38a04827d4bed7"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-port-labs_2.44.0_linux_386.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_linux_386.zip",
+          "shasum": "32246184098b5bcf78405da1212908259c026131d210a5329fa2bb49559c98dc"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-port-labs_2.44.0_linux_amd64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_linux_amd64.zip",
+          "shasum": "35a0e7a37d415ab0db6bd9b4afd4b971da6762fef32cd18a9a388fb6822844ec"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-port-labs_2.44.0_linux_arm.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_linux_arm.zip",
+          "shasum": "74eeb7f4e5979ecfe0d9796dc7b544ad59dcf2d42596db2a8cb854960d3d1d23"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-port-labs_2.44.0_linux_arm64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_linux_arm64.zip",
+          "shasum": "11d1993b50f302199092a1cc760b66fbaf780479ce7b5f11e62ad4b0118bd822"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-port-labs_2.44.0_windows_386.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_windows_386.zip",
+          "shasum": "4a5ea6c866781c93a2558dcea54e0f76dd6ceb2ca5e29b7ab3a4c4bae5a2b124"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-port-labs_2.44.0_windows_amd64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_windows_amd64.zip",
+          "shasum": "2ab881e979e35dad2eb8bde30591334057117f1ab14fbfa57e315628b6ffbc87"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-port-labs_2.44.0_windows_arm64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v2.44.0/terraform-provider-port-labs_2.44.0_windows_arm64.zip",
+          "shasum": "9522a09453c06f9c117642e3e03ea8f7991a0a919b7243a47cf6b7c84cd6243e"
+        }
+      ]
+    },
+    {
       "version": "2.43.0",
       "protocols": [
         "5.0"
