@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "0.29.2",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-st-alicloud_0.29.2_darwin_amd64.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_darwin_amd64.zip",
+          "shasum": "2f4790499426722bd5710d88442981d76346defb887717894b8b11486376fec0"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-st-alicloud_0.29.2_darwin_arm64.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_darwin_arm64.zip",
+          "shasum": "9d85bcbe5d83ba7cba18821a986df840e79e7d1e46c61880b14a823687fdc34a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-st-alicloud_0.29.2_freebsd_386.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_freebsd_386.zip",
+          "shasum": "d9c934c26b1d883f26a096a12504b995d4459fb864fbaccdde42d75953c7fec7"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-st-alicloud_0.29.2_freebsd_amd64.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_freebsd_amd64.zip",
+          "shasum": "f87ace6b5a04dcf3de0efe0c58de0b024982462d1b75e7f23f19781a49f405f9"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-st-alicloud_0.29.2_freebsd_arm.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_freebsd_arm.zip",
+          "shasum": "33837c05b01adb717aff2f24168232037a806ed832018ab9098e42429112aed2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-st-alicloud_0.29.2_freebsd_arm64.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_freebsd_arm64.zip",
+          "shasum": "4ba420f79728220408525b18c8f820e34ac6537ad800395c3931e71e9520e031"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-st-alicloud_0.29.2_linux_386.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_linux_386.zip",
+          "shasum": "f0905dfdbcf33a440951a51e90074de5b636a9609e7c38eeb6fbc593c942b834"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-st-alicloud_0.29.2_linux_amd64.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_linux_amd64.zip",
+          "shasum": "b2823efec11615bd92928f30ceacc2503566bfb10a452c7941464f262bc26c68"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-st-alicloud_0.29.2_linux_arm.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_linux_arm.zip",
+          "shasum": "2e18c85497dd66b90df58667b1b329dfaee796b5ff8ccb7e3e5c4485ebaf5034"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-st-alicloud_0.29.2_linux_arm64.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_linux_arm64.zip",
+          "shasum": "526963efe8f0a45ff7c288b4e2bff156d9c14de27acf3ba6b2624d1a8c79f717"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-st-alicloud_0.29.2_windows_386.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_windows_386.zip",
+          "shasum": "238ec20ec855d28632c918eb21ec1bfaad33e15fe2edd841ba65b77112d61535"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-st-alicloud_0.29.2_windows_amd64.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_windows_amd64.zip",
+          "shasum": "5698729cca24d4f1567f47cf0b57ebf7426417b96f3caa54bf92a1e3399640ba"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-st-alicloud_0.29.2_windows_arm64.zip",
+          "download_url": "https://github.com/myklst/terraform-provider-st-alicloud/releases/download/v0.29.2/terraform-provider-st-alicloud_0.29.2_windows_arm64.zip",
+          "shasum": "264317392f848a87a4d53a612e5708ce8b54b7abea62db06db0c2ca64a956746"
+        }
+      ]
+    },
+    {
       "version": "0.29.1",
       "protocols": [
         "6.0"
