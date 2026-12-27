@@ -1,6 +1,58 @@
 {
   "versions": [
     {
+      "version": "2.4.2",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/mschuchard/terraform-provider-stdlib/releases/download/v2.4.2/terraform-provider-stdlib_2.4.2_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/mschuchard/terraform-provider-stdlib/releases/download/v2.4.2/terraform-provider-stdlib_2.4.2_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-stdlib_2.4.2_darwin_amd64.zip",
+          "download_url": "https://github.com/mschuchard/terraform-provider-stdlib/releases/download/v2.4.2/terraform-provider-stdlib_2.4.2_darwin_amd64.zip",
+          "shasum": "b4bf52adbf62dd6e8c8eb9749ee69c4c772da68efad6b412e98f491ce3c1f1c2"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-stdlib_2.4.2_darwin_arm64.zip",
+          "download_url": "https://github.com/mschuchard/terraform-provider-stdlib/releases/download/v2.4.2/terraform-provider-stdlib_2.4.2_darwin_arm64.zip",
+          "shasum": "3c7441a6e75c92fba5c023e09c42cd4450c39be6ba02288f8b054a23f1c4f4b0"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-stdlib_2.4.2_linux_amd64.zip",
+          "download_url": "https://github.com/mschuchard/terraform-provider-stdlib/releases/download/v2.4.2/terraform-provider-stdlib_2.4.2_linux_amd64.zip",
+          "shasum": "3a65948f4580bf247be69dfb3b0db3655a17f8c72a209516f85a141c5486c25b"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-stdlib_2.4.2_linux_arm64.zip",
+          "download_url": "https://github.com/mschuchard/terraform-provider-stdlib/releases/download/v2.4.2/terraform-provider-stdlib_2.4.2_linux_arm64.zip",
+          "shasum": "ec90098325d4bde0fce20c7f700820a05bc611097c0d573e07cc30398a3b4524"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-stdlib_2.4.2_windows_386.zip",
+          "download_url": "https://github.com/mschuchard/terraform-provider-stdlib/releases/download/v2.4.2/terraform-provider-stdlib_2.4.2_windows_386.zip",
+          "shasum": "4b4e71761aaafc088e31a9841d6ebeb197d82a105316147399cbca8fd00f4c82"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-stdlib_2.4.2_windows_amd64.zip",
+          "download_url": "https://github.com/mschuchard/terraform-provider-stdlib/releases/download/v2.4.2/terraform-provider-stdlib_2.4.2_windows_amd64.zip",
+          "shasum": "eeba124f2403756511fabd6da5b3864167d2f604b6e57ca0d35ebbdd95fadbcc"
+        }
+      ]
+    },
+    {
       "version": "2.4.1",
       "protocols": [
         "6.0"
