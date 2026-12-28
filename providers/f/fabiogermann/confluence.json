@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.1.3",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluence_1.1.3_darwin_amd64.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_darwin_amd64.zip",
+          "shasum": "fb51d6654a9bc3a8c5ca998bf118232e3699be6c075428a3e237203d9adcd078"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluence_1.1.3_darwin_arm64.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_darwin_arm64.zip",
+          "shasum": "7235be6d6baa325b856a04e28cdb9459415158d2aa120c59466d6b455d1023b5"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-confluence_1.1.3_freebsd_386.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_freebsd_386.zip",
+          "shasum": "6a5b08965798d6e6f5994ccfef575849b1b965e7394fcc6dfef1b61fdc6b07bf"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluence_1.1.3_freebsd_amd64.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_freebsd_amd64.zip",
+          "shasum": "09a0cefb800bf300e6dbd1cfe36912d7ea4bd7d7d9a276f090c64ba1846a69f3"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-confluence_1.1.3_freebsd_arm.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_freebsd_arm.zip",
+          "shasum": "150bfee3cbb9f5a9342b34d855cdd064da6a90c118aeb0eb90f33f66fb437491"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluence_1.1.3_freebsd_arm64.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_freebsd_arm64.zip",
+          "shasum": "856aaefbdbb12a688bbb19ff053319c26785b4f4689a8adc9491c24ba32cd3e9"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-confluence_1.1.3_linux_386.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_linux_386.zip",
+          "shasum": "7afac80cbdda496acc4079d0d7645730fb6a6e07a40ecf8b6cb5450c1746fff3"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluence_1.1.3_linux_amd64.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_linux_amd64.zip",
+          "shasum": "f1a72ddabd554d85a5f7b57811db019ba6fbb20dc91eb0a97f3602f6ac28593c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-confluence_1.1.3_linux_arm.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_linux_arm.zip",
+          "shasum": "04a3841e078ad8e812c0365c598ff0a4193b0e7506a2324467ab24306823bd6d"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluence_1.1.3_linux_arm64.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_linux_arm64.zip",
+          "shasum": "fa1d15d3580d937ad8f0c0efea3b91a8716356f0d7a3b32df8c87123883f29fa"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-confluence_1.1.3_windows_386.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_windows_386.zip",
+          "shasum": "7b3e095ea6f64582b33410832a9d5b21d2cd797ed8b729fa82321a810573ce9d"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluence_1.1.3_windows_amd64.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_windows_amd64.zip",
+          "shasum": "31ccd12548c9d40340b3560a0cd7006b17841a37c9239100fa34972b094fcb06"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluence_1.1.3_windows_arm64.zip",
+          "download_url": "https://github.com/fabiogermann/terraform-provider-confluence/releases/download/v1.1.3/terraform-provider-confluence_1.1.3_windows_arm64.zip",
+          "shasum": "39cc104657327121e3a808a99604f8978aa0a6be30c1a1768b68eb3251df1916"
+        }
+      ]
+    },
+    {
       "version": "1.1.2",
       "protocols": [
         "6.0"
