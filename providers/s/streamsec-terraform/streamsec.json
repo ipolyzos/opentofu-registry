@@ -1,6 +1,114 @@
 {
   "versions": [
     {
+      "version": "1.17.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-streamsec_1.17.0_darwin_amd64.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_darwin_amd64.zip",
+          "shasum": "cd5a551ec814fb6a54f0ce98b2a0af905ef5cca899fe76a9d3cf8b8ab0871bf4"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-streamsec_1.17.0_darwin_arm64.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_darwin_arm64.zip",
+          "shasum": "89d37202e054ae8e01df3e64a0fee4c70fb0e71608c321948c6b604b17bfd499"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-streamsec_1.17.0_freebsd_386.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_freebsd_386.zip",
+          "shasum": "06ce8601ce3eb9e416a41af5ef0b3dd84b17af27a99f65da3378346143df7dff"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-streamsec_1.17.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_freebsd_amd64.zip",
+          "shasum": "4bdc482e66c36dfeaf413357aa60bc243744a8e360debb1938345c9afb0b1ebd"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-streamsec_1.17.0_freebsd_arm.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_freebsd_arm.zip",
+          "shasum": "325680b5a0e70c06b2b9c39f92f02f620b58332d1f9b4dcd1cb00e99348d4351"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-streamsec_1.17.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_freebsd_arm64.zip",
+          "shasum": "dbea3d306d62753d3bebcc863667b4bce33ccb03fa7036d169acf4684d9ddede"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-streamsec_1.17.0_linux_386.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_linux_386.zip",
+          "shasum": "f950672a03c69c1518bd8289e25460fd0117666205cfab2c35e8f10efd2aa61f"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-streamsec_1.17.0_linux_amd64.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_linux_amd64.zip",
+          "shasum": "5a2bd9f3ca14aae4e1be64254c817e8adaba568c883f5d89f6d7c10037aa76ee"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-streamsec_1.17.0_linux_arm.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_linux_arm.zip",
+          "shasum": "9d5520f6b412a4af66750d7fce75ed503266b6fe3b91d5687cd1dbae9d99c09d"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-streamsec_1.17.0_linux_arm64.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_linux_arm64.zip",
+          "shasum": "a781ed2578bce163c24ba3f3518025640eeee46e01e4e1379cffb5276fcc66a5"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-streamsec_1.17.0_windows_386.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_windows_386.zip",
+          "shasum": "cc9d71f02e4dcbb0a5da9632ba7cff683791dced471319c485815b5af00834a2"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-streamsec_1.17.0_windows_amd64.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_windows_amd64.zip",
+          "shasum": "3d144b77e9b10aa6705ef0b55f112d85c8d7cbf34cd341e7f93256b3f4079e2f"
+        },
+        {
+          "os": "windows",
+          "arch": "arm",
+          "filename": "terraform-provider-streamsec_1.17.0_windows_arm.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_windows_arm.zip",
+          "shasum": "5df1a8ab430fbc138be2705e44534fb9d2dfc4e7c4eb4ff99ef4a3598493d1d4"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-streamsec_1.17.0_windows_arm64.zip",
+          "download_url": "https://github.com/streamsec-terraform/terraform-provider-streamsec/releases/download/v1.17.0/terraform-provider-streamsec_1.17.0_windows_arm64.zip",
+          "shasum": "159860ffcb5d971d91faa7ac737031507b21d3972cb4ccf8b0d9b4321b37352f"
+        }
+      ]
+    },
+    {
       "version": "1.16.1",
       "protocols": [
         "6.0"
