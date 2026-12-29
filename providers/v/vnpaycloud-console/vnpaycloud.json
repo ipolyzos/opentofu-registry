@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "2.5.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_darwin_amd64.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_darwin_amd64.zip",
+          "shasum": "1002bda51885ed21ec771989503e1d18326d1c90a6255a934ea87088b947d1c1"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_darwin_arm64.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_darwin_arm64.zip",
+          "shasum": "91345ae89d3f5d93d4418c7fee5078a03f5c110ddce79665e900a911ae4d43fc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_freebsd_386.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_freebsd_386.zip",
+          "shasum": "5ff43a70529aa1e151de051c7d7bb1c80a5aef88c5a466e92a33adfa15d7a308"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_freebsd_amd64.zip",
+          "shasum": "a7eca14bd7f35ea48ed49fbf2d406d11e753cae57195f95659124aea62908eaa"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_freebsd_arm.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_freebsd_arm.zip",
+          "shasum": "86bae2b37270df16a8b1358b56be1157642422737a3e3d8bbb4f9e68599600d6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_freebsd_arm64.zip",
+          "shasum": "6549de2773b857ef254b712295d7dfd7f93beab4579b88a96f6b05fca868d7dc"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_linux_386.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_linux_386.zip",
+          "shasum": "828540eea15a90f9c8f50f96fbee99680520d66e40bb3050ffcebd4a269f06c9"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_linux_amd64.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_linux_amd64.zip",
+          "shasum": "4dad244b1ee0abaad74f95053388ab9a177473c8113db2f2d48a9a70b8327a2a"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_linux_arm.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_linux_arm.zip",
+          "shasum": "58551937879f8ffc0d48d6c37b1818b1e46ce59c5c9fd2d1e5cd1e4e81189746"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_linux_arm64.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_linux_arm64.zip",
+          "shasum": "78c46c5d0c6dea52b2a820d98fb9f86f48dcd59f634bbda044c4e44040bdeb56"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_windows_386.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_windows_386.zip",
+          "shasum": "4b6dd7e42839f0d2bd56317381b5344ffd2f550758bcd3ac59eada164e53ecd1"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_windows_amd64.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_windows_amd64.zip",
+          "shasum": "c181739b133a7ea8c8411e2cf8be0e1e70dda8e403f1e5ab558e68cba32cec94"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-vnpaycloud_2.5.0_windows_arm64.zip",
+          "download_url": "https://github.com/vnpaycloud-console/terraform-provider-vnpaycloud/releases/download/v2.5.0/terraform-provider-vnpaycloud_2.5.0_windows_arm64.zip",
+          "shasum": "ed40869e083573499802847d9751c769d87179a7e8dd1c0e3f12a5aa95f22cf4"
+        }
+      ]
+    },
+    {
       "version": "2.4.0",
       "protocols": [
         "5.0"
