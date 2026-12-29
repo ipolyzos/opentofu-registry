@@ -1,6 +1,93 @@
 {
   "versions": [
     {
+      "version": "2.7.0-patch.1",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_darwin_amd64.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_darwin_amd64.zip",
+          "shasum": "0324a8bc906b8050d3fcc84546ad2afd20e1876b995f29fc0010210e56fa3773"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_darwin_arm64.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_darwin_arm64.zip",
+          "shasum": "f700e512fe3a32873dc6d33389474374823e7c80c257235281b6324c12b9ed05"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_freebsd_386.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_freebsd_386.zip",
+          "shasum": "137edb6d29010950a92086269516edcc761792392cf145151fefc4aa5e41af2f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_freebsd_amd64.zip",
+          "shasum": "0c93160b4638c1aa5a9096605461f6249fe1941b32ea0449292f3def1fa7aed1"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_freebsd_arm.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_freebsd_arm.zip",
+          "shasum": "c07fa84b584dc52fb12179044eb8e4d1d105fcde2c5d96049fb6ad36cd2abff1"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_linux_386.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_linux_386.zip",
+          "shasum": "33ee42b53118e7d6e0faea42ce0a395c6eea8a078a4480f032955dfe69b469c5"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_linux_amd64.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_linux_amd64.zip",
+          "shasum": "8261ade11c3947771a1554192fa038b0f75aa36ca400dc4830c2f4132225dcfb"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_linux_arm.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_linux_arm.zip",
+          "shasum": "dfa49c1ed2e5718c881121780616a46974f9143c9a9271f8363728998185ee71"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_linux_arm64.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_linux_arm64.zip",
+          "shasum": "ac5cb1058b884bfcd9e778c260977790e2dcf2ed7977bc279b255ec6e684ee25"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_windows_386.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_windows_386.zip",
+          "shasum": "fbc7177b4ee3cfbc418e5cd9cff3d708c725dcf73d244638451d4a648766ced7"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-alicloud_2.7.0-patch.1_windows_amd64.zip",
+          "download_url": "https://github.com/taptap/terraform-provider-alicloud/releases/download/v2.7.0-patch.1/terraform-provider-alicloud_2.7.0-patch.1_windows_amd64.zip",
+          "shasum": "523fb079ca5d3e9666781161ac273754da8b998a8dc5de768a4ab42105cd2e60"
+        }
+      ]
+    },
+    {
       "version": "2.6.0-patch.1",
       "protocols": [
         "5.0"
