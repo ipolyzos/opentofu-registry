@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "2.10.0-rc.14",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_darwin_amd64.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_darwin_amd64.zip",
+          "shasum": "b652b6b1811a804ec1c9650dcc0adf9a0f2e7f49d644ac42178a6ea3f519894d"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_darwin_arm64.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_darwin_arm64.zip",
+          "shasum": "11af5944a7c996269e4593f0596928db349310582c9430acff51e49b430ea9d8"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_freebsd_386.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_freebsd_386.zip",
+          "shasum": "2c29a95e81e69c69bf3e20c31110b3af7139b4c85144b33ea38a48e97bab06cd"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_freebsd_amd64.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_freebsd_amd64.zip",
+          "shasum": "70f234051c43de8a16923d857acdbe250f98091014ab52ababdcb0dee18612e6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_freebsd_arm.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_freebsd_arm.zip",
+          "shasum": "526440098a9b699be61a9170b0a0d26f813089ba65cdd0f4dde870921ba4cda6"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_freebsd_arm64.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_freebsd_arm64.zip",
+          "shasum": "295227df6598008bd1bf735b4c894a2fabe509f24c13c1b1c387fa43db2dde6d"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_linux_386.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_linux_386.zip",
+          "shasum": "ca1252319bd0cae53bd376de32ffd4fef4030434c4b9eae6af36545aa5d34aa2"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_linux_amd64.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_linux_amd64.zip",
+          "shasum": "f38c6dc1a50300ab1a6cd0702f18bcd2b7ff4d2e419746ba20b17f13821359d2"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_linux_arm.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_linux_arm.zip",
+          "shasum": "266b3db52c6526b54f8341dafa88f93de7eb90f242f28f39f8dc8c63720d8ce3"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_linux_arm64.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_linux_arm64.zip",
+          "shasum": "354a10db9e319ccd50f78857df4139364e8a46fd327e40cea3ccd80056d16456"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_windows_386.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_windows_386.zip",
+          "shasum": "52c22c10624da9ffe5907e0723850c83d6098886d8e8781dc4d6b0b33864181f"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_windows_amd64.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_windows_amd64.zip",
+          "shasum": "01b99943172088714a5c4db869d48d179fb912f2894b4017d64272b21b53bf90"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-keyfactor_2.10.0-rc.14_windows_arm64.zip",
+          "download_url": "https://github.com/keyfactor-pub/terraform-provider-keyfactor/releases/download/v2.10.0-rc.14/terraform-provider-keyfactor_2.10.0-rc.14_windows_arm64.zip",
+          "shasum": "fc27b81d400e92ee0336d52e6d174e29f07ad1aedfc053c066f1c8ea2d84e08d"
+        }
+      ]
+    },
+    {
       "version": "2.10.0-rc.9",
       "protocols": [
         "6.0"
