@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.38.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-coralogix_3.38.0_darwin_amd64.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_darwin_amd64.zip",
+          "shasum": "aeb2561fdcef3ab1f41092673070b3a7d2ec2bff0e5672fc8e400c93cbb82949"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-coralogix_3.38.0_darwin_arm64.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_darwin_arm64.zip",
+          "shasum": "e21edeb36433cbd5b4ed39a8d9977efc6d135294ab160fac01a983605cc9cf5e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-coralogix_3.38.0_freebsd_386.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_freebsd_386.zip",
+          "shasum": "de7a6da04fa3af38169a7db99c4bde732da0fab16c48178fb903aed5b2ec2f61"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-coralogix_3.38.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_freebsd_amd64.zip",
+          "shasum": "4b74c439173e4405795b4052090059750c5efa9a8967d58daa7ab37172b448c4"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-coralogix_3.38.0_freebsd_arm.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_freebsd_arm.zip",
+          "shasum": "967108c4438ba9ea63e268790d86aac28faa8a3fe5335715d6d685eb5b541e7a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-coralogix_3.38.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_freebsd_arm64.zip",
+          "shasum": "e7362926fe8a28d0be14cdab0dbe55748b24814aaf6302f89f15a5396fc11fee"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-coralogix_3.38.0_linux_386.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_linux_386.zip",
+          "shasum": "525aba4991ea6de74327af3f06e1c10b6b86a4bf2933edb6051832320b895d05"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-coralogix_3.38.0_linux_amd64.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_linux_amd64.zip",
+          "shasum": "2a4bc0525237f000bb94a4aad31493357ce72a5b06180059a356bcb68b02efa6"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-coralogix_3.38.0_linux_arm.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_linux_arm.zip",
+          "shasum": "6b3ccabd21af63380e504e4697a03b3afcbbf913fd5093d286a511b1b5805920"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-coralogix_3.38.0_linux_arm64.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_linux_arm64.zip",
+          "shasum": "e7c08ba9e933c7af271de43af1f17f24f6bb4f2b9b6d014d11dfded2091be575"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-coralogix_3.38.0_windows_386.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_windows_386.zip",
+          "shasum": "7516f618eb5f34219499c83be82e154c8f9470d22902bfd07d9e81a29ae713e7"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-coralogix_3.38.0_windows_amd64.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_windows_amd64.zip",
+          "shasum": "7e723ad2d5aa39d60414eb0c6b98412362551b18fb7821ceba452a1569e95c14"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-coralogix_3.38.0_windows_arm64.zip",
+          "download_url": "https://github.com/coralogix/terraform-provider-coralogix/releases/download/v3.38.0/terraform-provider-coralogix_3.38.0_windows_arm64.zip",
+          "shasum": "9ae34faec4f469fbfeff121a7b761341be4765fa569075fa5dc105d00831a3fc"
+        }
+      ]
+    },
+    {
       "version": "3.37.0",
       "protocols": [
         "5.0"
