@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "5.53.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-upcloud_5.53.0_darwin_amd64.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_darwin_amd64.zip",
+          "shasum": "b3429c86630745e849f3221cad9d84a1f9b9202b5eaf2075ea0c6541636a166c"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-upcloud_5.53.0_darwin_arm64.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_darwin_arm64.zip",
+          "shasum": "9fa1d92cae2392d0a88628662ea2ae97b76e08bdade3a357978bc82e1b852cfb"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-upcloud_5.53.0_freebsd_386.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_freebsd_386.zip",
+          "shasum": "c0cf14e46e52d9ddeea1fd8c833a92e0015c8f69919fa5270c47dd5581083cfc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-upcloud_5.53.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_freebsd_amd64.zip",
+          "shasum": "b249372d1d2181e70c608b1fce246a927d942e6c96286c6c3fb0edd5a02bd07a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-upcloud_5.53.0_freebsd_arm.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_freebsd_arm.zip",
+          "shasum": "0f7499b5f9866b9207bf9b35dc0ff99c3c18d0a7688151f53f5f8e82896b054b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-upcloud_5.53.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_freebsd_arm64.zip",
+          "shasum": "50d60d784508b87f385d3d7b9d4dcd75de86390c296f971b12b0ca6de412ab69"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-upcloud_5.53.0_linux_386.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_linux_386.zip",
+          "shasum": "970a478aed55f62a6593df1640dbb25facf3ee33525b2b1af11d26613fd718c9"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-upcloud_5.53.0_linux_amd64.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_linux_amd64.zip",
+          "shasum": "370c91625e0160233c878ba016890de0b10c7ace8627d1bd99c0546c77a2272d"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-upcloud_5.53.0_linux_arm.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_linux_arm.zip",
+          "shasum": "28381ae00d2d13f1d4f1a533217553b298ea4bf002f6543b3b3126c6a2a86689"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-upcloud_5.53.0_linux_arm64.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_linux_arm64.zip",
+          "shasum": "8e39b5dd4b6c5be4b7b58edc0381b158f6f43ad4e7b820186c7f75922c13ed83"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-upcloud_5.53.0_windows_386.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_windows_386.zip",
+          "shasum": "34a5c093adc40ff39dd08d2254f5e0b76d558a7e78a1a402a86cc6978eec2c51"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-upcloud_5.53.0_windows_amd64.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_windows_amd64.zip",
+          "shasum": "1663f91406f9cf8b1fbe3fc19263dad5326bcb381ca371ff92ca2ade687fedd4"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-upcloud_5.53.0_windows_arm64.zip",
+          "download_url": "https://github.com/upcloudltd/terraform-provider-upcloud/releases/download/v5.53.0/terraform-provider-upcloud_5.53.0_windows_arm64.zip",
+          "shasum": "b63a99b98b4fde29f909063a10f8a12f713ee8072b1181ab89212af652aa3067"
+        }
+      ]
+    },
+    {
       "version": "5.52.0",
       "protocols": [
         "5.0"
