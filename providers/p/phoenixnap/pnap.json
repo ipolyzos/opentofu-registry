@@ -1,6 +1,93 @@
 {
   "versions": [
     {
+      "version": "0.35.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-pnap_0.35.0_darwin_amd64.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_darwin_amd64.zip",
+          "shasum": "1141e3d12515e18e2f6b8be12f22088e614b900bf75ad9d6257f21114a02ed92"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-pnap_0.35.0_darwin_arm64.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_darwin_arm64.zip",
+          "shasum": "09e87a91cff2a03e25232eb7fefcf3ab59b458bfceb900cf768df4ab7f6b01cc"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-pnap_0.35.0_freebsd_386.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_freebsd_386.zip",
+          "shasum": "0c33301a695fe77362aac0e9a0ca62f53d93857ed394a5bdfbb5f20c0c7b875f"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-pnap_0.35.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_freebsd_amd64.zip",
+          "shasum": "844ed4795167eee54f6ee8518bc06dc0dfae0b18b229516c22590aa6b9c6c743"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-pnap_0.35.0_freebsd_arm.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_freebsd_arm.zip",
+          "shasum": "395addb828fe83e16272d23c7caa39cae813acdb02650182b4b9672e2ecc1f84"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-pnap_0.35.0_linux_386.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_linux_386.zip",
+          "shasum": "9d37c4519c990eabb09665dab9db5fb55503d3d6c0c6cc8199512fac8dac3721"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-pnap_0.35.0_linux_amd64.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_linux_amd64.zip",
+          "shasum": "23f1e723513c6bf977bfe540c8bb540787733483bee41248e1e40e4791f94545"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-pnap_0.35.0_linux_arm.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_linux_arm.zip",
+          "shasum": "a567c6545ef81007dab0ca271ba8bf7e8ffe4ebca73f6c5ced969e8a5c5796ed"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-pnap_0.35.0_linux_arm64.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_linux_arm64.zip",
+          "shasum": "5b42888fd058523e881d09fc7eac17536aecee91b90e6eba70a151e237fdd6e4"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-pnap_0.35.0_windows_386.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_windows_386.zip",
+          "shasum": "eaa5222f2ea59265bff92f78586419c370f664456cfaf624ac11a3303ca259ee"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-pnap_0.35.0_windows_amd64.zip",
+          "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.35.0/terraform-provider-pnap_0.35.0_windows_amd64.zip",
+          "shasum": "d0689caea155ca8e01f59c406737eb11a6c0425febe9a0ab3e94762e6301de55"
+        }
+      ]
+    },
+    {
       "version": "0.34.3",
       "protocols": [
         "5.0"
