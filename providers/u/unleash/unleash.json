@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "3.5.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-unleash_3.5.0_darwin_amd64.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_darwin_amd64.zip",
+          "shasum": "e17bce9c42e9ed14c049130505ab4b8879f728830d40dff67214c0f3ce58cb18"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-unleash_3.5.0_darwin_arm64.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_darwin_arm64.zip",
+          "shasum": "d80c1f493d94250722c560f8b1fce2ac8adb53e804a2b52e3f8cf865608fe793"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-unleash_3.5.0_freebsd_386.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_freebsd_386.zip",
+          "shasum": "df2f0170f00b83697184cee8b3aa3756f8f4cfb15e3c511c506aaeee940c04f2"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-unleash_3.5.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_freebsd_amd64.zip",
+          "shasum": "f0f81f6ee6a0f98efa735f2dbaa6a3e27050c4276031ecba499ffebb5e9db444"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-unleash_3.5.0_freebsd_arm.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_freebsd_arm.zip",
+          "shasum": "d438335c1b2a5cd3808e71f07bad6784339de5c9cf313e98a2478a34b3e679e5"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-unleash_3.5.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_freebsd_arm64.zip",
+          "shasum": "2163e75b52e77e74235cf5f2613f0421eb1c8d6d792955b95384af4919d3eb82"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-unleash_3.5.0_linux_386.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_linux_386.zip",
+          "shasum": "819f898a3d2042e555b977925053b63aec5fb74cb8d11f347139d4ba9555d6fd"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-unleash_3.5.0_linux_amd64.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_linux_amd64.zip",
+          "shasum": "0118d2daacabe971593043990955f2fb9d317a5e5abb25ea696f3cb04b308257"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-unleash_3.5.0_linux_arm.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_linux_arm.zip",
+          "shasum": "3d6dddcd948b1c403902a9b849ef895839d22d2d59c5c54708a849725c5a50a9"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-unleash_3.5.0_linux_arm64.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_linux_arm64.zip",
+          "shasum": "2cdff36e4a7c7e6cb538ab2e2b38f07f2efb2edcc44fc67651d589a0a80fe8eb"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-unleash_3.5.0_windows_386.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_windows_386.zip",
+          "shasum": "3f2544e5f2c2e4a9ae73d2f3bc92bfd20fa602ae60415388ff927184de49b73a"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-unleash_3.5.0_windows_amd64.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_windows_amd64.zip",
+          "shasum": "cb549a7856826b5c285a16976504cc64a012d02573f917d62a0a1aeafc79ad65"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-unleash_3.5.0_windows_arm64.zip",
+          "download_url": "https://github.com/unleash/terraform-provider-unleash/releases/download/v3.5.0/terraform-provider-unleash_3.5.0_windows_arm64.zip",
+          "shasum": "69acc1a52acb5bc2a3d13142be91cc7fb89698be2f32dd6ec67347a3f348da65"
+        }
+      ]
+    },
+    {
       "version": "3.4.7",
       "protocols": [
         "6.0"
