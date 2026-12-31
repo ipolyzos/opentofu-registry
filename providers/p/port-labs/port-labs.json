@@ -102,6 +102,107 @@
       ]
     },
     {
+      "version": "3.0.0-beta.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_darwin_amd64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_darwin_amd64.zip",
+          "shasum": "4968b2f7fd5f600028889823f51394e79e8becad15c4649c791e4542640fc42b"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_darwin_arm64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_darwin_arm64.zip",
+          "shasum": "b8b3c7de323cc943d1e5f0ce344b6a1100d7e9a32026b697f038316554f63e00"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_freebsd_386.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_freebsd_386.zip",
+          "shasum": "0be589b275aaff8e85ba02cb7806ca0d7fc2c9234af9357943cf70ce9405666b"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_freebsd_amd64.zip",
+          "shasum": "a2e70d222edfe01f99c6e46dc24305ea147536f4187a3e2444122131aefe09ef"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_freebsd_arm.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_freebsd_arm.zip",
+          "shasum": "1530041af14a7f0803b165739fdf4a885e65cc7478f727f47417cd668ce95f47"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_freebsd_arm64.zip",
+          "shasum": "d29d2826cfb04db487aeed5cd65e91c02aae2f6e744383f382f42b6df5ce737b"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_linux_386.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_linux_386.zip",
+          "shasum": "d8a5f6abda738c28463e4482542d0155d1d1f43af05803d608b729f9555b241f"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_linux_amd64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_linux_amd64.zip",
+          "shasum": "508af5318d876f24645d2c2202932f2278636b73ee1e167fceef178ef13e1b1c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_linux_arm.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_linux_arm.zip",
+          "shasum": "c8498b04647ab4a7c61244573639d5112adb2e9fca306b7f2d51af7396589468"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_linux_arm64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_linux_arm64.zip",
+          "shasum": "92ada75ff690e9d96675eddaff2c2107d1bb04ca60bb5f60ccdf2e682026cb0c"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_windows_386.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_windows_386.zip",
+          "shasum": "e17b9ff6f18eb52d12e579fec028dfe110122028a28e68b681516aa9148f3f4e"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_windows_amd64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_windows_amd64.zip",
+          "shasum": "6649905e6b6c08206ed79827ebfa4d90abf8515e550f5fcaa3f40e2e84da30fc"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-port-labs_3.0.0-beta.1_windows_arm64.zip",
+          "download_url": "https://github.com/port-labs/terraform-provider-port-labs/releases/download/v3.0.0-beta.1/terraform-provider-port-labs_3.0.0-beta.1_windows_arm64.zip",
+          "shasum": "8a94365724034f9d7a90977b6b56ac8da7f2330f3a0a4210d57fd9fedcae88da"
+        }
+      ]
+    },
+    {
       "version": "2.46.3",
       "protocols": [
         "5.0"
