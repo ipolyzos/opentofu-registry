@@ -1,6 +1,58 @@
 {
   "versions": [
     {
+      "version": "3.1.0",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/form3tech-oss/terraform-provider-drp/releases/download/v3.1.0/terraform-provider-drp_3.1.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/form3tech-oss/terraform-provider-drp/releases/download/v3.1.0/terraform-provider-drp_3.1.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-drp_3.1.0_darwin_amd64.zip",
+          "download_url": "https://github.com/form3tech-oss/terraform-provider-drp/releases/download/v3.1.0/terraform-provider-drp_3.1.0_darwin_amd64.zip",
+          "shasum": "a790d9f846fde402ac17c0bdcf35be64bb9fcee5f894b4b03dbb50a28aaeb122"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-drp_3.1.0_darwin_arm64.zip",
+          "download_url": "https://github.com/form3tech-oss/terraform-provider-drp/releases/download/v3.1.0/terraform-provider-drp_3.1.0_darwin_arm64.zip",
+          "shasum": "13805cf16c8564a79eb54ad1315f29b0acb14288b8530ac0a426ba484ae1f9bf"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-drp_3.1.0_linux_amd64.zip",
+          "download_url": "https://github.com/form3tech-oss/terraform-provider-drp/releases/download/v3.1.0/terraform-provider-drp_3.1.0_linux_amd64.zip",
+          "shasum": "a3a22f05c2f97440025589544d2189c910a4bad417c7ee261d754af60c390d00"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-drp_3.1.0_linux_arm64.zip",
+          "download_url": "https://github.com/form3tech-oss/terraform-provider-drp/releases/download/v3.1.0/terraform-provider-drp_3.1.0_linux_arm64.zip",
+          "shasum": "5450642941d405fa02f8ba6b9943b56ba3a1579c4928752498f19285cadb744b"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-drp_3.1.0_windows_amd64.zip",
+          "download_url": "https://github.com/form3tech-oss/terraform-provider-drp/releases/download/v3.1.0/terraform-provider-drp_3.1.0_windows_amd64.zip",
+          "shasum": "8be36330f02bc7c141bc228a9a592a1f322b31ab22f58cf3ba7bb8d4e2f6279b"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-drp_3.1.0_windows_arm64.zip",
+          "download_url": "https://github.com/form3tech-oss/terraform-provider-drp/releases/download/v3.1.0/terraform-provider-drp_3.1.0_windows_arm64.zip",
+          "shasum": "9f04a8aa104db6d6b27003c3c9cbef233f3c7c2b1937c31b63a33cd33fb646e6"
+        }
+      ]
+    },
+    {
       "version": "3.1.0-rc.3",
       "protocols": [
         "5.0"
