@@ -1,6 +1,107 @@
 {
   "versions": [
     {
+      "version": "1.15.0",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-f5os_1.15.0_darwin_amd64.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_darwin_amd64.zip",
+          "shasum": "89e9756fdd9a98b30f979d039f4523affc99366f1dc497eb41a2d0fbf241ca62"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-f5os_1.15.0_darwin_arm64.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_darwin_arm64.zip",
+          "shasum": "a11933085b5d8eafa13adb873330d1cad402f3fb6c7adba94632cd69ee1b72db"
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-f5os_1.15.0_freebsd_386.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_freebsd_386.zip",
+          "shasum": "c56142506bc02a3467f64e49002ecc3535b7a32c554b44111ece9d51da4933d0"
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-f5os_1.15.0_freebsd_amd64.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_freebsd_amd64.zip",
+          "shasum": "36ed2f47b819456fd8772edbae0f35c6aa9d9b44f273528996f0a85b49d6785a"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-f5os_1.15.0_freebsd_arm.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_freebsd_arm.zip",
+          "shasum": "8c440f44dc1cb529f30c9df7849ba3fac1d8de36a7b8db9146575b9dcd72757e"
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-f5os_1.15.0_freebsd_arm64.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_freebsd_arm64.zip",
+          "shasum": "e6fb0816f3e8c8b1cc0277ca24d224f93fe54e4aad9ffba952b5ec09819752e6"
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-f5os_1.15.0_linux_386.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_linux_386.zip",
+          "shasum": "e24ac210509f65c5f564885c8ac4932072e3ca1953c691303ed641a28b4050c6"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-f5os_1.15.0_linux_amd64.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_linux_amd64.zip",
+          "shasum": "561c1420306539e83a93fac23741ddb400877241aedfe62b5d8a6e38795ab72c"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-f5os_1.15.0_linux_arm.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_linux_arm.zip",
+          "shasum": "630c6b04ad63f73d45bd309c44410c24ea0e8e4ef0548e3264b906963fc90d88"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-f5os_1.15.0_linux_arm64.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_linux_arm64.zip",
+          "shasum": "a0196574a5f657d3faf7954e388bd3b7cde43b1844bc91d7648650c6b6830ae0"
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-f5os_1.15.0_windows_386.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_windows_386.zip",
+          "shasum": "656425db94f90fc4d6836f2b2eb769e54880d8e355b79caf09601f5a02e2eb22"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-f5os_1.15.0_windows_amd64.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_windows_amd64.zip",
+          "shasum": "595f7bb98e33f73d55329dd739ea072e8a2b5a9555d131b0f1a46dfe603780b2"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-f5os_1.15.0_windows_arm64.zip",
+          "download_url": "https://github.com/f5networks/terraform-provider-f5os/releases/download/v1.15.0/terraform-provider-f5os_1.15.0_windows_arm64.zip",
+          "shasum": "50299bbaff9fe94d331088092fb2af29413fae156f986c631b54a132e037bf6b"
+        }
+      ]
+    },
+    {
       "version": "1.14.0",
       "protocols": [
         "6.0"
