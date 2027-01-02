@@ -1164,6 +1164,11 @@
   ],
   "versions_errors": [
     {
+      "version": "0.5.1",
+      "message": "checksums not found in release",
+      "utc_time": "2027-01-02T16:27:47.356724109Z"
+    },
+    {
       "version": "0.3.1",
       "message": "checksums not found in release",
       "utc_time": "2026-10-23T02:44:53.702900406Z"
