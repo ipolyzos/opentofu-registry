@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "0.1.102",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/kalebharrison/terraform-provider-dockhand/releases/download/v0.1.102/terraform-provider-dockhand_0.1.102_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/kalebharrison/terraform-provider-dockhand/releases/download/v0.1.102/terraform-provider-dockhand_0.1.102_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-dockhand_0.1.102_darwin_amd64.zip",
+          "download_url": "https://github.com/kalebharrison/terraform-provider-dockhand/releases/download/v0.1.102/terraform-provider-dockhand_0.1.102_darwin_amd64.zip",
+          "shasum": "da148232b3023bbaf5e42075d89df88cf819d26778e9c3b7c763f3e8b84bb056",
+          "h1": "h1:ELoO7ff49j48VNExEW2WL38BavnGv0u33hmLryyycuo=",
+          "size": 7280010
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-dockhand_0.1.102_darwin_arm64.zip",
+          "download_url": "https://github.com/kalebharrison/terraform-provider-dockhand/releases/download/v0.1.102/terraform-provider-dockhand_0.1.102_darwin_arm64.zip",
+          "shasum": "e8bf9377036e74bf02cd54c060ce653bf1d729d583a0cf0abf57c1ae7045280b",
+          "h1": "h1:DOEkI1rCpOo9pibOoE1gY0zjrxX+F07uFxYHk3hEGKQ=",
+          "size": 6713565
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-dockhand_0.1.102_linux_amd64.zip",
+          "download_url": "https://github.com/kalebharrison/terraform-provider-dockhand/releases/download/v0.1.102/terraform-provider-dockhand_0.1.102_linux_amd64.zip",
+          "shasum": "32e44f51f9fcd21615f7ebbd2c592654b92a4f42b10b63e9d642ba35becb3dab",
+          "h1": "h1:nIVk/6IZgdCM65D8i5GWm9QjXGkMoPFex1NTTDgQL4g=",
+          "size": 7100215
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-dockhand_0.1.102_linux_arm64.zip",
+          "download_url": "https://github.com/kalebharrison/terraform-provider-dockhand/releases/download/v0.1.102/terraform-provider-dockhand_0.1.102_linux_arm64.zip",
+          "shasum": "db2642e324fa4b50ae477f702f9970abca68c5aa4bea1306f7ea65c73bb76b1c",
+          "h1": "h1:BgIbrcXvzR4ZQ/OvrC4r2ilryKv45y03v6tjVGVHbfE=",
+          "size": 6384360
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-dockhand_0.1.102_windows_amd64.zip",
+          "download_url": "https://github.com/kalebharrison/terraform-provider-dockhand/releases/download/v0.1.102/terraform-provider-dockhand_0.1.102_windows_amd64.zip",
+          "shasum": "ddc132e20d943d34d57c71273f76077f7a22ce71c7557fd826dbd0cb7e9ddc55",
+          "h1": "h1:TSLgnulZNPC6HvlrsPXNd0bN0TC8+HR7Yr386wsxha8=",
+          "size": 7279778
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-dockhand_0.1.102_windows_arm64.zip",
+          "download_url": "https://github.com/kalebharrison/terraform-provider-dockhand/releases/download/v0.1.102/terraform-provider-dockhand_0.1.102_windows_arm64.zip",
+          "shasum": "348442d26dd117b864e82c3e8f026baac89bca5b6f29987d6683a979b3b05f8b",
+          "h1": "h1:BCs6/v1A2FUKowhC3sLOHT21+Ee6KyYqG+FMZ1pGW/0=",
+          "size": 6462490
+        }
+      ],
+      "discovered": "2027-01-02T15:57:37.057807629Z"
+    },
+    {
       "version": "0.1.101",
       "protocols": [
         "6.0"
