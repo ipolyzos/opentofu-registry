@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "0.127.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-proxmox_0.127.1_darwin_amd64.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_darwin_amd64.zip",
+          "shasum": "9522ce27904adb288f8262ca12b78ae9b8a95b24a3cc1d7a7b4f15079cfff636",
+          "h1": "h1:K13IhzZJv3unHVEfxUrY90q/HU9LScP3ih0vNxo3020=",
+          "size": 10845859
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-proxmox_0.127.1_darwin_arm64.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_darwin_arm64.zip",
+          "shasum": "20f9db06b72080c26316e8951c8fe4a7e64eeb52ef4bc447946e7e9b243e0919",
+          "h1": "h1:cL3ikxqOrIMhVGYYFQaeTqr1+P33p6nikkm9RNUBqeQ=",
+          "size": 9973122
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-proxmox_0.127.1_freebsd_386.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_freebsd_386.zip",
+          "shasum": "c06a901fcada8b85dfb16749a3f576d8af07c22c9e64b2b9920cd5eb38a52e7f",
+          "h1": "h1:l2I0g9cuz/tDdTazN1j8iZyezx039sh9fH3+7T9nBvU=",
+          "size": 9905879
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-proxmox_0.127.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_freebsd_amd64.zip",
+          "shasum": "303594cdd27d54c793807cfc4892d831c72f87eef54f53f8c00417a543331f0e",
+          "h1": "h1:8JtklWSciluX3NhMJIyBNgvvKyNlx5p4G9cDcEvroGs=",
+          "size": 10562424
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-proxmox_0.127.1_freebsd_arm.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_freebsd_arm.zip",
+          "shasum": "17041ba989670f20cd77a87866c6a3375469cdd116613c8e3f37c96ac0131988",
+          "h1": "h1:mYmwSLyJB/2Rr/PhYX3XseMFrNWDf8LEYA4d1HGapWM=",
+          "size": 9956459
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-proxmox_0.127.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_freebsd_arm64.zip",
+          "shasum": "2c1a763367da73c16a822076c14db2e2df97e3ecc232fc5a5cac87ac26478ce2",
+          "h1": "h1:1H4/d+IJYI6GMU4HYw24AaKod1wVZcF4PZQT9SqD1B0=",
+          "size": 9475478
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-proxmox_0.127.1_linux_386.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_linux_386.zip",
+          "shasum": "c1ee3c6dc0b7d05157690c333d3abff64a67a3ed14e448ef002462482c511e44",
+          "h1": "h1:CNuMbd0cyiNz4cOSzYvUkmnhuG83GYJcTh71ni58scM=",
+          "size": 9946078
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-proxmox_0.127.1_linux_amd64.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_linux_amd64.zip",
+          "shasum": "117e50b64dada60c2bb0c724796244948bdd92a76d852df3177cb9f7d3034b81",
+          "h1": "h1:f7C8xuXvH2zWCxBaZSXSGU+jHTwiJngEM9LFn7g/I54=",
+          "size": 10592041
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-proxmox_0.127.1_linux_arm.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_linux_arm.zip",
+          "shasum": "59f8b8d30e2cfcaaba702b975d9ad94cc0d48748d656c09ee04d792694fc332f",
+          "h1": "h1:yCELKghsl40aa74Vggp42NERJwHz9pcePvDXs2wMoAo=",
+          "size": 9975530
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-proxmox_0.127.1_linux_arm64.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_linux_arm64.zip",
+          "shasum": "805c566fdf0fa8259c07bb60abf84af21bbd4818b2a22e697189006988b0d352",
+          "h1": "h1:6Y+CpcPEQahzlWChJpr/1KbAOQ84CJ7MoNJfwfciGkM=",
+          "size": 9504517
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-proxmox_0.127.1_windows_386.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_windows_386.zip",
+          "shasum": "ee56080259ebb8547a37d0b99386e3c99844b1cd77def01cb9e96e08d434f9b5",
+          "h1": "h1:9wMECn6a2IpnhjqEKpMGcJV755h3UVbx4AULyiE4pYg=",
+          "size": 10467608
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-proxmox_0.127.1_windows_amd64.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_windows_amd64.zip",
+          "shasum": "99dd2c43186a5532dd6130025168a11eb04f90911ed4611661a015788f91bb18",
+          "h1": "h1:7igjPRFGQrEz2JXqBWoD6RaNQBmbPDJzU5i0ep3KNhc=",
+          "size": 10896030
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-proxmox_0.127.1_windows_arm64.zip",
+          "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.127.1/terraform-provider-proxmox_0.127.1_windows_arm64.zip",
+          "shasum": "af34639b27426eede314b513512a3c7b74c2794b80a8ac2dc7a0e1294e008b40",
+          "h1": "h1:ch+sFV+htYL7QCkvik/87RvckjW0ZIepDidzZi2Nvwc=",
+          "size": 9639469
+        }
+      ],
+      "discovered": "2027-01-02T16:22:37.044363714Z"
+    },
+    {
       "version": "0.127.0",
       "protocols": [
         "6.0"
@@ -28093,11 +28221,6 @@
     }
   ],
   "versions_errors": [
-    {
-      "version": "0.127.1",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T15:47:29.740393463Z"
-    },
     {
       "version": "0.113.0",
       "message": "checksums not found in release",
