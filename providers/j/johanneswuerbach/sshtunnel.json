@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "0.4.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-sshtunnel_0.4.1_darwin_amd64.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_darwin_amd64.zip",
+          "shasum": "aff3e4308020695916a93cdc1715ed11b2c2af197beeba0206f45ef6c3d95aac",
+          "h1": "h1:QS14kBlKlNTxgHfemHcQhin6yoA68eBH1hwsYQc/jI4=",
+          "size": 6827009
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-sshtunnel_0.4.1_darwin_arm64.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_darwin_arm64.zip",
+          "shasum": "20aac0a2c209f528c933f9c5d5182b0034216cbf56410fb6a4f7e2bcdfb9fd7e",
+          "h1": "h1:1RP4Gbxy3AKYwSURKOG5ZB9ZNtyAQir/FJIxkK8jxJs=",
+          "size": 6331643
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-sshtunnel_0.4.1_freebsd_386.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_freebsd_386.zip",
+          "shasum": "0d28d620580e785ddef321ed7792e030d455ad45193fc64ed53abb5b2c5e29c2",
+          "h1": "h1:v0w4vaU53oNtfnUMNuPB7EhBwGNuYSU5hujllUw0Cxo=",
+          "size": 6288227
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-sshtunnel_0.4.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_freebsd_amd64.zip",
+          "shasum": "9a11b5b4b56cf052f68288186b3152088b150660d8f3949b05f18f028467eb89",
+          "h1": "h1:rL/s2oExBR1nPF0swMoi2cioLQTchqE6FxHD6Lratyw=",
+          "size": 6625561
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-sshtunnel_0.4.1_freebsd_arm.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_freebsd_arm.zip",
+          "shasum": "3063e88ed0c6c0e9a035ec4eaf99035ea9aa4100fc606418d124a49f30257905",
+          "h1": "h1:/D1bVBDHPu4AeqZFVCktP3Edbf4uY/2obfnC+NdHIWM=",
+          "size": 6241892
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-sshtunnel_0.4.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_freebsd_arm64.zip",
+          "shasum": "de18d883a9fec3d1594613fc53c5192a8c06aa9a2200be855444a126e9d11df5",
+          "h1": "h1:Axa7KVu7eI9yPo7qWfZfUDr/2T37sIpKXo1h5McKfug=",
+          "size": 5992111
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-sshtunnel_0.4.1_linux_386.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_linux_386.zip",
+          "shasum": "0d8044a8cee8fa0acf95301b7588a5bc02a03d031b6cb61993b8993e42820a11",
+          "h1": "h1:CnuHPA48EHws7tAvDCAXMkiSkWZP71/Xz1MBURd2Hpo=",
+          "size": 6325803
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-sshtunnel_0.4.1_linux_amd64.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_linux_amd64.zip",
+          "shasum": "9e3c7ca4cc537fd0f5092bb5f83768af5cfe69535afd5e08220af8a389281e73",
+          "h1": "h1:1kgoa1FbkhCo8a/fapoLP1NAXIB2LhVVrKKU73hPOOw=",
+          "size": 6645690
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-sshtunnel_0.4.1_linux_arm.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_linux_arm.zip",
+          "shasum": "79581f41a82fb5da012b99f35b92f89285c700eb37b995c0e80ab85ccbc2c3f0",
+          "h1": "h1:nqvTsryBRCVirqb9jN9UueaejtwrE8LDss3t0LXicCA=",
+          "size": 6268965
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-sshtunnel_0.4.1_linux_arm64.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_linux_arm64.zip",
+          "shasum": "70b89ede1d939d930686f353913c01219485ae6471864a942a660b775c7fa78a",
+          "h1": "h1:16nzV2uLYzkL4e+23kqD6fpHv2C9T5ARWza4viETTvw=",
+          "size": 6019899
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-sshtunnel_0.4.1_windows_386.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_windows_386.zip",
+          "shasum": "668a0a18d1cb97e689d072d710499260b81e2e5b23280a7931507a6b7c99309c",
+          "h1": "h1:4tmabqel6K1thjyoarephGME/WVgn5o3HC7/DLUFUUo=",
+          "size": 6613724
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-sshtunnel_0.4.1_windows_amd64.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_windows_amd64.zip",
+          "shasum": "733a02eadb38cea7fa9ed71448b6c7c20d5c097015ad35a6cccdef8c905132de",
+          "h1": "h1:kUV5Hm8lnNPqcl0m2O9sflgqsoI6qmQU41yOqLVOpKI=",
+          "size": 6850450
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-sshtunnel_0.4.1_windows_arm64.zip",
+          "download_url": "https://github.com/johanneswuerbach/terraform-provider-sshtunnel/releases/download/v0.4.1/terraform-provider-sshtunnel_0.4.1_windows_arm64.zip",
+          "shasum": "cd3429cf0cdf4bb786196158535bcd3edd0063303e11984a72cfb014f81720c1",
+          "h1": "h1:YqbUSo7bc2yJ+VMsi3b+eoyjRl2CLQz883h6slNUJV0=",
+          "size": 6101626
+        }
+      ],
+      "discovered": "2027-01-02T16:57:32.293909021Z"
+    },
+    {
       "version": "0.4.0",
       "protocols": [
         "6.0"
@@ -1342,13 +1470,6 @@
         }
       ],
       "discovered": "2026-10-09T15:29:29.643388288Z"
-    }
-  ],
-  "versions_errors": [
-    {
-      "version": "0.4.1",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T16:22:34.879799276Z"
     }
   ]
 }
