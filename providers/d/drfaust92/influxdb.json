@@ -1,6 +1,58 @@
 {
   "versions": [
     {
+      "version": "2.1.2",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/drfaust92/terraform-provider-influxdb/releases/download/v2.1.2/terraform-provider-influxdb_2.1.2_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/drfaust92/terraform-provider-influxdb/releases/download/v2.1.2/terraform-provider-influxdb_2.1.2_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-influxdb_2.1.2_darwin_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-influxdb/releases/download/v2.1.2/terraform-provider-influxdb_2.1.2_darwin_amd64.zip",
+          "shasum": "60cb02d346698fc2efe3a09c31e9f9f6a99eb6acb3f62e0c37155ff447f6eee7"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-influxdb_2.1.2_darwin_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-influxdb/releases/download/v2.1.2/terraform-provider-influxdb_2.1.2_darwin_arm64.zip",
+          "shasum": "99abe13b43055fc0c73c6e6c8ab53eb3932cf3808c8c7cb1a70b03bf70cd1c84"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-influxdb_2.1.2_linux_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-influxdb/releases/download/v2.1.2/terraform-provider-influxdb_2.1.2_linux_amd64.zip",
+          "shasum": "bf1b796b10620d3d02a1333e184c1e6c374de2711499cd9a68ddae6fe231678e"
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-influxdb_2.1.2_linux_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-influxdb/releases/download/v2.1.2/terraform-provider-influxdb_2.1.2_linux_arm.zip",
+          "shasum": "74001a760539d12a67473aac63cbe0636c36b77cf0626f971e2328ce192622af"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-influxdb_2.1.2_linux_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-influxdb/releases/download/v2.1.2/terraform-provider-influxdb_2.1.2_linux_arm64.zip",
+          "shasum": "11f7ba448f35fda903d6ce296b028c9cc2a32f6a2a29995d33d896bf6afa52aa"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-influxdb_2.1.2_windows_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-influxdb/releases/download/v2.1.2/terraform-provider-influxdb_2.1.2_windows_arm64.zip",
+          "shasum": "01079d0a866a94201e714c87503f57dfbd160231dc7706ed6b2e52c6204b26f1"
+        }
+      ]
+    },
+    {
       "version": "2.1.1",
       "protocols": [
         "6.0"
