@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "1.10.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-airflow_1.10.1_darwin_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_darwin_amd64.zip",
+          "shasum": "568c29d2f023a6ef391637aad32886a88a81e9c390a7333d9cbd891dc5e0b6fd",
+          "h1": "h1:/31pCf0JAop9gpqRzgcRzb1lW9J7i53mcHvwVp5F41o=",
+          "size": 9029540
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-airflow_1.10.1_darwin_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_darwin_arm64.zip",
+          "shasum": "2058778e60fcc7cd62ee55049c39b5a8454a30fa77eacdf7200da0789e68a043",
+          "h1": "h1:Pz+pV5v1CS5WMGae2GTjn6UYGk0ONkxfTT1btx6mJts=",
+          "size": 8357247
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-airflow_1.10.1_freebsd_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_freebsd_386.zip",
+          "shasum": "00f1407bf669d2fed4b051e632a3bf16adde3d401512ecf6710d865ef95207b6",
+          "h1": "h1:G1ZZ2zvUr9R+1C9C5KqW1xfu3sKQovFs9JlzvWB9D74=",
+          "size": 8239798
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-airflow_1.10.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_freebsd_amd64.zip",
+          "shasum": "2fa37784d5506661b3a52e2a40fdb50c744c3042e35256b875e66422fe7e8a1c",
+          "h1": "h1:mhdduisOOk53inQO/rHgBUaX5NJicE4SkyotA4QXCKc=",
+          "size": 8753294
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-airflow_1.10.1_freebsd_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_freebsd_arm.zip",
+          "shasum": "967d3ab3d475cc1e7be22c0e6e393c4e456cd944d80512b3fcc364301673833d",
+          "h1": "h1:ExcNnDrtZRiWBasyMT+qciwdmN9+P6gnXLdVAX/qQSw=",
+          "size": 8215197
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-airflow_1.10.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_freebsd_arm64.zip",
+          "shasum": "f3c86a6bfffb42ac28be2ead6079f55e12e41a8194fcb3111077b229d6d7b773",
+          "h1": "h1:NcvlOLqIhewSi2N2CNArHxq+FVyICOavrsV33XkEXm8=",
+          "size": 7894826
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-airflow_1.10.1_linux_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_linux_386.zip",
+          "shasum": "e2c05381fdeede112720a0484dcf240d142bb992fbea72cc2dc3e10d3c483609",
+          "h1": "h1:fbp2XNzZjFFzLk/nBI59spC2RCf1Dtkq2B8jA9/Qzow=",
+          "size": 8285710
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-airflow_1.10.1_linux_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_linux_amd64.zip",
+          "shasum": "172c364a03572bb721a40805eb4751db905bf20b007e859a970b60990cd1981e",
+          "h1": "h1:zzxZPte67iYLQzXif3fdyYwR4i2RYQwTzSKHbwbULL0=",
+          "size": 8785295
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-airflow_1.10.1_linux_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_linux_arm.zip",
+          "shasum": "fa64e9391a59788293fb27390cf5604f009cf7e0106a8a468bde40cb6885ab20",
+          "h1": "h1:CawJgBqO5A1wFoNSNhLhbfq2gbDrSx5KBlzOil8pM2E=",
+          "size": 8246212
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-airflow_1.10.1_linux_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_linux_arm64.zip",
+          "shasum": "6803592594de13a68d9574a2d333d4629b006281c7767d16ac32935d3d5bebf9",
+          "h1": "h1:ElZtXDv6YeG+zl4dhNBzLAkbVNadXw2DdIJsPXuyZtQ=",
+          "size": 7927588
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-airflow_1.10.1_windows_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_windows_386.zip",
+          "shasum": "ba5b4831ed11f39c78b49d6ae8c0ffb8683e81f029f4b0f989fb9915febffff4",
+          "h1": "h1:PWnWknas1Yg9qelcUHLnnNP9K9VxA8DN7gWMhqmQ70g=",
+          "size": 8701984
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-airflow_1.10.1_windows_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_windows_amd64.zip",
+          "shasum": "3fecf0d5252be23e12d7941097eb115303393db5bee3ca5c4af96d493f35e026",
+          "h1": "h1:suHBCvEscA7jtAsu+hdPeCBfvIhAsGLg4hYSJMDfzOQ=",
+          "size": 9052347
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-airflow_1.10.1_windows_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-airflow/releases/download/v1.10.1/terraform-provider-airflow_1.10.1_windows_arm64.zip",
+          "shasum": "728e86f0fb9877a3b0a62265dc66df3a51cada516a9af3b7ff39bd5163c2b7f7",
+          "h1": "h1:7ur6q3ed+m/A3D0psBjpA0YNTMVSgJ1KiOvOoE8EmM8=",
+          "size": 8038203
+        }
+      ],
+      "discovered": "2027-01-02T16:57:53.00516552Z"
+    },
+    {
       "version": "1.10.0",
       "protocols": [
         "6.0"
@@ -7002,11 +7130,6 @@
     }
   ],
   "versions_errors": [
-    {
-      "version": "1.10.1",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T16:27:47.444176728Z"
-    },
     {
       "version": "0.16.0",
       "message": "checksums not found in release",

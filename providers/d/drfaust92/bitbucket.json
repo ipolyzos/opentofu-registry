@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "2.58.1",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-bitbucket_2.58.1_darwin_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_darwin_amd64.zip",
+          "shasum": "f0ae366840498c2052153537d77ea788320812ec70e97a811a75f2aa0cca9964",
+          "h1": "h1:Jfw6pZ38dMQeiq+brrcjRE7X6cfDHKwVA3Dd6fo+tNQ=",
+          "size": 8787518
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-bitbucket_2.58.1_darwin_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_darwin_arm64.zip",
+          "shasum": "256f00f7f9f7250eab71049e3b5ab62214ef694b3f2277e72f34a36948e01636",
+          "h1": "h1:patmCoWOIePiTTzrl2N/7mPL7wUuRNuopmYI0NkXFKQ=",
+          "size": 8040497
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-bitbucket_2.58.1_freebsd_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_freebsd_386.zip",
+          "shasum": "fc88eb1d57490a68655b46f7c7e711382260c3c623cc59304ec169446704838e",
+          "h1": "h1:lfEleLa5n8MrOs1RhJtX7DB7KYwqEK8i7U7M4QvNfKo=",
+          "size": 8054779
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-bitbucket_2.58.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_freebsd_amd64.zip",
+          "shasum": "b78359fc633e7d4a2c2f9809010ccd4c98a827a4c2d27ab314da4606ecb72678",
+          "h1": "h1:aw4MMvZoPM7wCKuqQEWTMXP9VJp7BeP1bxTpIkWLCCI=",
+          "size": 8550618
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-bitbucket_2.58.1_freebsd_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_freebsd_arm.zip",
+          "shasum": "ea16b77ec93bee3d4aaa1c6bf69418ac4a715ecf6d842ab6ff9391ca7f6010c1",
+          "h1": "h1:oHQxu7eRs+RcCIW/X0XJmdTju9xLcYgXwfhhn8VKaos=",
+          "size": 8052169
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-bitbucket_2.58.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_freebsd_arm64.zip",
+          "shasum": "f18c1b7ffa31c039fef08c9ec90c761adc1e33e4857f9f818fdff7d2708b82cc",
+          "h1": "h1:9AGoSRw/kiRnXjhEkrT/v0x85fpS+gkKOYuiXNjveWI=",
+          "size": 7635548
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-bitbucket_2.58.1_linux_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_linux_386.zip",
+          "shasum": "3b39b5a9a154cdfb9a0810b0f28d457d338a9c7d2cc5a8e882433f66ea946ded",
+          "h1": "h1:AtOFHp8dIlfCy5jlmqPqH9QqeJWq0QlgWijNqtSf9Ys=",
+          "size": 8089257
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-bitbucket_2.58.1_linux_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_linux_amd64.zip",
+          "shasum": "8189908cf350e0cd6dd09c4f5e03c74f4edb0c30eb0f6c7cbbfb0d114ada56d2",
+          "h1": "h1:K3ekm3rvG6T3qDcMck2SiaLDEI3NpUNvTnZwsWGtRyY=",
+          "size": 8578037
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-bitbucket_2.58.1_linux_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_linux_arm.zip",
+          "shasum": "b88b096981718239326b0a1044a24f5fcbdae570cfa7d7300b0d7a1c8827ee6b",
+          "h1": "h1:/mR0TXX1jxLIUtUPJWlWjy+wFHdUmLyIRU3V+zVBTIU=",
+          "size": 8076898
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-bitbucket_2.58.1_linux_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_linux_arm64.zip",
+          "shasum": "66e4417802652ac488d555f6ef2d8a0e6e80da0379af8499f1270bec22423d3f",
+          "h1": "h1:ReaaUa0xkG4Y5x1Xv1WtX9NczDXex4uGK2mLuZyr70g=",
+          "size": 7664049
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-bitbucket_2.58.1_windows_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_windows_386.zip",
+          "shasum": "403662eedf972c35d539094fc1e47bb315d46201182c945bb4d1fc6472558bf3",
+          "h1": "h1:F63N7MmjceljFFLhaEcZgY9xN5AShLhncgebjL/W5oU=",
+          "size": 8487104
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-bitbucket_2.58.1_windows_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_windows_amd64.zip",
+          "shasum": "bc6d04e281b63cd6986957e7195134b0f3f772cca9f85dafdfe70ed5273f5794",
+          "h1": "h1:KTYUl42HmXhdblKAJIkUw8012c9zlldtadjOoZiJsRE=",
+          "size": 8810485
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-bitbucket_2.58.1_windows_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-bitbucket/releases/download/v2.58.1/terraform-provider-bitbucket_2.58.1_windows_arm64.zip",
+          "shasum": "403eb08d9c04ef5406fad9bd9281052ed3fbab1ee26332cfeebfc3fc0b62e300",
+          "h1": "h1:oa/O0IX/L8+CSWuyrZctxrmIQThr0rQGuzwBnJ5xqsc=",
+          "size": 7758126
+        }
+      ],
+      "discovered": "2027-01-02T16:57:52.997877339Z"
+    },
+    {
       "version": "2.58.0",
       "protocols": [
         "5.0"
@@ -9843,11 +9971,6 @@
     }
   ],
   "versions_errors": [
-    {
-      "version": "2.58.1",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T16:27:47.362069976Z"
-    },
     {
       "version": "2.45.0",
       "message": "checksums not found in release",

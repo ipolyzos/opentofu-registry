@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "1.0.4",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-mapbox_1.0.4_darwin_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_darwin_amd64.zip",
+          "shasum": "61bcdbb7fe5595de68ffce810617de2a327c0ddf69ed9b108fce887305eb86c5",
+          "h1": "h1:/ntmwMgRc8D07mN7Hb3Op2C8ucMjc5jo+026D5nD5X0=",
+          "size": 7078686
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-mapbox_1.0.4_darwin_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_darwin_arm64.zip",
+          "shasum": "b1db097c6b206f40a31e6285f55a24ad457159bab901752852ce1585eda9d13b",
+          "h1": "h1:IOxn6etZCpU8ZNQaZ/EUDFCC3uyDEEK7+Mu53Q3rTHg=",
+          "size": 6551115
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-mapbox_1.0.4_freebsd_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_freebsd_386.zip",
+          "shasum": "328f08e8a037e5f21ff5cc048392b8a92cf4c2ee2c14970891250972e7699d3f",
+          "h1": "h1:nbiqVSc75hx/kLSqEJ23Meco3kKXDPRKz1jGZKnHzhQ=",
+          "size": 6519587
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-mapbox_1.0.4_freebsd_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_freebsd_amd64.zip",
+          "shasum": "bb564c8f3cebcd14bb1a43e798b0425d1ff6cb25aaa9d477cacb00ea362ef280",
+          "h1": "h1:TPd+7uYu+MdWRxwmT88SdGttMDz2yWrDDgjGQaArhO8=",
+          "size": 6864130
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-mapbox_1.0.4_freebsd_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_freebsd_arm.zip",
+          "shasum": "9e4d8b17a331ac07f8729b255a583748daf380e6baf2f1c835fd0fa97b62cfc7",
+          "h1": "h1:Xt/Z9h56D+XhCohKbU46K0eE1N5PCY/3sqOnvsVv4uo=",
+          "size": 6480793
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-mapbox_1.0.4_freebsd_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_freebsd_arm64.zip",
+          "shasum": "2368d66854d4f9612d72a75b3b784ebabb4bc59a9afa1b0a6e8b38d1e5c2676a",
+          "h1": "h1:5Wzk5YWnl275O7d9eZ/Z7Jz1MomHmG/Ub9ETqriZYxc=",
+          "size": 6198601
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-mapbox_1.0.4_linux_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_linux_386.zip",
+          "shasum": "90e8a0e2a7c228af1c74b18fcea6aefa3596e4568947a62863594d3369848906",
+          "h1": "h1:M9t6OLF5WiafTtFZblnN/Q96MkOf/92voOJ53nCvNKs=",
+          "size": 6548362
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-mapbox_1.0.4_linux_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_linux_amd64.zip",
+          "shasum": "f1dcf15640dbd4d01c978cd067c47f94c8d7276aaa171777feb682f04aa86eb8",
+          "h1": "h1:pKLyqNTB0vAO9GD8OBjaFpelOuGrV3NuheEuxdMlILI=",
+          "size": 6888140
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-mapbox_1.0.4_linux_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_linux_arm.zip",
+          "shasum": "38dd9d78f149f545cee8af86f6485cdf661f357c5d49f8e6d026269628196346",
+          "h1": "h1:anRDgN7bJUf+p4BotrpDDRmvzFSN8syTJvK2sOqOXZg=",
+          "size": 6509746
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-mapbox_1.0.4_linux_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_linux_arm64.zip",
+          "shasum": "6b4e96df76d67b1ccae7288435b7c4e5639f952bf365a45bf20fc0ddc3291e57",
+          "h1": "h1:XfTiE0L4yPTD6GLl8CAdMImF9LqhpE7NX3hAstpx1AA=",
+          "size": 6227486
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-mapbox_1.0.4_windows_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_windows_386.zip",
+          "shasum": "44d4b022c0b79185a2ed9c4e52435d8e8a9b34f6a8e9334277e8b810cdc1757a",
+          "h1": "h1:ddeqB+gf0Wfa2akN2aii6PEEmnk6DqXOsQ2aQmP3+dA=",
+          "size": 6870842
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-mapbox_1.0.4_windows_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_windows_amd64.zip",
+          "shasum": "255181af8f6bc0a4a5b5e5cc469c171ed6cb363ea0597b056dc2f0ae449e99c6",
+          "h1": "h1:X2jnOB8E710oYIm2kNGeMYAVuB8isS1Qh6XAI8SwDH8=",
+          "size": 7098974
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-mapbox_1.0.4_windows_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-mapbox/releases/download/v1.0.4/terraform-provider-mapbox_1.0.4_windows_arm64.zip",
+          "shasum": "6b71268be44b5cd2baeab64d6f54e1fd139132ec9dff2487ea4971eb0d60e582",
+          "h1": "h1:LlfDyz7JWpJzPfbyXWDqdo1+VqDcIob/5QTtQt0HLB4=",
+          "size": 6318095
+        }
+      ],
+      "discovered": "2027-01-02T16:57:53.109551409Z"
+    },
+    {
       "version": "1.0.3",
       "protocols": [
         "6.0"
@@ -2396,11 +2524,6 @@
     }
   ],
   "versions_errors": [
-    {
-      "version": "1.0.4",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T16:27:47.415733647Z"
-    },
     {
       "version": "0.2.0",
       "message": "checksums not found in release",

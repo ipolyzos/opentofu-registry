@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "0.5.1",
+      "protocols": [
+        "5.0"
+      ],
+      "shasums_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluence_0.5.1_darwin_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_darwin_amd64.zip",
+          "shasum": "4d3bfb04c1ae66b2db8cb7908e91190397c862246032fde5b3075e5c01bcfb34",
+          "h1": "h1:aFhGwLjfJufHzh3wtWx6sMWDjwF5d8Z9fm3B9jHzbyQ=",
+          "size": 7144768
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluence_0.5.1_darwin_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_darwin_arm64.zip",
+          "shasum": "04996e23222de5cb481a866eb84c9472abd016f0e2a6e536d4f8eddc7b3cd7a3",
+          "h1": "h1:NXuJ415Id+rMuOyJNctqpeEklxFqUM13LEl8pVr92I4=",
+          "size": 6603415
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-confluence_0.5.1_freebsd_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_freebsd_386.zip",
+          "shasum": "8c786e7a6c447274ced12dc5d1579e0b89d491fcd85ef64604c600a502d0d177",
+          "h1": "h1:vj5/+mEhajOAn7zh3DKFP1BNepmiY37LwG04bCB1wbs=",
+          "size": 6612226
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluence_0.5.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_freebsd_amd64.zip",
+          "shasum": "1ff5259cb1f673aee17c374a6de522616a5429020c450d0fb59405d1e400e973",
+          "h1": "h1:jm2ayds/hiqPOFYTkBRXZuU52I/AE0pM+lZO6SfcniI=",
+          "size": 6952918
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-confluence_0.5.1_freebsd_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_freebsd_arm.zip",
+          "shasum": "0b92c7830d12e28e6cf3a1091e5997b9c2a6dae2104a0e2e98899f1aed1df1c2",
+          "h1": "h1:pZKJdQizjBOQX5tW0iIwn6k9Dy1m/mKIXM/47qAdorQ=",
+          "size": 6566464
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluence_0.5.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_freebsd_arm64.zip",
+          "shasum": "60727467882dfcaea3683aea869add0e977d4e08905843bdaedc0a1a6fe3bbff",
+          "h1": "h1:NHMVUjMqME6FiRwZLjH0CG3usgP62I184XySt6OxvW0=",
+          "size": 6274173
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-confluence_0.5.1_linux_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_linux_386.zip",
+          "shasum": "3aa6a8110b65034e2a449d9a5844602cc7c91659064d13a2bf33f91ca96b96b5",
+          "h1": "h1:PgvFbe6Lt1O2NhrOj9Dc/FaPsNmEJSi+TT19H1V3XJo=",
+          "size": 6644735
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluence_0.5.1_linux_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_linux_amd64.zip",
+          "shasum": "d3939b55583e7d7d89aa5e571869bf04d0b06ff31dfa436cf067575e30bd39fa",
+          "h1": "h1:vSXCHbIosDBCx4zLy4zU3rOsYaEgnEylnzOFKQddRTQ=",
+          "size": 6979055
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-confluence_0.5.1_linux_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_linux_arm.zip",
+          "shasum": "c8a8045fb36a2c610863f2dbf04096cdf32848c7358304f5bde493dbb3a8cf4c",
+          "h1": "h1:CZObUfJKkgLk+cR3ttckS/TvAC6/2oLig9135IopnW8=",
+          "size": 6598428
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluence_0.5.1_linux_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_linux_arm64.zip",
+          "shasum": "7014a527c9b0c87660b0026d7f6f132dee211b64a17aebfee57cb2bc5d73a065",
+          "h1": "h1:7Gebv7Gl5/R3DaeDEUgVDK3XXiFQqk2+nDKkL7iLj4Y=",
+          "size": 6300373
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-confluence_0.5.1_windows_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_windows_386.zip",
+          "shasum": "d57a46f278669dfbb894ab0ea3bdb323c13c761dc713bb99b84e370576a6a38e",
+          "h1": "h1:nWCJBZ8PSFPg/HDkUsqHVlIrLgvY83hD0kaqJ/33Wjg=",
+          "size": 6949602
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluence_0.5.1_windows_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_windows_amd64.zip",
+          "shasum": "dd58ef15edb93240c8bf1462671db84bad335e85d42066698fa355e6868c8fab",
+          "h1": "h1:Ve4D4hidBi0BtNe0UH66bbJloCpDi4GFKDxWGSvL/rI=",
+          "size": 7180800
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluence_0.5.1_windows_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluence/releases/download/v0.5.1/terraform-provider-confluence_0.5.1_windows_arm64.zip",
+          "shasum": "39b7e021ae86055a87df40927ca7162a9bebf25185244a15906c08a051062316",
+          "h1": "h1:+JtAUzNzrfdrkav3P6c0LEwe1Modt9gXaB5GrRYkkPU=",
+          "size": 6383675
+        }
+      ],
+      "discovered": "2027-01-02T16:57:53.08176962Z"
+    },
+    {
       "version": "0.5.0",
       "protocols": [
         "5.0"
@@ -1163,11 +1291,6 @@
     }
   ],
   "versions_errors": [
-    {
-      "version": "0.5.1",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T16:27:47.356724109Z"
-    },
     {
       "version": "0.3.1",
       "message": "checksums not found in release",

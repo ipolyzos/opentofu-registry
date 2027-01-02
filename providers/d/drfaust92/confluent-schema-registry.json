@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "1.4.2",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_darwin_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_darwin_amd64.zip",
+          "shasum": "0c1043809be797e671789eadb5ceca40121e67abc6928d0cb59f9d4d7437aaf0",
+          "h1": "h1:h92H6H2W+fOuA8yVBlxVmLVhj2vmuRgfIw3TFMVdIoQ=",
+          "size": 7321645
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_darwin_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_darwin_arm64.zip",
+          "shasum": "eb79a69f5e3e01e750577068f9f7c24ced4480547d58b05e80a71d20dc1eb327",
+          "h1": "h1:KDdWkZo5ymRse0ByAY7Rd/vHYrlKK//dMrh45wwadrM=",
+          "size": 6775570
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_freebsd_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_freebsd_386.zip",
+          "shasum": "faf4ea34c9849533219bcf9b25012a026ad21815f3d621b7449d3af1c44c548b",
+          "h1": "h1:CRRxVeUiRQGyxh1PQMghx1tCnjTRaPV05+sgZFHgEMk=",
+          "size": 6742460
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_freebsd_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_freebsd_amd64.zip",
+          "shasum": "274a0fe55b0696056933bd20bff7291c83e2f6989a88270f76b5673079b6f983",
+          "h1": "h1:ADOLbkCAk6kZpcTvvvlfxE5h8JichfFVJ5FU0HXN65s=",
+          "size": 7105886
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_freebsd_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_freebsd_arm.zip",
+          "shasum": "8b35cce0156fa31ac0f10045a8910530d05ae4d53f9751e4e21ad3928092a593",
+          "h1": "h1:gh68fA12iJbdbYvnKXsVGISXmDvOi3L7pwr/y2mpUoA=",
+          "size": 6715029
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_freebsd_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_freebsd_arm64.zip",
+          "shasum": "4466a4204fc98c635b8936ce770009d5c6c625b527d9cdfdd73273cb6e8a655f",
+          "h1": "h1:wgbtWHUmBNSveHqGKT28HvraQdOtFwzP/S+ZElZKOrI=",
+          "size": 6410212
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_linux_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_linux_386.zip",
+          "shasum": "ffaf11e53faf9073ef93514af81a6fed1084094085e5e137272d3e9d00582ebf",
+          "h1": "h1:WsCIWo7D1sw83vz1Lxhms7QByGreYZks+SC/gimhiPQ=",
+          "size": 6781295
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_linux_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_linux_amd64.zip",
+          "shasum": "76eb32a1c2ea91771a4cee3906be45ef519b3503de9c3d0373819eda6a3de437",
+          "h1": "h1:BX3/Jtkn4FiiS8nnI8Bj7eYgRs6SL7FIqe+xqzPnGrg=",
+          "size": 7128871
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_linux_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_linux_arm.zip",
+          "shasum": "8ac2d77dde881a8c2e9cacec8120ee2aa986c418b7dd67e1339cdc11206bbb8e",
+          "h1": "h1:E6kXzOYqa5NpcMzQIkP80JXtBHw+jOqzKzyzLoq16VI=",
+          "size": 6734366
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_linux_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_linux_arm64.zip",
+          "shasum": "60ae8e4a34648401a9afbf50dad8af99647b72fd83f5504d0920f014876e44c3",
+          "h1": "h1:NRJLAEF+Nvd0zxjUq386SErXwR/fYPN+X+TL4MTVW8g=",
+          "size": 6436291
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_windows_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_windows_386.zip",
+          "shasum": "ba20d721a9ce7560123c86a6d3ec7fb4e28332ac4b4b1935fd603df022a6bfbd",
+          "h1": "h1:gklO/UImaGPG9BFPOuxDN7d/cJDRHTSkOoOOofjGZT8=",
+          "size": 7106739
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_windows_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_windows_amd64.zip",
+          "shasum": "bcbe284aaee9e78802f337c897edf44e0a57fcd2a8daadbd03b0811d91fcac62",
+          "h1": "h1:TStavkp3GxhibO9L4ypjH9RF/Tz+OPHgbbLnoETgiRA=",
+          "size": 7344784
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-confluent-schema-registry_1.4.2_windows_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-confluent-schema-registry/releases/download/v1.4.2/terraform-provider-confluent-schema-registry_1.4.2_windows_arm64.zip",
+          "shasum": "cb93a5af295ae5424f4d407df4ef1a7036fb7ced885978866b7deb453ae1c0a8",
+          "h1": "h1:xApszHgf+yFDqFnumOqXPCVga0SAxe13Mso5moTyIbU=",
+          "size": 6532410
+        }
+      ],
+      "discovered": "2027-01-02T16:57:53.072175327Z"
+    },
+    {
       "version": "1.4.1",
       "protocols": [
         "6.0"
@@ -1994,11 +2122,6 @@
     }
   ],
   "versions_errors": [
-    {
-      "version": "1.4.2",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T16:27:47.467994766Z"
-    },
     {
       "version": "0.6.0",
       "message": "checksums not found in release",

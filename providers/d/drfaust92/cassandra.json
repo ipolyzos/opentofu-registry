@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "2.2.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-cassandra_2.2.1_darwin_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_darwin_amd64.zip",
+          "shasum": "622ab14d4cf29364777a6740e2c7f8a1cbc8e0f934b215f3a3fe4e7d461d3261",
+          "h1": "h1:HVLLQY3BmweNzArTEOu7V73/CyY6Q6aEq+i+D3CB++k=",
+          "size": 7246791
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-cassandra_2.2.1_darwin_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_darwin_arm64.zip",
+          "shasum": "7fb01506266a7889adcb506da8c916b3a8fad89ff0e71d89343e6114d4c1674d",
+          "h1": "h1:Ts7N2tnshneavlwQnv3SpG6Q6d3uSZnaJMbXKexxn/0=",
+          "size": 6704895
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-cassandra_2.2.1_freebsd_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_freebsd_386.zip",
+          "shasum": "47976ca0fe0fc8154e3484d4d17bc9f7adb29e33080583e01e8337c3235ec2c0",
+          "h1": "h1:s81nH8wziHc+m+IAcFVLBxkrlFPvmfO76vnr2hiwuoE=",
+          "size": 6675115
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-cassandra_2.2.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_freebsd_amd64.zip",
+          "shasum": "73c20d940d9ae84dd771c6a77569c7e86b2ec5b75cfa26eaf2200ab2d2af25be",
+          "h1": "h1:x2vy6F22/8V4Vg31KkF04PEPFUt7qeyPPqkGlZ6+q48=",
+          "size": 7031338
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-cassandra_2.2.1_freebsd_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_freebsd_arm.zip",
+          "shasum": "38c4628a6563e3be88425bb160b330f1d19242604a95676bebcc1afd37a79d14",
+          "h1": "h1:UljY4hTfdqoHGpzU10bG6VOHxUyv3K/xaKjJ7AGcDO4=",
+          "size": 6637438
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-cassandra_2.2.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_freebsd_arm64.zip",
+          "shasum": "336b6824ff85b2c4f8b81a99c672073b455f011a8910809cc2ee1e0947f5512a",
+          "h1": "h1:t/TtsDawm1+07B49oRRgRJSGclbXey4tV1+BnlSmx7o=",
+          "size": 6342726
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-cassandra_2.2.1_linux_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_linux_386.zip",
+          "shasum": "45d8545e5f84c092486b7b8ddfc3c00cf44342f4b5e589b69c983fe5a8713b0e",
+          "h1": "h1:YD1M3DPDzLBK7kIwhLKcwhyZhqcc6HlwfXk3l2pbT90=",
+          "size": 6712527
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-cassandra_2.2.1_linux_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_linux_amd64.zip",
+          "shasum": "06f4890dfde3b3283894db15b08e96feaed8af08c9c0316d68d01858851aca2e",
+          "h1": "h1:V0L6/bysoCbbXKfi5BBVV9kGVKieU+nPIRNMD0SDCR4=",
+          "size": 7053467
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-cassandra_2.2.1_linux_arm.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_linux_arm.zip",
+          "shasum": "05373a711e163aa97a74fc33079af2229ccb778abd07650da1351b81a887a2c1",
+          "h1": "h1:qoariVVELBBJXe+P/vmBqsAu751yu6s+7hfDhJIQjlw=",
+          "size": 6661176
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-cassandra_2.2.1_linux_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_linux_arm64.zip",
+          "shasum": "e049e1900601f7300ebc33c898012e6e58607a89dbacdcc32daf5243124f3675",
+          "h1": "h1:Zl7saJi4GLMT3CWIgF6jwXonFvBmaoXP9EaSdD9+Mow=",
+          "size": 6371274
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-cassandra_2.2.1_windows_386.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_windows_386.zip",
+          "shasum": "caaaf278a97d565a111ca5588dd50244725abcf7886871a1dcfebef17a82e7d5",
+          "h1": "h1:Z/kuMIyxveD/iwqn14HXHllwF6zGfSKTRjaTULM8DUo=",
+          "size": 7036283
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-cassandra_2.2.1_windows_amd64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_windows_amd64.zip",
+          "shasum": "d600af54a3bfadf53d12d98d83df034c4d0065060f63559ac770f2902720e997",
+          "h1": "h1:k0igDUcs63D5syqYmI4ncFNgPLoD7xyjEqspAldBy+k=",
+          "size": 7269208
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-cassandra_2.2.1_windows_arm64.zip",
+          "download_url": "https://github.com/drfaust92/terraform-provider-cassandra/releases/download/v2.2.1/terraform-provider-cassandra_2.2.1_windows_arm64.zip",
+          "shasum": "21944ddd090f52858d8382e202ad3593d523e788b71e9820e7f48fc154af571b",
+          "h1": "h1:3NXRiM7/dH69BbHX3amRStx9Ed/WPb5gnJ1fn8Gcyvk=",
+          "size": 6466719
+        }
+      ],
+      "discovered": "2027-01-02T16:57:53.047311442Z"
+    },
+    {
       "version": "2.2.0",
       "protocols": [
         "6.0"
@@ -1309,11 +1437,6 @@
     }
   ],
   "versions_errors": [
-    {
-      "version": "2.2.1",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T16:27:47.389948541Z"
-    },
     {
       "version": "1.1.3",
       "message": "checksums not found in release",
