@@ -1,6 +1,134 @@
 {
   "versions": [
     {
+      "version": "0.19.1",
+      "protocols": [
+        "6.0"
+      ],
+      "shasums_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_SHA256SUMS",
+      "shasums_signature_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_SHA256SUMS.sig",
+      "targets": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_darwin_amd64.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_darwin_amd64.zip",
+          "shasum": "7145805fdfa3d7101b9b09f5e34c6fdca15b35b19b033aa2fbb0f2abdf02fcef",
+          "h1": "h1:2bEcIROFQH04g3zVRXEdpNmjOzWJYyu/xZYcZKOcIaE=",
+          "size": 8416374
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_darwin_arm64.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_darwin_arm64.zip",
+          "shasum": "591d34fea2c4f33ba58d320126d31cf119b565daf8402501f99bec8985e07567",
+          "h1": "h1:l0PxZAPiXfhP8vSK2AciuLmb1jH9A4RWn5aC1upO8RQ=",
+          "size": 7811867
+        },
+        {
+          "os": "freebsd",
+          "arch": "386",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_freebsd_386.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_freebsd_386.zip",
+          "shasum": "6f5ead09b54d70e2b1f4ddbec2180767a91fbccf96ab2c3cddc0329f9ea6d340",
+          "h1": "h1:tPCIwEzGhikBC1fhRdPQfXb9sCTrxXJFiG57ud8a/ag=",
+          "size": 7705762
+        },
+        {
+          "os": "freebsd",
+          "arch": "amd64",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_freebsd_amd64.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_freebsd_amd64.zip",
+          "shasum": "f8a223ef80bbf777b7347c482902eb0bf57de3af7330ab37b78b73e7048f7390",
+          "h1": "h1:HhpfV6HbFznefJnHnGDcfmvc40pu0wddRZsfTjECpX4=",
+          "size": 8161139
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_freebsd_arm.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_freebsd_arm.zip",
+          "shasum": "2acf2aeef0030b88a0ef8cab719a14a3988702f18b7be2aa0f0735ba64182cce",
+          "h1": "h1:orsXAwFceKOKVv2iSNESGcLJdmAJXtBhSANdbX/U//0=",
+          "size": 7700793
+        },
+        {
+          "os": "freebsd",
+          "arch": "arm64",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_freebsd_arm64.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_freebsd_arm64.zip",
+          "shasum": "fe2b693433de28f9dbed6c75ef33026ff5198d5736a65d1b8427dd54187a1a80",
+          "h1": "h1:w0q4Tfw/aeEMZx+rL1uEsZoiGTGrpG+8t4AGbHc8u2U=",
+          "size": 7392499
+        },
+        {
+          "os": "linux",
+          "arch": "386",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_linux_386.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_linux_386.zip",
+          "shasum": "0b37c5f3a8d2b9b303bd1ae4276267df6d98768b88d14d9ec85b5580695b817e",
+          "h1": "h1:+D7iREvLk0OC83Htq5SZFLR4HVAI+pdrHfU0UWGTiHM=",
+          "size": 7737637
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_linux_amd64.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_linux_amd64.zip",
+          "shasum": "41f8f6ba90a5d280e392dfee91134e94d04d3c34ec2ca7edd7893fdc5c5ce137",
+          "h1": "h1:L9qfPp4ht5TkA7ZVpR/bPdmrxHhMjaOXKbQHXFJIIAY=",
+          "size": 8188839
+        },
+        {
+          "os": "linux",
+          "arch": "arm",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_linux_arm.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_linux_arm.zip",
+          "shasum": "9ff1b9866f1f6a47bdb7a6eab6d1ab67e545caa413080b253227289e5a9444b4",
+          "h1": "h1:0eQEINCREuxaT6y1hb5gV8CeIt1h24OjkiIstjtrAnc=",
+          "size": 7721444
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_linux_arm64.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_linux_arm64.zip",
+          "shasum": "7eb8248379a69ee9a18d75312f8af171cf1fce97323aae853650ae1658137d0e",
+          "h1": "h1:LimZ/8h766vxzwmmcMw8B1izmJTl8HQB6HBb4QsMkVg=",
+          "size": 7414991
+        },
+        {
+          "os": "windows",
+          "arch": "386",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_windows_386.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_windows_386.zip",
+          "shasum": "b2b6406a7c9bfbcfb7ce83215580db9d0c85e6c30bcaad32689fbfff67ab6007",
+          "h1": "h1:MgVY/m4c6nhQpNzPumcq+QL1vrv+qOqtpqvQGt5BAyw=",
+          "size": 8120220
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_windows_amd64.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_windows_amd64.zip",
+          "shasum": "0cdbeaf5f38edb80e969667226b1e775aa2c218179906c62d5d551bf0ae99bcd",
+          "h1": "h1:BYOiBuUkLM9R/OV0hFVD4g4B2rm42tjvc7mWbzfvi8E=",
+          "size": 8425628
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "filename": "terraform-provider-pantechdynamics_0.19.1_windows_arm64.zip",
+          "download_url": "https://github.com/pantech-dynamics/terraform-provider-pantechdynamics/releases/download/v0.19.1/terraform-provider-pantechdynamics_0.19.1_windows_arm64.zip",
+          "shasum": "5e28ad4acc9651224adde7736e46a2c5d0ed3f7799009bd35ceeb5eef6c45b8f",
+          "h1": "h1:2bPxuAUqJy+hZMdDiZtQsmX29xYPx+rXOH93WC1cRMY=",
+          "size": 7519977
+        }
+      ],
+      "discovered": "2027-01-02T17:02:11.348196875Z"
+    },
+    {
       "version": "0.19.0",
       "protocols": [
         "6.0"
@@ -2687,13 +2815,6 @@
         }
       ],
       "discovered": "2026-12-28T07:52:41.554473858Z"
-    }
-  ],
-  "versions_errors": [
-    {
-      "version": "0.19.1",
-      "message": "checksums not found in release",
-      "utc_time": "2027-01-02T16:27:35.156909181Z"
     }
   ]
 }
